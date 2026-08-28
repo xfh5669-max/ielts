@@ -9,6 +9,7 @@ node_modules
 .vscode/
 *.log
 CLAUDE.md
+.playwright-mcp
 
 # Generated word-list data (regenerated from plain-text sources by
 # scripts/generate-data.mjs via the predev/prebuild/pretypecheck hooks)
