@@ -5,7 +5,7 @@ import words from './listening179.json'
 
 const ws = reactive(words)
 function play(word) {
-  audioManager.playListeningWord(word).catch(error => console.error('Failed to play audio:', error))
+  audioManager.playListeningWord(word)
 }
 
 const keyword = ref('')

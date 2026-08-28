@@ -1,3 +1,8 @@
+/** Build the public asset path for a vocabulary chapter audio file. */
+export function vocabularyChapterSrc(label: string): string {
+  return `vocabulary/audio/${label}.mp3`
+}
+
 /**
  * The single audio playback module: at most one audio plays at a time.
  *
@@ -46,14 +51,16 @@ class AudioManager {
     }
   }
 
-  /** Vocabulary word audio: public/vocabulary/audio/<chapter>/<word>.mp3 */
-  playVocabularyWord(chapter: string, word: string): Promise<void> {
-    return this.play(`vocabulary/audio/${chapter}/${word}.mp3`)
+  /** Fire-and-forget vocabulary word audio; failures are logged, not thrown. */
+  playVocabularyWord(chapter: string, word: string): void {
+    this.play(`vocabulary/audio/${chapter}/${word}.mp3`)
+      .catch(error => console.error('Failed to play audio:', error))
   }
 
-  /** Listening 179 keyword audio: public/179_audios/<word>.mp3 */
-  playListeningWord(word: string): Promise<void> {
-    return this.play(`179_audios/${word}.mp3`)
+  /** Fire-and-forget listening 179 keyword audio; failures are logged, not thrown. */
+  playListeningWord(word: string): void {
+    this.play(`179_audios/${word}.mp3`)
+      .catch(error => console.error('Failed to play audio:', error))
   }
 }
 

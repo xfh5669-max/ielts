@@ -1,19 +1,18 @@
 <script setup lang="ts">
 import type { VocabularyCategory } from '~/types/vocabulary'
+import { useStorage } from '@vueuse/core'
 import { computed, onMounted, ref, watch } from 'vue'
 import { audioManager } from '~/composables/audio'
 import { normalizeInput, typingAccuracy, typingWpm } from '~/composables/practice'
 import vocabulary from './vocabulary'
 
-const CHAPTER_KEY = 'vocabulary_typing_chapter'
 const chapters = Object.keys(vocabulary)
-const selectedChapter = ref(localStorage.getItem(CHAPTER_KEY) || chapters[0])
+const selectedChapter = useStorage('vocabulary_typing_chapter', chapters[0])
 
 const currentWordIndex = ref(0)
 const userInput = ref('')
 const startTime = ref<number | null>(null)
 const wpm = ref(0)
-const accuracy = ref(100)
 const isFinished = ref(false)
 
 const words = computed(() => {
@@ -26,44 +25,41 @@ const words = computed(() => {
 
 const currentWordData = computed(() => words.value[currentWordIndex.value])
 const currentWord = computed(() => currentWordData.value?.word[0] || '')
+const accuracy = computed(() => typingAccuracy(currentWord.value, userInput.value))
 
-watch(selectedChapter, (newVal) => {
-  localStorage.setItem(CHAPTER_KEY, newVal)
-  reset()
-})
+watch(selectedChapter, () => reset())
 
 function reset() {
   currentWordIndex.value = 0
   userInput.value = ''
   startTime.value = null
   wpm.value = 0
-  accuracy.value = 100
   isFinished.value = false
   playAudio()
 }
 
 function playAudio() {
   audioManager.playVocabularyWord(selectedChapter.value, currentWord.value)
-    .catch(error => console.error('Failed to play audio:', error))
 }
 
 function handleInput(e: Event) {
   if (!startTime.value)
     startTime.value = Date.now()
 
-  const rawInput = (e.target as HTMLInputElement).value
-  const input = normalizeInput(rawInput)
+  const input = normalizeInput((e.target as HTMLInputElement).value)
   userInput.value = input
-  // Sync normalized value back to DOM input
-  if (rawInput !== input)
-    (e.target as HTMLInputElement).value = input
-
-  accuracy.value = typingAccuracy(currentWord.value, input)
   wpm.value = typingWpm(input.length, Date.now() - startTime.value)
 
   // Check if finished
   if (input === currentWord.value)
     setTimeout(nextWord, 200)
+}
+
+function charClass(index: number) {
+  const typed = userInput.value[index]
+  if (!typed)
+    return 'text-transparent'
+  return typed === currentWord.value[index] ? 'text-green-500' : 'text-red-500'
 }
 
 function nextWord() {
@@ -148,11 +144,7 @@ onMounted(() => {
               v-for="(char, index) in currentWord"
               :key="index"
               class="inline-block"
-              :class="{
-                'text-green-500': userInput.charAt(Number(index)) === char,
-                'text-red-500': userInput.charAt(Number(index)) !== '' && userInput.charAt(Number(index)) !== char,
-                'text-transparent': userInput.charAt(Number(index)) === '',
-              }"
+              :class="charClass(Number(index))"
             >
               {{ char }}
             </span>
@@ -168,7 +160,7 @@ onMounted(() => {
           autocorrect="off"
           autocomplete="off"
           spellcheck="false"
-          v-model="userInput"
+          :value="userInput"
           @input="handleInput"
           :disabled="isFinished"
         />

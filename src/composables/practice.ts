@@ -1,5 +1,6 @@
 import type { VocabularyCategory, VocabularyItem } from '~/types/vocabulary'
 import { reactive } from 'vue'
+import { normalizeQuery } from './search'
 
 /**
  * Practice session module.
@@ -16,7 +17,7 @@ export function normalizeInput(input: string): string {
 
 /** A spelling is correct when it matches any variant of the word, case-insensitively. */
 export function isCorrectSpelling(words: string[], input: string): boolean {
-  const value = input.toLowerCase().trim()
+  const value = normalizeQuery(input)
   return words.some(word => word.toLowerCase().trim() === value)
 }
 
@@ -72,7 +73,7 @@ export function createSpellingSession(): SpellingSession {
 
   function submit(item: VocabularyItem, input: string): void {
     const state = entry(item.id)
-    const value = input.toLowerCase().trim()
+    const value = normalizeQuery(input)
     if (value.length === 0) {
       state.value = ''
       state.error = false

@@ -131,8 +131,24 @@ export function parseReading() {
   return allData
 }
 
+/** Write only when the generated content differs, keeping mtimes stable otherwise. */
+function emit(file, buildContent) {
+  const target = join(ROOT, file)
+  const content = buildContent()
+  try {
+    if (readFileSync(target, 'utf8') === content)
+      return false
+  }
+  catch {
+    // Missing artifact: write it below.
+  }
+  writeFileSync(target, content)
+  return true
+}
+
 export function generate() {
-  const vocabularyTs = `import type { VocabularyData } from '~/types/vocabulary'
+  const written = [
+    emit('src/pages/vocabulary/vocabulary.ts', () => `import type { VocabularyData } from '~/types/vocabulary'
 
 /**
   * pos = part of speech
@@ -142,21 +158,20 @@ export function generate() {
 const vocabulary: VocabularyData = ${JSON.stringify(parseVocabulary(), null, 2)}
 
 export default vocabulary
-`
-  writeFileSync(join(ROOT, 'src/pages/vocabulary/vocabulary.ts'), vocabularyTs)
-
-  const listeningJs = `// Generated from listening179.json by scripts/generate-data.mjs — do not edit.
+`),
+    emit('src/pages/listening/listening_words.js', () => `// Generated from listening179.json by scripts/generate-data.mjs — do not edit.
 export default ${JSON.stringify(parseListening(), null, 2)}
-`
-  writeFileSync(join(ROOT, 'src/pages/listening/listening_words.js'), listeningJs)
-
-  const readingJs = `// Generated from 538keyword.md by scripts/generate-data.mjs — do not edit.
+`),
+    emit('src/pages/reading/reading538words.js', () => `// Generated from 538keyword.md by scripts/generate-data.mjs — do not edit.
 export default ${JSON.stringify(parseReading(), null, 2)}
-`
-  writeFileSync(join(ROOT, 'src/pages/reading/reading538words.js'), readingJs)
+`),
+  ]
+  return written.filter(Boolean).length
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  generate()
-  console.log('Generated: vocabulary.ts, listening_words.js, reading538words.js')
+  const changed = generate()
+  console.log(changed > 0
+    ? `Regenerated ${changed} data file(s)`
+    : 'All generated data files up to date')
 }

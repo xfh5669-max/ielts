@@ -3,12 +3,8 @@ import { normalizeQuery, textMatches } from '~/composables/search'
 import chapterData from './spelling_convention'
 
 const keyword = ref('')
-const chapter = ref('Chapter 2 拼写规范')
-const chapters = [
-  'Chapter 2 拼写规范',
-  'Chapter 3 特别名词',
-  'Chapter 4 形容词副词',
-]
+const chapters = Object.keys(chapterData)
+const chapter = ref(chapters[0])
 
 // Rows are content-only: the first cell is always an array of spellings.
 // Source data is never mutated.
@@ -17,7 +13,7 @@ const curChapter = computed(() => {
   const query = normalizeQuery(keyword.value)
   const rows = query
     ? data.rows.filter(row => row.some(cell =>
-        textMatches(Array.isArray(cell) ? cell.join(', ') : String(cell), query),
+        textMatches(Array.isArray(cell) ? cell.join(', ') : cell, query),
       ))
     : data.rows
   return { ...data, rows }

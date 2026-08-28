@@ -1,11 +1,10 @@
 <script setup lang="ts" generic="T extends any, O extends any">
-import type { VocabularyData, VocabularyItem } from '~/types/vocabulary'
-import { onMounted, reactive, ref, watch } from 'vue'
-import { audioManager } from '~/composables/audio'
+import type { VocabularyItem } from '~/types/vocabulary'
+import { useStorage } from '@vueuse/core'
+import { computed, onMounted, ref } from 'vue'
+import { audioManager, vocabularyChapterSrc } from '~/composables/audio'
 import { createSpellingSession } from '~/composables/practice'
 import vocabulary from './vocabulary'
-
-const CHAPTER_KEY = 'vocabulary_chapter'
 
 const session = createSpellingSession()
 
@@ -19,21 +18,20 @@ const isLoading = ref(false)
 const isError = ref(false)
 const errorMessage = ref('')
 
-const trainingStats = ref('')
 const chapters = Object.keys(vocabulary)
-const category = ref(localStorage.getItem(CHAPTER_KEY) || chapters[0])
+const category = useStorage('vocabulary_chapter', chapters[0])
 
-const refVocabulary = reactive(vocabulary as VocabularyData)
-
-watch(category, (newVal) => {
-  localStorage.setItem(CHAPTER_KEY, newVal)
-})
-
-function calcStats() {
+const trainingStats = computed(() => {
   if (!isTrainingModel.value)
     return ''
-  const { missing, correct, error } = session.statsOf(refVocabulary[category.value])
+  const { missing, correct, error } = session.statsOf(vocabulary[category.value])
   return `${missing} 个未完成，${correct} 个正确，${error} 个错误`
+})
+
+const INPUT_CLASSES = {
+  error: 'ml-4 bg-red-50 border border-red-500 text-red-900 placeholder-red-700 text-sm rounded-lg focus:ring-red-500 dark:bg-gray-700 focus:border-red-500 inline-block p-2.5 dark:text-red-500 dark:placeholder-red-500 dark:border-red-500',
+  normal: 'ml-4 inline-block border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400',
+  success: 'ml-4 bg-green-50 border border-green-500 text-green-900 dark:text-green-400 placeholder-green-700 dark:placeholder-green-500 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 inline-block p-2.5 dark:bg-gray-700 dark:border-green-500',
 }
 
 onMounted(() => {
@@ -53,9 +51,7 @@ onMounted(() => {
 })
 
 function playWord(item: VocabularyItem) {
-  audioManager.playVocabularyWord(category.value, item.word[0]).catch((error) => {
-    console.error('Failed to play audio:', error)
-  })
+  audioManager.playVocabularyWord(category.value, item.word[0])
 }
 
 function copyText(item: VocabularyItem) {
@@ -73,35 +69,28 @@ function onInputKeydown(e: KeyboardEvent) {
   }
 }
 
-function onInputFocusIn(e: FocusEvent, item: VocabularyItem) {
+function onInputFocusIn(item: VocabularyItem) {
   if (isAutoPlayWordAudio.value)
     playWord(item)
 }
 
 function onInputFocusOut(e: FocusEvent, item: VocabularyItem) {
-  const target = e.target as HTMLInputElement
-  session.submit(item, target.value)
-  trainingStats.value = calcStats()
+  session.submit(item, (e.target as HTMLInputElement).value)
 }
 
 function getInputStyleClass(item: VocabularyItem) {
-  const cls = {
-    error: 'ml-4 bg-red-50 border border-red-500 text-red-900 placeholder-red-700 text-sm rounded-lg focus:ring-red-500 dark:bg-gray-700 focus:border-red-500 inline-block p-2.5 dark:text-red-500 dark:placeholder-red-500 dark:border-red-500',
-    normal: 'ml-4 inline-block border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400',
-    success: 'ml-4 bg-green-50 border border-green-500 text-green-900 dark:text-green-400 placeholder-green-700 dark:placeholder-green-500 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 inline-block p-2.5 dark:bg-gray-700 dark:border-green-500',
-  }
   const state = session.entryOf(item.id)
   if (isFinishTraining.value) {
     if (state.error)
-      return cls.error
-    if (state.value.length > 0 && !state.error)
-      return cls.success
+      return INPUT_CLASSES.error
+    if (state.value.length > 0)
+      return INPUT_CLASSES.success
   }
-  return cls.normal
+  return INPUT_CLASSES.normal
 }
 
 function copyAllError() {
-  const errorWords = session.errorsOf(refVocabulary[category.value])
+  const errorWords = session.errorsOf(vocabulary[category.value])
     .map(item => `${item.word.join(' ')} ${item.pos} ${item.meaning}`)
   navigator.clipboard.writeText(errorWords.join('\n\n'))
 }
@@ -169,7 +158,7 @@ function retryLoad() {
               v-model="category"
               class="block w-full flex-1 border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
             >
-              <option v-for="(_, k) in refVocabulary" :key="k" :value="k">
+              <option v-for="(_, k) in vocabulary" :key="k" :value="k">
                 {{ k }}
               </option>
             </select>
@@ -244,20 +233,20 @@ function retryLoad() {
                       <div class="flex flex-row">
                         <div class="flex flex-1 items-center">
                           <span class="text-lg">{{ category }}</span>
-                          （ {{ refVocabulary[category].groupCount }} 组 {{ refVocabulary[category].wordCount }} 个词 ）
+                          （ {{ vocabulary[category].groupCount }} 组 {{ vocabulary[category].wordCount }} 个词 ）
                         </div>
                         <div class="justify-items-end">
                           <audio controls class="chapter">
-                            <source :src="`vocabulary/audio/${refVocabulary[category].audio}`" type="audio/mpeg">
+                            <source :src="vocabularyChapterSrc(category)" type="audio/mpeg">
                           </audio>
                         </div>
                       </div>
                     </td>
                   </tr>
-                  <template v-for="(wordGroup, i) of refVocabulary[category].words" :key="wordGroup[0]?.id">
+                  <template v-for="(wordGroup, i) of vocabulary[category].words" :key="wordGroup[0]?.id">
                     <tr
                       v-for="item of wordGroup"
-                      v-show="(isTrainingModel && (isOnlyShowErrors ? session.entryOf(item.id).error : true)) || !isTrainingModel" :id="`tr_${item.id}`"
+                      v-show="!isTrainingModel || !isOnlyShowErrors || session.entryOf(item.id).error" :id="`tr_${item.id}`"
                       :key="item.id"
                       :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
                     >
@@ -279,13 +268,13 @@ function retryLoad() {
                             :id="`${item.id}`" autocomplete="off" :class="getInputStyleClass(item)"
                             type="text"
                             @focusout="onInputFocusOut($event, item)"
-                            @focusin="onInputFocusIn($event, item)"
+                            @focusin="onInputFocusIn(item)"
                             @keydown="onInputKeydown"
                           >
                         </template>
                       </td>
                       <td class="group relative whitespace-nowrap p-4">
-                        <div v-if="!isTrainingModel || session.entryOf(item.id).revealed || (isTrainingModel && isOnlyShowErrors && session.entryOf(item.id).error) || isShowSource">
+                        <div v-if="!isTrainingModel || session.entryOf(item.id).revealed || (isOnlyShowErrors && session.entryOf(item.id).error) || isShowSource">
                           <p v-for="w in item.word" :key="w">
                             <a
                               class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
