@@ -42,7 +42,7 @@ function toggleListeningTips() {
           {{ showListeningTips ? '隐藏技巧' : '听力技巧' }}
         </button>
       </div>
-      
+
       <div v-if="showListeningTips" class="mt-4 p-4 bg-blue-50 rounded-lg dark:bg-blue-900 dark:bg-opacity-20">
         <h4 class="font-medium mb-2 dark:text-white">
           雅思听力技巧
@@ -64,7 +64,7 @@ function toggleListeningTips() {
           <li><strong>时间管理</strong>：合理分配注意力，不要因为一题没听清而影响后续题目，学会适时放弃</li>
           <li><strong>检查答案</strong>：充分利用最后10分钟检查时间，检查拼写、语法和格式是否正确</li>
         </ul>
-        
+
         <h4 class="font-medium mt-4 mb-2 dark:text-white">
           学习建议
         </h4>
@@ -77,9 +77,11 @@ function toggleListeningTips() {
           <li><strong>语音训练</strong>：学习不同口音特点，提高对各种英语口音的适应能力</li>
         </ul>
       </div>
-      
+
       <div class="mb-4 mt-6">
-        <p class="mb-4">了解雅思听力考试的基本结构、评分标准和应试技巧</p>
+        <p class="mb-4">
+          了解雅思听力考试的基本结构、评分标准和应试技巧
+        </p>
         <br>
         <p>评分表</p>
         <table class="w-full text-center text-sm text-gray-500 dark:text-gray-400">
@@ -117,7 +119,7 @@ function toggleListeningTips() {
         </ul>
       </div>
     </div>
-    
+
     <h3 class="my-4 text-xl font-semibold text-black dark:text-white">
       Section 1 (日常生活社交场景)
     </h3>
@@ -181,7 +183,8 @@ function toggleListeningTips() {
     <ul class="ml-6 list-disc">
       <li><strong>预读策略：</strong>利用Section 2结束后的间隙时间充分预读题目并标记关键词</li>
       <li><strong>对话形式：</strong>2-3人学术讨论（如导师与学生、学生小组讨论）</li>
-      <li><strong>话题内容：</strong>教育、培训相关话题
+      <li>
+        <strong>话题内容：</strong>教育、培训相关话题
         <ul class="ml-6 list-disc">
           <li>课程选择与比较</li>
           <li>作业与项目讨论</li>
@@ -203,7 +206,8 @@ function toggleListeningTips() {
       <li><strong>准备时间：</strong>充分利用Section 3结束后的间隙时间预读题目并划关键词</li>
       <li><strong>录音形式：</strong>学术主题独白（教授讲座、学术报告等）</li>
       <li><strong>时间特点：</strong>Section 4中间无停顿，需在Section 3结束后充分利用时间</li>
-      <li><strong>话题内容：</strong>学术相关主题
+      <li>
+        <strong>话题内容：</strong>学术相关主题
         <ul class="ml-6 list-disc">
           <li>科学研究介绍</li>
           <li>学术理论讲解</li>
@@ -221,7 +225,9 @@ function toggleListeningTips() {
     <h3 class="my-4 text-xl font-semibold text-black dark:text-white">
       总结
     </h3>
-    <p class="mb-2">雅思听力备考需要系统性训练和模拟考试练习</p>
+    <p class="mb-2">
+      雅思听力备考需要系统性训练和模拟考试练习
+    </p>
     <ol class="ml-6 list-decimal">
       <li><strong>预读策略：</strong>始终向前预读题目，只在听力结束后回头检查答案</li>
       <li><strong>关键词技巧：</strong>养成划关键词的习惯，重点关注同义替换</li>
@@ -232,10 +238,3 @@ function toggleListeningTips() {
     </ol>
   </div>
 </template>
-
-<style>
-  .dark svg text {
-    font-family: "comic sans ms", system-ui;
-    fill: #fff;
-  }
-</style>

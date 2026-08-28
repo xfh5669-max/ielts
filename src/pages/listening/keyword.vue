@@ -1,14 +1,25 @@
 <script setup>
+import { audioManager } from '~/composables/audio'
+import { normalizeQuery, textMatches } from '~/composables/search'
 import words from './listening179.json'
 
 const ws = reactive(words)
 function play(word) {
-  const audio = document.createElement('audio')
-  audio.src = `179_audios/${word}.mp3`
-  audio.play()
+  audioManager.playListeningWord(word).catch(error => console.error('Failed to play audio:', error))
 }
 
 const keyword = ref('')
+
+const filteredWords = computed(() => {
+  const query = normalizeQuery(keyword.value)
+  if (!query)
+    return ws
+  return ws.filter(w =>
+    textMatches(w.word, query)
+    || textMatches(w.meaning, query)
+    || w.replace.some(r => textMatches(r, query)),
+  )
+})
 </script>
 
 <template>
@@ -60,7 +71,7 @@ const keyword = ref('')
         </tr>
       </thead>
       <tbody>
-        <tr v-for="w in ws" :key="w.index" class="border-b bg-white dark:border-gray-700 dark:bg-gray-800">
+        <tr v-for="w in filteredWords" :key="w.index" class="border-b bg-white dark:border-gray-700 dark:bg-gray-800">
           <td class="px-6 py-4">
             {{ w.index }}
           </td>

@@ -6,6 +6,12 @@ dist
 dist-ssr
 node_modules
 .idea/
-*.log
 .vscode/
+*.log
 CLAUDE.md
+
+# Generated word-list data (regenerated from plain-text sources by
+# scripts/generate-data.mjs via the predev/prebuild/pretypecheck hooks)
+src/pages/vocabulary/vocabulary.ts
+src/pages/reading/reading538words.js
+src/pages/listening/listening_words.js

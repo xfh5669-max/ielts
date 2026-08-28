@@ -1,5 +1,6 @@
 <script setup>
 import { computed, reactive, ref } from 'vue'
+import { normalizeQuery, textMatches } from '~/composables/search'
 import words from './reading538words'
 
 const ws = reactive(words)
@@ -8,14 +9,15 @@ const showReadingTips = ref(false)
 
 // Filter words based on search keyword
 const filteredWords = computed(() => {
-  if (!keyword.value)
+  const query = normalizeQuery(keyword.value)
+  if (!query)
     return ws
 
   return ws.map((cat) => {
     const filteredCat = { ...cat }
     filteredCat.words = cat.words.filter(w =>
-      w[1].toLowerCase().includes(keyword.value.toLowerCase())
-      || w[3].some(meaning => meaning.toLowerCase().includes(keyword.value.toLowerCase())),
+      textMatches(w[1], query)
+      || w[3].some(meaning => textMatches(meaning, query)),
     )
     return filteredCat
   }).filter(cat => cat.words.length > 0)
@@ -40,7 +42,9 @@ function toggleReadingTips() {
               {{ cat.title }}
             </h3>
             <span class="text-base font-normal text-gray-500 dark:text-gray-400">{{ cat.define }}</span>
-            <p v-if="cat.description" class="mt-1 text-sm text-gray-600 dark:text-gray-300">{{ cat.description }}</p>
+            <p v-if="cat.description" class="mt-1 text-sm text-gray-600 dark:text-gray-300">
+              {{ cat.description }}
+            </p>
             <div v-if="cat.title === '第 1 类考点词'" class="mt-2 text-sm text-blue-600 dark:text-blue-400">
               <strong>学习重点：</strong>这些词汇必须滚瓜烂熟，建议每天复习2-3遍，直到完全掌握。
             </div>
@@ -116,7 +120,7 @@ function toggleReadingTips() {
             <li><strong>词汇积累</strong>：重点掌握高频考点词的不同词性和搭配用法，特别关注一词多义现象</li>
             <li><strong>长难句分析</strong>：学会分析复杂句式结构，掌握主谓宾、定状补等语法成分的识别方法</li>
           </ul>
-          
+
           <h4 class="font-medium mt-4 mb-2 dark:text-white">
             学习建议
           </h4>

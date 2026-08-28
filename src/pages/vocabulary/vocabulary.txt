@@ -2,7 +2,7 @@
 +++
 atmosphere|n.|大气层；氛围|The approaching examination created a tense atmosphere on the campus
 hydrosphere|n.|水圈；大气中的水汽|All the water of the earth's surface is included in the hydrosphere
-lithosphere|n.|岩石圈|The lithosphere and the hydrosphere together form the earth's surface
+lithosphere|n.|岩石圈|The hydrosphere and the lithosphere together form the earth's surface
 ---
 oxygen|n.|氧气|Hydrogen and Oxygen are gases
 oxide|n.|氧化物|Oxide is a part of our daily life
@@ -187,12 +187,12 @@ valley|n.|山谷；溪谷|The valley was hidden from view in the mist
 hillside|n.|小山的山腰；山坡|The path steepened as they climed the hillside
 overlook|v.|远眺；俯瞰；未注意到|The house on the hill overlooks the village|be easily overlook 容易被忽略的
 ---
-southern|adj.|南方的|Only in the southern part of Taiwan have I seen such scenery
-southeast|n./adj.|Austria lies to the southeast of Germany
-southwest|n./adj.|Ireland is in the southwest of the British Isles
+southern|adj.|南部的；南方的|Only in the southern part of Taiwan have I seen such scenery
+southeast|n./adj.|东南方；东南部/东南方的；东南部的|Austria lies to the southeast of Germany
+southwest|n./adj.|西南方；西南部/西南方的；西南部的|Ireland is in the southwest of the British Isles
 ---
-northeast|n./adj.|Snow in October is nothing strange in northeast China
-northwest|n./adj.|There is a large hilly area in the northwest
+northeast|n./adj.|东北方；东北部/东北方的；东北部的|Snow in October is nothing strange in northeast China
+northwest|n./adj.|西北方；西北部/西北方的；西北部的|There is a large hilly area in the northwest
 eastern|adj.|东方的|The eastern situation is similarly intense
 oriental|adj.|东方的（尤其指中日）|She has studied the cultures of oriental countries
 ---
@@ -242,7 +242,7 @@ dramatic|adj.|戏剧的；引人入胜的|She made a dramatic speech at the meet
 ---
 wilderness|n.|荒野|From his attic window, he looked out over a beautiful wildernes|wild adj. 野生的；荒芜的。 attic 阁楼；顶楼
 desert|n./v.|/ˈdez.ət/ 沙漠/ /dɪˈzɜːt/遗弃|The baby's mother deserted him soon after giving birth|a cultural desert 文化沙漠
-deforest|v.|毁掉...深林|The land is severely eroded as a result of widespread deforesting and intensive farming|deforestation n. 毁林，滥伐深林
+deforest|v.|毁掉...森林|The land is severely eroded as a result of widespread deforesting and intensive farming|deforestation n. 毁林，滥伐森林
 ---
 barren|adj.|贫瘠的；荒芜的；不结果实的|That remote barren land has blossomed into rich granaries|granary n. 谷仓；粮仓
 fertile|adj.|富饶的；肥沃的|There's enough to ransform barrel coral atolls into fertile groves
@@ -1581,10 +1581,10 @@ verbal|adj.|口头的；言语的|Don't be afraid of verbal abuse or criticism.|
 syllable|n.|音节|The stress is on the last syllable.
 phoneme|n.|音位|In actual speech, a phoneme is realized phonetically as a certain phone
 vowel|n.|元音|Each language has a different vowel system
-consonant|n.|辅音|These are common consonant clusters at the beginning of words/像crack中的cr就是consonant cluster
+consonant|n.|辅音|These are common consonant clusters at the beginning of words|像 crack 中的 cr 就是 consonant cluster
 ---
 alphabet|n.|字母表；（一种语言的）全部字母|Q comes between P and R in the English alphabet
-logogram|n.|语标，缩记符（如& 、@等） ;非字母语言的字符|ACP is the logogram of English of the African, Caribbean and Pacific states
+logogram|n.|语标，缩记符（如& 、@等） ;非字母语言的字符|ACP is the logogram of English of the African, Caribbean and Pacific state|注：感觉这个例句有问题，大家自行斟酌
 vocabulary|n.|词汇|His vocabulary was sound and his grammer was excellent
 dictionary|n.|词典；字典|The dictionary is a vast treasure trove of information|treasure trove 宝库
 ---
@@ -2212,7 +2212,7 @@ appetite|n.|食欲；强烈欲望|I lost my appetite
 ---
 treat|v./n.|请客；对待；治疗/款待|It is my turn to treat us today|treatment n. 对待；处理；治疗
 cater|v.|为...提供饮食；满足...的需要|Our hotel also caters for weddings and parties
-provision|n.|供应、预备|Provision of shelter was the Red Cross's main concern for the disater victims|provisions 食品供应
+provision|n.|供应、预备|Provision of shelter was the Red Cross's main concern for the disaster victims|provisions 食品供应
 edible|adj.|可以吃的|Take something edible with you when you go there
 recipe|n.|食谱；秘诀|In the recipe, it says that I must use two eggs
 ---
@@ -2240,7 +2240,7 @@ vegetarian|n./adj.|素食者/素食的、无肉的|I've become used to a vegetar
 ---
 cutlery|n.|餐具、刀具|Knife and fork are the main cutlery used by the European people
 silver|n./adj.|银、银器/银的、银色的|She wore a silver chain around her neck
-ceramic|adj./n.|陶瓷的/陶瓷制品|The ceramic industry dates from ancient times
+ceramic|adj./n.|陶瓷的/陶瓷制品|The ceramic industry dates from the ancient times
 porcelain|n.|瓷器、瓷|The museum displays specimens of ancient Chinese porcelain
 ---
 bowl|n.|碗|I have a bowl of cereal every morning|cereal n. 谷类植物，谷物；（尤指早晨加牛奶食用的）谷类食物，麦片。a fish bowl 鱼缸
@@ -2281,7 +2281,7 @@ tobacco|n.|烟草|A high amount of money is spent on tobacco every year
 cigarette|n.|香烟|A cigarette set the dry grass on fire
 sober|adj./v.|清醒的/（使）醒酒|He was tipsy yesterday, but now he is sober|sober up （使）醒酒
 ---
-vegetable|n.|蔬菜|Is the tomato a fruit or a vegetable?
+vegetable|n.|蔬菜|Is a tomato a fruit or a vegetable?
 tomato|n.|番茄|His shirt was stained with tomato juice
 potato|n.|土豆|This salad is made up of apple, pear, potato and celery
 ---
@@ -2374,8 +2374,8 @@ wasabi|n.|山葵、山葵根|sashimi is usually served with soy sauce and wasabi
 pepper|n.|胡椒粉、柿子树|The pepper in the food causes me to sneeze
 ---
 ginger|n.|姜|The ginger should be crushed up before it is added to the boiling jam
-garlic|n.|蒜|Your breath smells of garlic
-scallion|n.|大葱|Kimchi is a well-known Korean side dish（配菜） mdke from fermented（发酵的） cabbage, radish, scallion or cucumber
+garlic|n.|蒜|Your breath smelt of garlic
+scallion|n.|大葱|Kimchi is a well-known Korean side dish（配菜） made from fermented（发酵的） cabbage, radish, scallion or cucumber
 ---
 vinegar|n.|醋|Vinegar has a acid taste
 salt|n.|盐|Salt lowers the freezing point of water
@@ -2384,7 +2384,7 @@ candy|n.|糖果|The greedy little boy ate all the candy at the party
 honey|n.|蜂蜜|We can use honey as a substitute for sugar
 ---
 flavor/flavour|n.|味道、口味、特色、风格|You may choose anyone from the six popular flavors
-sour|adj.|酸的|Most green fruits are sour
+sour|adj.|酸的|Most green fruits are sour|sour 水果酸；sore 肌肉酸痛
 sweet|adj.|甜的、愉快的|The dish tastes a bit sweet
 bitter|adj.|苦的；痛苦的；严寒的|The medicine has a bitter taste
 spicy|adj.|辣的|Which province is famous for its hot and spicy cuisine?
@@ -2426,2272 +2426,2272 @@ slice|v./n.|切成薄片、切、划/薄片|I sliced the bread
 ===
 建筑场所
 +++
-architecture|n.|建筑风格、建筑学
+architecture|n.|建筑风格、建筑学|The forbidden city is one of the world's greatest works of architecture
 erection|n.|建筑、建造|The erection of the building took several years
-structure|n.|建筑物；结构
-construct|v.|建造
-obstruct|v.|阻塞、妨碍
+structure|n.|建筑物；结构|Most linguists would say they were concerned primarily with the grammatical structure of languages
+construct|v.|建造|They are planning to construct a new highway
+obstruct|v.|阻塞、妨碍|The road was obstructed by a fallen tree
 ---
-establish|v.|建立；设立
-build|v.|建造、开发
-found|v.|创建、创办
+establish|v.|建立；设立|The minister established a commission to suggest improments in the educational system
+build|v.|建造、开发|We should study hard to build a better future for ourselves
+found|v.|创建、创办|The rich businessman founded a hospital and a school in the town where he was born
 ---
-concrete|n./adj.|混泥土/具体的、混凝土制的
-steel|n.|钢铁
-stability|n.|稳定（性）
+concrete|n./adj.|混泥土/具体的、混凝土制的|The statue rests on a concrete base
+steel|n.|钢铁|Hot steel is quenched to be hardened
+stability|n.|稳定（性）|The government has taken measures to maintain the stability of prices
 ---
-site|n.|地点
+site|n.|地点|The construction site of a new shopping mall was a hive of activity 一片繁忙的景象
 venue|n.|发生地点、举行场所|They have already told us the venue for tomorrow's match
-landmark|n.|地标
+landmark|n.|地标|He oriented himself by finding a familiar landmark
 ---
 situated|adj.|位于...的|The zoo is situated in the suburbs
-locate|v.|放置；建立；找到
+locate|v.|放置；建立；找到|The new hospital will be located near college
 reside|v.|居住|The city in which I reside is very beautiful
 ---
 inhabit|v.|居住于|Thoughts inhabit my mind
-migrate|v.|迁徙；移居
-settle|v.|解决；在...定居；使定居
+migrate|v.|迁徙；移居|More and more people migrate from one city to another to seek fortune
+settle|v.|解决；在...定居；使定居|They moved the local people and settled them in another place
 ---
-dwelling|n.|住所
-skyscraper|n.|摩天大楼
-villa|n.|乡间别墅；[英]度假别墅
+dwelling|n.|住所|He has changed his dwelling recently
+skyscraper|n.|摩天大楼|The skyscraper towers into the sky
+villa|n.|乡间别墅；[英]度假别墅|I want to buy a villa outside the city
 ---
-mansion|n.|宅第；公馆
-apartment|n.|公寓
-flat|n.|[尤英]单元房；公寓
+mansion|n.|宅第；公馆|This old mansion became a hospital
+apartment|n.|公寓|I have an apartment in downtown Manhattan
+flat|n.|[尤英]单元房；公寓|She is buying a flat close to her office
 ---
-hostel|n.|廉价招待所
+hostel|n.|廉价招待所|We found a happy crew of foreign students in the youth hostel
 lodge|v./n.|租住/小屋；度假屋|Where we lodge is the problem
-hut|n.|小屋、棚屋
-cabin|n.|小木屋、（船上的）小舱
+hut|n.|小屋、棚屋|The hut was made out of pieces of wood
+cabin|n.|小木屋、（船上的）小舱|They lived in a little log cabin in the mountains
 ---
-cellar|n.|地窖、地下室
+cellar|n.|地窖、地下室|The celler floods whenever it rains heavily
 shed|n./v.|简易房、棚/流、洒、摆脱|He built a bicycle shed
-cottage|n.|村舍、小屋
+cottage|n.|村舍、小屋|The cottage could accommodate up to six people
 ---
-nursery|n./adj.|托儿所、托儿所的
+nursery|n./adj.|托儿所、托儿所的|The nursery teacher made the children sit bold upright 笔直坐
 cradle|n.|摇篮、发源地|Ancient Greece was the cradle of western civilization|from the cradle to the grave 从生到死、一生
-shelter|n./v.|庇护所；掩蔽/庇护；遮蔽
-block|n.|街区、障碍、一块
-grid|n.|栅栏、网格、输电网
+shelter|n./v.|庇护所；掩蔽/庇护；遮蔽|These plants must be sheltered from direct sunlight
+block|n.|街区、障碍、一块|Walk two blocks down the street and go pass the city hall
+grid|n.|栅栏、网格、输电网|The city's streets form a grid
 ---
 aisle|n.|走廊、过道|Don't stand in the aisle
-porch|n.|门廊
-corridor|n.|走廊、通道
+porch|n.|门廊|A pigeon perched on our porch railing 一只鸽子栖息在我们门廊的栏杆上
+corridor|n.|走廊、通道|The corridor leads to the headmaster's office
 ---
-stair|n.|楼梯
-staircase|n.|（建筑内的）楼梯
-storey/story|n.|楼层
+stair|n.|楼梯|The child was sitting on the bottom stair
+staircase|n.|（建筑内的）楼梯|Only the staff members were allowed to use the staircase
+storey/story|n.|楼层|There's a nice-story apartment building next to the park
 layer|n.|层|There is a layer of dust on the table. Clean it before the guests arrive
 ---
 elevator|n.|[美]电梯|Her job is to operate an elevator|lift n. [英]电梯。a freight elevator 货梯
-escalator|n.|自动扶梯、滚梯
-handrail|n.|扶手、栏杆
+escalator|n.|自动扶梯、滚梯|I could never find the escalators or the door I came in
+handrail|n.|扶手、栏杆|Where necessary for safety, in alleyways and stairs for example, handrails should be fitted
 ---
 pillar|n.|柱子、中坚、栋梁|The robber tied him to a pillar|a pillar of society 社会栋梁
-column|n.|柱；（书、报纸的）栏；专栏
+column|n.|柱；（书、报纸的）栏；专栏|The dome was supported by white marble columns
 beam|n.|（能量、放射线或粒子的）束；柱|The beam of the searchlights flooded the sky over the airport|a laser beam 激光束
 ---
-vault|n.|拱顶；金库；保险库
-arch|n./v.|拱门/（使）弯成弓形
-ceiling|n.|天花板、顶棚
-eaves|n.|屋檐
-chimney|n.|烟囱
+vault|n.|拱顶；金库；保险库|The walls and vaults are decorated by marble
+arch|n./v.|拱门/（使）弯成弓形|The cat arches its back when it sees the dog
+ceiling|n.|天花板、顶棚|The traditional houses in that country have very low ceilings
+eaves|n.|屋檐|Under the eaves, I have to lower my head
+chimney|n.|烟囱|The chimney is choked up with soot and needs to be cleaned
 ---
-reception|n.|接待处
-lobby|n./v.|大厅；前厅；游说/游说||lobbyist n. 说客
-bench|n.|长凳||the bench 法官职位
+reception|n.|接待处|You can leave your key at reception
+lobby|n./v.|大厅；前厅；游说/游说|Please wait for me in the lobby of the hotel|lobbyist n. 说客
+bench|n.|长凳|An old man sat on the park bench and fed the pigeons|the bench 法官职位
 ---
-parlour/parlor|n.|客厅
-fireplace|n.|壁炉
-radiator|n.|暖气设备
-living room|n.|客厅、起居室
-cabinet|n.|储藏柜、内阁||a cabinet meeting 内阁会议
+parlour/parlor|n.|客厅|The parlor has been decorated delicately
+fireplace|n.|壁炉|She edged her chair closer to the fireplace|edge 缓慢地移动
+radiator|n.|暖气设备|He tossed his coat on the chair and warmed his hands at a radiator
+living room|n.|客厅、起居室|The dining room is next to the living room
+cabinet|n.|储藏柜、内阁|She needs a cherry cabinet in her room|a cabinet meeting 内阁会议
 ---
-balcony|n.|阳台；（剧院的）楼座
-terrace|n.|露天平台、大阳台
-kitchen|n.|厨房
+balcony|n.|阳台；（剧院的）楼座|All bedrooms have private bathrooms and balconies
+terrace|n.|露天平台、大阳台|Do you want to sit at a table on the terrace
+kitchen|n.|厨房|I have to mop the kitchen floor at least once a day
 ---
-lavatory|n.|盥洗室、厕所
-toilet|n.|抽水马桶；[英]厕所
-bath|n.|洗澡；[英]浴缸||bathe v. 用水清洗
-basin|n.|盆；盆地
+lavatory|n.|盥洗室、厕所|The use of the lavatory is suspended during takeoff
+toilet|n.|抽水马桶；[英]厕所|Every flat has its own toilet
+bath|n.|洗澡；[英]浴缸|He has a cold bath every day|bathe v. 用水清洗
+basin|n.|盆；盆地|This basin is made of iron
 ---
-reserve|n./v.|储备；自然保护区/预订||reservoir n. 水库
-store|n./v.|商店；贮存物/贮存
-mall|n.|购物中心
-complex|n.|综合建筑群
+reserve|n./v.|储备；自然保护区/预订|I have reserved a room for you at the hotel|reservoir n. 水库
+store|n./v.|商店；贮存物/贮存|When he got into the convenience store, he saw the long lines
+mall|n.|购物中心|The local kids often hang out at the mall
+complex|n.|综合建筑群|A new sports and leisure complex will open next month
 ---
-supermarket|n.|超市
+supermarket|n.|超市|A variety of foods are sold at a supermarket
 booth|n.|售货摊；电话亭；小隔间|Would you please watch over my booth?请照料一下我的摊位号码？|a telephone booth 电话亭。a photo booth 自助快照亭
-casino|n.|赌场
-studio|n.|演播室；工作室；单间公寓
+casino|n.|赌场|The city of dreams casino does not seem worried about the decline in tour groups
+studio|n.|演播室；工作室；单间公寓|The studio was filled with the scent of wild flowers
 ---
-downtown|n./adj.|市中心/市中心的
-urban|adj.|城市的
-peripheral|adj./n.|外围的/外围设备||periphery n. 外围；边缘
-vicinity|n.|附近；附近地区
+downtown|n./adj.|市中心/市中心的|Most of the old buildings in the downtown were torn down
+urban|adj.|城市的|Both urban and rural areas are more and more prosperous
+peripheral|adj./n.|外围的/外围设备|The peripheral parts of the city are poor|periphery n. 外围；边缘
+vicinity|n.|附近；附近地区|The stolen car was found in the vicinity of the station
 ---
-room|n.|房间；空间
-void|n./adj.|空间；空白；空虚/空的
-spacious|adj.|宽敞的
-airtight|adj.|密封的；不透气的
+room|n.|房间；空间|There is no room for a table in my bedroom
+void|n./adj.|空间；空白；空虚/空的|The amusement park will fill a void in this town, which has little entertainment for children
+spacious|adj.|宽敞的|The hotel room is neither spacious nor comfortable
+airtight|adj.|密封的；不透气的|The whole room is airtight
 ---
-expanse|n.|广阔；辽阔
-plaza|n.|广场；购物中心
-castle|n.|城堡
+expanse|n.|广阔；辽阔|There was a vast expanse of desert before us
+plaza|n.|广场；购物中心|The plaza is crammed with people|cram v. 塞满、挤满
+castle|n.|城堡|The ancient castle commands a fine view of the town
 ---
-carpenter|n.|木匠
-mason|n.|石匠；泥瓦匠
-tile|n.|瓦；瓷砖
-brickwork|n.|砖结构
+carpenter|n.|木匠|The carpenter charged ninety dollars for the job
+mason|n.|石匠；泥瓦匠|He asked the mason to make him a tombstone
+tile|n.|瓦；瓷砖|Clay is used to make things like pots and tiles
+brickwork|n.|砖结构|There is a weird crack in the brickwork
 ---
-suspension|n.|暂缓；暂令停职、停赛
-hook|n.|钩；钩状物；勾拳
-lever|n.|杠杆；操纵杆
-pole|n.|竿；杆
-scaffold|n.|脚手架；绞刑架
+suspension|n.|暂缓；暂令停职、停赛|I think her suspension from the team is a very harsh punishment
+hook|n.|钩；钩状物；勾拳|Hang your coat on the hook
+lever|n.|杠杆；操纵杆|Push the lever and the machine will start
+pole|n.|竿；杆|The hut is made of poles covered with grass mats
+scaffold|n.|脚手架；绞刑架|The worker fell down from the scaffold
 ---
-infrastructure|n.|基础设施
-apparatus|n.|机械；装置
-crane|n.|起重机；鹤
+infrastructure|n.|基础设施|The local government is too poor to invest in social welfare programs, new infrastructure or anything else
+apparatus|n.|机械；装置|A new piece of apparatus was used in the experiment
+crane|n.|起重机；鹤|We used a crane to lift a slab of concrete
 ---
-malfunction|v.|发生故障
-maintain|v.|维持；维修；坚称
-fix|v.|修理；使固定
+malfunction|v.|发生故障|The computer malfunctioned and printed out wrong words
+maintain|v.|维持；维修；坚称|It is absolutely vital that food supplies should be maintained
+fix|v.|修理；使固定|My watch has stopped. Can you fix it?
 ---
-mend|v.|修理；（使）康复
-modify|v.|稍作修改
-trim|v./adj.|修剪；装饰/整齐的、整洁的
+mend|v.|修理；（使）康复|It won't take long to mend the car
+modify|v.|稍作修改|We have to modify our plan a little bit
+trim|v./adj.|修剪；装饰/整齐的、整洁的|They trimmed their Christmas tree and put strings of color lights on it
 ---
-weld|v.|焊接；使紧密结合
-saw|n.|锯
-screw|n.|螺丝钉；螺旋架
-drill|n./v.|钻机；反复练习/钻孔；训练
+weld|v.|焊接；使紧密结合|His job is to weld all those parts together
+saw|n.|锯|The electric saw winds when my uncle uses it to cut the fallen tree
+screw|n.|螺丝钉；螺旋架|Turn the screw to the right to tighten it
+drill|n./v.|钻机；反复练习/钻孔；训练|The Saudi government has announced plans to drill for water in the desert
 plumb|n./v.|（表示垂直度的）铅锤/用铅锤线校正|We need to plumb the line
 ---
-viaduct|n.|高架桥
-span|n.|跨距；跨度；持续时间||span of life 寿命
-dam|n./v.|水坝/控制、抑制
+viaduct|n.|高架桥|An overhead road for cars or trains is called a viaduct
+span|n.|跨距；跨度；持续时间|The bridge has a clear span of 40 meters|span of life 寿命
+dam|n./v.|水坝/控制、抑制|A new dam is under construction at the valley
 ---
-assemble|v.|组装；装配
-install|v.|安装
+assemble|v.|组装；装配|She assembled the bookshelf all by herself
+install|v.|安装|We're installing a new heating system
 furnish|v.|为...配备家具陈设|The house is well furnished
 ---
-placement|n.|放置、布置
-layout|n.|设计；布局
-design|v./n.|设计；计划/设计
+placement|n.|放置、布置|The placement of the buttons and knobs in the car is well thought out
+layout|n.|设计；布局|The new page layout is appealing to teenagers
+design|v./n.|设计；计划/设计|He has already designed a good excuse for not attending the conference
 ---
-entrance|n.|入口；进入权
-entry|n.|进入；进入权
-enter|v.|进入
-exit|n./v.|出口；退场；离去/离去
+entrance|n.|入口；进入权|I'll meet you at the entrance of the zoo tomorrow
+entry|n.|进入；进入权|He pretended not to observe our entry
+enter|v.|进入|Please knock on the door before you enter
+exit|n./v.|出口；退场；离去/离去|I was eventually granted an exit visa
 ---
-outside|adj./n.|外部的/外表
-outward|adj./adv.|向外的/向外
-exterior|n./adj.|外部；外观/外部的
-external|adj.|外来的；外面的；对外的
+outside|adj./n.|外部的/外表|He had a tough outside but a kind heart
+outward|adj./adv.|向外的/向外|Frost consists of tiny crystals of ice, which grow outward from a solid surface
+exterior|n./adj.|外部；外观/外部的|The designer gives a design for the exterior of the container
+external|adj.|外来的；外面的；对外的|The external sector has improved performance significantly during the period
 ---
-inner|adj.|内部的；内心的
-interior|n./adj.|内部/内部的||interior design 室内设计
-inward|adj./adv.|向内的；内心的/向内
-internal|adj.|内部的；自身的；国内的
+inner|adj.|内部的；内心的|I can feel the inner peace again
+interior|n./adj.|内部/内部的|Interior design is a very promising industry nowadays|interior design 室内设计
+inward|adj./adv.|向内的；内心的/向内|The expedition discovered an inward passage
+internal|adj.|内部的；自身的；国内的|Every theory has its internal logic
 ===
 交通旅行
 +++
-navigate|v.|航行；横渡
-voyage|n.|航海，航行；旅行|He goes on a voyage on a warship in the name of the government
-aviation|n.|航空；航空学；航空工业
+navigate|v.|航行；横渡|He was the first man who navigated the Atlantic alone
+voyage|n.|航海，航行；旅行|He goes on a voyage on a warship in the name of the government|warship n. 军舰
+aviation|n.|航空；航空学；航空工业|He was a pilot in the early days of aviation
 ---
-journey|n.|旅行；历程
-travel|n./v.|旅行/旅行
-safari|n.|观兽旅行
-parade|v./n.|游行；炫耀/庆祝游行；列队进行；炫耀
-haunt|v./n.|（鬼魂等）常出没于/常去的地方
+journey|n.|旅行；历程|I wish a pleasant journey to you
+travel|n./v.|旅行/旅行|During his travels, he met many interesting people
+safari|n.|观兽旅行|We'll go on safari in Africa after the wedding
+parade|v./n.|游行；炫耀/庆祝游行；列队进行；炫耀|The sports meeting began with a parade for all the competing teams
+haunt|v./n.|（鬼魂等）常出没于/常去的地方|This cafe used to be my favorite haunt
 ---
-attraction|n.|吸引；具有吸引力的事物
-memorial|n./adj.|纪念碑/纪念的；悼念的
-pyramid|n.|金字塔；棱锥体
+attraction|n.|吸引；具有吸引力的事物|The main attraction in this amusement park is a large swimming pool with salt water
+memorial|n./adj.|纪念碑/纪念的；悼念的|A memorial for victims of the blast was built
+pyramid|n.|金字塔；棱锥体|The ancient pyramid in Egypt is one of the wonders of the world
 ---
-port|n.|港口；左舷
-visa|n.|签证
-traffic|n.|交通；车流
+port|n.|港口；左舷|The boy often watched the boats return to port in the late afternoon
+visa|n.|签证|You need a visa to enter that country
+traffic|n.|交通；车流|Traffic reaches a peak between 8 and 9 in the morning
 ---
-airline|n.|航空公司
-airplane|n.|飞机
-helicopter|n.|直升机
-jet|n.|喷气式飞机；喷气口
-parachute|n.|降落伞
+airline|n.|航空公司|The airline launched a European route for the first time
+airplane|n.|飞机|An airplane engine is a complex machanism
+helicopter|n.|直升机|The president helicoptered to that city yesterday
+jet|n.|喷气式飞机；喷气口|Developing the supersonic jet was quite an accomplishment
+parachute|n.|降落伞|The parachutes in the air look like colorful mushrooms
 ---
-flight|n.|飞行；航班
-pilot|n.|飞行员
-passenger|n.|乘客
+flight|n.|飞行；航班|I'll book a direct flight to Shanghai for you
+pilot|n.|飞行员|A pilot must stay alert for the changes in weather
+passenger|n.|乘客|The baggage allowance per passenger is 25 kilograms
 ---
-baggage|n.|（尤美）行李
-luggage|n.|行李
-suitcase|n.|手提箱
-carry-on|n./adj.|（可随身携带上飞机的）小包/随身携带上飞机的
+baggage|n.|（尤美）行李|We may have lost some pieces of baggage, so we want to make a lost-baggage report
+luggage|n.|行李|I've just been informed that my luggage had already arrived
+suitcase|n.|手提箱|Her suitcase is stuffed with her clothes
+carry-on|n./adj.|（可随身携带上飞机的）小包/随身携带上飞机的|I have two carry-on bags with me
 ---
-rack|n.|挂物架；置物架
-freight|n./v.|货运；货物/运送（货物）
-fare|n.|车费；路费
+rack|n.|挂物架；置物架|He put his bag on the luggage rack
+freight|n./v.|货运；货物/运送（货物）|We can send these goods by air freight or by sea freight
+fare|n.|车费；路费|He didn't have enough money for the railway fare
 ---
-atlas|n.|地图册；地图集
-route|n.|路线
-itinerary|n.|路线；行程
+atlas|n.|地图册；地图集|Check where Sydney is on your atlas
+route|n.|路线|We came by a longer route than usual
+itinerary|n.|路线；行程|We have some more places to visit on our itinerary
 ---
-passage|n.|通过；通道；走廊
-intersection|n.|十字路口；交叉路口
-cross|n./v.|十字形；十字架/穿过
+passage|n.|通过；通道；走廊|The bridge is not strong enough to allow for the passage of vehicles
+intersection|n.|十字路口；交叉路口|The town lies at the intersection of three motorways
+cross|n./v.|十字形；十字架/穿过|It's very dangerous for children to cross a busy road
 ---
-way|n.|路；方式
-path|n.|小路
-lane|n.|小巷；车道
-avenue|n.|大街；途径
-highway|n.|[尤美]公路
+way|n.|路；方式|I'm on my way to the grocery
+path|n.|小路|We bumped up and down along the gravel path
+lane|n.|小巷；车道|There are many small lanes in the quiant town
+avenue|n.|大街；途径|One of the world's most beautiful avenues is the Champs-Élysées in Paris
+highway|n.|[尤美]公路|A four-lane highway connects the two towns
 ---
-curb|n.|路缘；起控制作用的事物
-signpost|n.|路标
-pave|v.|铺（路或地面）
+curb|n.|路缘；起控制作用的事物|I stopped and stood at the curb, trying to breathe
+signpost|n.|路标|The signpost showed us the right road to follow
+pave|v.|铺（路或地面）|The road was paved with cobblestones
 ---
-vehicle|n.|车辆；交通工具；手段；工具
-auto|n.|汽车
-express|n./v./adj.|特快列车；快递服务/表示/特快的
+vehicle|n.|车辆；交通工具；手段；工具|Subway is a convenient vehicle for white-collar workers
+auto|n.|汽车|The auto industry has brought many people to Detroit
+express|n./v./adj.|特快列车；快递服务/表示/特快的|We have to change here for the express train
 ---
-tram|n.|[尤英]有轨电车||[US]streetcar/trolley
-coach|n./v.|[英]长途汽车；教练；私人教师/训练
-ambulance|n.|救护车
+tram|n.|[尤英]有轨电车|If you want to go to that place, you can travel by tram|[US]streetcar/trolley
+coach|n./v.|[英]长途汽车；教练；私人教师/训练|We went to New York City by coach
+ambulance|n.|救护车|An ambulance was racing by with its siren wailing|race by 飞驰而过 wail v. 哀号、嚎叫
 ---
-truck|n.|卡车；敞篷火车
-lorry|n.|[英]卡车
-van|n.|厢式货车；客货车
-wagon|n.|四轮运货马车（或牛车）；[英]（火车的）火车车厢
-carriage|n.|四轮马车；[英]（客运火车的）车厢
+truck|n.|卡车；敞篷火车|They transported the goods by truck
+lorry|n.|[英]卡车|A heavy lorry is floundering in deep snow
+van|n.|厢式货车；客货车|As the car turned the corner, it collided with a van
+wagon|n.|四轮运货马车（或牛车）；[英]（火车的）火车车厢|An ox pulls a wagon into the village
+carriage|n.|四轮马车；[英]（客运火车的）车厢|The carriage, which he had ordered, arrived, and we drove off
 ---
-tractor|n.|拖拉机；牵引力
-cart|n.|货运马车；手推车；购物车
-pedicab|n.|（人力）三轮车
-cycle|v./n.|骑/周期；自行车
+tractor|n.|拖拉机；牵引力|The tractor has been demaged owing to rough usage
+cart|n.|货运马车；手推车；购物车|A heavy cart rumbled down the street
+pedicab|n.|（人力）三轮车|They hopped on a pedicab and toured the park
+cycle|v./n.|骑/周期；自行车|In many universities, students cycle from their dorms to the classroom or library
 ---
-garage|n.|汽车修理厂；车库
-motor|n./adj.|发动机/机动的
-horsepower|n.|马力
-wheel|n.|方向盘；车轮
+garage|n.|汽车修理厂；车库|My car broke down, and it has been towed to a garage
+motor|n./adj.|发动机/机动的|If the battery is dead, the motor won't be started
+horsepower|n.|马力|The horsepower of the engine is not very impressive
+wheel|n.|方向盘；车轮|The driver slumped over the steering wheel
 ---
-brake|n./v.|车闸；刹车/刹车
-tire/tyre|n.|轮胎
-honk|n./v.|汽车喇叭声；鹅叫声/按（汽车喇叭）
+brake|n./v.|车闸；刹车/刹车|The car in front of me stopped suddenly, and I had to brake sharply
+tire/tyre|n.|轮胎|My uncle jacked up his car to fix a flat tire
+honk|n./v.|汽车喇叭声；鹅叫声/按（汽车喇叭）|The drivers honked their horns, hoping to disperse the crowd in the streets
 ---
-crew|n.|全体工作人员；一组工作人员
-captain|n.|船长；队长
-steward|n.|男乘务员；管家
+crew|n.|全体工作人员；一组工作人员|I'd like to thank you on your behalf of the crew
+captain|n.|船长；队长|The captain of the sinking ship used flares to attract the attention of the coast guard
+steward|n.|男乘务员；管家|He is a steward of that great mansion
 ---
-emergency|n./adj.|紧急事件/应急的
-wreck|v./n.|使失事；破坏/失事的船只；残破的东西
-crash|v.|撞击；崩溃；破产
-crush|v./n.|压碎、压坏/拥挤的人群；迷恋；迷恋对象
-dash|v.|猛冲；猛摔
+emergency|n./adj.|紧急事件/应急的|He has the ability to keep calm in emergencies
+wreck|v./n.|使失事；破坏/失事的船只；残破的东西|Because of the tsunami, the coast was a wreck
+crash|v.|撞击；崩溃；破产|The rocks crash down onto the car
+crush|v./n.|压碎、压坏/拥挤的人群；迷恋；迷恋对象|There was such a crush on the bus that I could hardly breathe
+dash|v.|猛冲；猛摔|He dashed the bowl to bits against the ground
 ---
-vanish|v.|突然消失；绝迹
-disappear|v.|失踪；消失
-hazard|n./v.|危险/使冒风险
+vanish|v.|突然消失；绝迹|He seemed to vanish into thin air
+disappear|v.|失踪；消失|He has disappeared for three years
+hazard|n./v.|危险/使冒风险|There are many hazards in a journey across the Arctic
 ---
-harbour/harbor|n.| 港口
-dock|n.|码头；船坞
-anchor|n.|锚
+harbour/harbor|n.| 港口|Our hotel room overlooked a pretty little harbour
+dock|n.|码头；船坞|The ship's hull scraped along the side of the dock
+anchor|n.|锚|We raised the anchor and set sail during the night|set sail 启航
 ---
-submerge|v.|（使）浸没；掩盖
-sailor|n.|水手；海员
-seaman|n.|海员；水手
+submerge|v.|（使）浸没；掩盖|I watched the submarine submerge
+sailor|n.|水手；海员|A sailor is at the mercy of the weather|at the mercy of 受...支配，任凭...摆布
+seaman|n.|海员；水手|There are many skilled seamen on our ship
 ---
-carrier|n.|航空母舰；运输工具
-steamer|n.|汽船；轮船
-liner|n.|邮轮；客轮
+carrier|n.|航空母舰；运输工具|The missile is launched from the aircraft carrier
+steamer|n.|汽船；轮船|The steamer arrived at the harbor this morning
+liner|n.|邮轮；客轮|The liner has been refitted from stern to stern 从头到尾整修
 ---
-vessel|n.|大船；舰；容器；器皿；血管
-ferry|n./v.|渡船/渡运
-sail|v.|航行；驾驶（帆船）
+vessel|n.|大船；舰；容器；器皿；血管|We haved cited the vessel and are following it
+ferry|n./v.|渡船/渡运|We can take the ferry that crosses the river every hour
+sail|v.|航行；驾驶（帆船）|His ship has been given the all-clear to sail
 ---
-raft|n.|木筏；木排
-canoe|n.|独木舟
-oar|n./v.|桨/用桨划
+raft|n.|木筏；木排|After a series of adventures alone on a raft, he eventually reached the village
+canoe|n.|独木舟|We crossed the lake in a canoe
+oar|n./v.|桨/用桨划|In dragon boat rowing, each paddler has one oar
 ---
-deck|n./v.|甲板/装饰
-turbine|n.|涡轮机
-propeller|n.|螺旋桨，推进器
+deck|n./v.|甲板/装饰|The deck of the sailing ship was made of thick planks
+turbine|n.|涡轮机|The turbine is spun by the high pressure gases
+propeller|n.|螺旋桨，推进器|The propeller starts to spin around
 ---
-stern|n./adj.|船尾/严厉的，苛刻的；严峻的，棘手的
-aboard|adv.|在（船、飞机等）上
-embark|v.|上船、飞机等；开始做
+stern|n./adj.|船尾/严厉的，苛刻的；严峻的，棘手的|She seated herself in the stern
+aboard|adv.|在（船、飞机等）上|All passengers aboard fell into the river
+embark|v.|上船、飞机等；开始做|They embarked at Liverpool for New York
 ---
-channel|n.|频道；航道；海峡
-canal|n.|运河；（人体内输送食物、气体等的）管
-ditch|n./v.|沟、渠/抛弃
+channel|n.|频道；航道；海峡|The English Channel is between France and England
+canal|n.|运河；（人体内输送食物、气体等的）管|The canal is now open to shipping
+ditch|n./v.|沟、渠/抛弃|When the road became impassable, they ditched their car and walked
 ---
-railroad|n.|[美]铁路；铁路公司
-railway|n.|[英]铁路；铁路系统
-locomotive|n.|火车头；机车
+railroad|n.|[美]铁路；铁路公司|The building of the railroad is progressing
+railway|n.|[英]铁路；铁路系统|The goods were sent to you by railway
+locomotive|n.|火车头；机车|The locomotive is detached from the train
 ---
-subway|n.|[英]地下通道；[美]地铁
-underground|adj./n.|地下的；秘密的/[英]地铁
-tunnel|n.|隧道、地道
-rail|n.|栏杆；铁路系统
+subway|n.|[英]地下通道；[美]地铁|There is a new subway being built
+underground|adj./n.|地下的；秘密的/[英]地铁|There is an underground passage leading to the old house
+tunnel|n.|隧道、地道|The train rolled into a tunnel and everything went black
+rail|n.|栏杆；铁路系统|The man was holding onto the rail as he walked down the stairs
 ---
-depart|v.|离开；启程
-arrive|v.|到达；取得成功
-destination|n.|目的地；终点
+depart|v.|离开；启程|When does the next train depart?
+arrive|v.|到达；取得成功|You must arrive at the airport at least two hours in advance
+destination|n.|目的地；终点|We eventually arrived at our destination
 ---
-delay|n./v.|耽搁；延期/使耽搁；使延期
-postpone|v.|推迟；使延期
-defer|v.|推迟；延期
+delay|n./v.|耽搁；延期/使耽搁；使延期|We have decided to delay our holiday until September
+postpone|v.|推迟；使延期|The match was postponed from March the 5th to March the 19th
+defer|v.|推迟；延期|We have to defer our departure because of the snowstorm
 ---
-lull|n./v.|暂停；暂时平静期/使昏昏欲睡
-expire|v.|期满；气绝；死亡
-due|adj.|到期的；预期的||overdue adj. 过期未完成的
+lull|n./v.|暂停；暂时平静期/使昏昏欲睡|The monotonous sound of the train's movement lulled me to sleep
+expire|v.|期满；气绝；死亡|My passport is about to expire
+due|adj.|到期的；预期的|If you are going to the library, would you mind returning this book for me? It's due today|overdue adj. 过期未完成的
 ---
-postage|n.|邮费；邮资
-stamp|n./v.|邮票；印章/贴邮票；盖章
-envelope|n.|信封
-mail|n./v.|邮件；邮包；邮政/邮寄
+postage|n.|邮费；邮资|What is the postage for an airmail letter
+stamp|n./v.|邮票；印章/贴邮票；盖章|You can buy a stamp over there and affix it to the postcard
+envelope|n.|信封|He glued a stamp onto the envelope
+mail|n./v.|邮件；邮包；邮政/邮寄|She opened her mail and took out a vase carefully
 ---
-packet|n.|包装盒；小件包裹
-package|n./v.|包裹；盒；包/包装
-bind|v.|捆；绑
+packet|n.|包装盒；小件包裹|The government has imposed an additional tax on a packet of cigarettes
+package|n./v.|包裹；盒；包/包装|The old town was packaged to attract tourists
+bind|v.|捆；绑|Love rules without a sword and binds without a chord
 ---
-parcel|v./n.|打包；包/土地的一块；包裹
-load|v./n.|装载；装满/负荷；大量
-burden|v./n.|使负担/重担；负担
+parcel|v./n.|打包；包/土地的一块；包裹|He parcelled up the books
+load|v./n.|装载；装满/负荷；大量|The lorry was carrying a load of pineapples
+burden|v./n.|使负担/重担；负担|It's a burden I have been carrying for a long time
 ---
-transfer|v.|迁移；转移；调动
-transmit|v.|传送；传染；传播；传输
-transit|v./n.|通过；运送/运输；通行；过境；中装
+transfer|v.|迁移；转移；调动|The cat has transferred her affection to her new master
+transmit|v.|传送；传染；传播；传输|Parents transmit some of their values and ideas to their children
+transit|v./n.|通过；运送/运输；通行；过境；中转|Transit passengers, please go to the transit lounge
 ---
-deliver|v.|传送；递送
-convey|v.|运送；输送；表达；传递
-speed|n.|速度；迅速
-velocity|n.|速度
-swift|adj.|迅速的；敏捷的
+deliver|v.|传送；递送|You don't have to go out into the rain since the store delivers for free
+convey|v.|运送；输送；表达；传递|It's hard to convey my feelings in words
+speed|n.|速度；迅速|The police advised motorists to reduce their speed because of the fog
+velocity|n.|速度|The velocity of light is about 300,000 kilometers per second
+swift|adj.|迅速的；敏捷的|With the failure of the peace talks, all hopes of a swift end to the war have flown out the window
 ===
 国家政府
 +++
-republic|n.|共和国；共和政体
-Marxism|n.|马克思主义
-socialism|n.|社会主义
-communism|n.|共产主义
+republic|n.|共和国；共和政体|He was one of the architects of the republic
+Marxism|n.|马克思主义|The essence of Marxism is seeking truth from facts
+socialism|n.|社会主义|Let us do our best to build socialism
+communism|n.|共产主义|Communism is based on Marxism
 ---
-regime|n.|统治制度；政权、政体
-government|n.|政府、政体、统治
-authority|n.|权力；权威人士||the authorities 当局
-political|adj.|政治的；政党的
-hierarchy|n.|等级制度；统治集团
+regime|n.|统治制度；政权、政体|The regime got rid of most of its opponents
+government|n.|政府、政体、统治|He is a man of some influence in the government
+authority|n.|权力；权威人士|The government is the highest authority in a country|the authorities 当局
+political|adj.|政治的；政党的|The British political system has evolved over several centuries
+hierarchy|n.|等级制度；统治集团|There is a rigid hierarchy of power in that country
 ---
-democracy|n.|民主、民主制度；民主国家
-bureaucracy|n.|官僚主义；官僚作风
-egalitarian|adj./n.|平等主义的/平等主义者
-materialism|n.|唯物主义；唯物论
+democracy|n.|民主、民主制度；民主国家|The military government promised to restore democracy within one year
+bureaucracy|n.|官僚机构；官僚主义；官僚作风|The government promised to reorganize the bureaucracy
+egalitarian|adj./n.|平等主义的/平等主义者|Clearly, the egalitarian society remains a dream
+materialism|n.|唯物主义；唯物论|Both of them believed in Marxism and materialism
 ---
-revolution|n.|革命；巨大变化
-reform|v./n.|改革、改良；改过自新/改革、改良
-process|n./v.|过程；进程/处理；加工；列队前进
-conservative|adj./n.|保守的/保守党员
-meltdown|n.|堆芯熔毁；崩溃
+revolution|n.|革命；巨大变化|The invention of aircraft caused a revolution in our ways of traveling
+reform|v./n.|改革、改良；改过自新/改革、改良|He promised to reform if given another chance
+process|n./v.|过程；进程/处理；加工；列队前进|They went over every process again, but couldn't find the cause of the problem
+conservative|adj./n.|保守的/保守党员|The researchers made a conservative estimation of the population of New Delhi
+meltdown|n.|堆芯熔毁；崩溃|The commentator sees a bright side to the financial meltdown
 ---
-municipal|adj.|市政的，地方政府的
-neutral|adj.|中立的；中立国的
-bilateral|adj.|双边的
+municipal|adj.|市政的，地方政府的|He went to a municipal university
+neutral|adj.|中立的；中立国的|He is neutral in this argument and doesn't care who wins
+bilateral|adj.|双边的|They have signed a bilateral peace treaty
 ---
-arena|n.|竞技场、运动场；舞台、活动领域
-flag|n.|旗
-banner|n.|横幅、标语
+arena|n.|竞技场、运动场；舞台、活动领域|He withdrew from the political arena
+flag|n.|旗|Flags were fluttering in the wind
+banner|n.|横幅、标语|Banners demanding an immediate ceasefire are flying in the city's main square
 ---
-president|n.|总统；校长；董事长
-premier|n./adj.|总理、首相/首要的，第一的
-minister|n.|部长；大臣；公使
-secretary|n.|秘书、书记员、大臣
+president|n.|总统；校长；董事长|When the president of the country retired, the vice-president was elevated to his position
+premier|n./adj.|总理、首相/首要的，第一的|The premier deals with important state affairs
+minister|n.|部长；大臣；公使|The minister can only act in this matter with the sanction of parliament
+secretary|n.|秘书、书记员、大臣|The new secretary is being lectured for the poor quality of her work
 ---
-parliament|n.|议会、国会
-senate|n.|大学理事会||the Senate 参议院
-conference|n.|（常持续数日的大型正式）会议；正式商谈
-meeting|n.|会议；会面
+parliament|n.|议会、国会|He lost his seat in the parliament at the election
+senate|n.|大学理事会|The bill was approved by both the House and the Senate|the Senate 参议院
+conference|n.|（常持续数日的大型正式）会议；正式商谈|The world's conference on human rights discussed the common problems of mankind and advanced human rights work around the world
+meeting|n.|会议；会面|I have written down the date of the next meeting in my diary
 ---
-headquarters|n.|总部，总公司；司令部
-delegation|n.|代表团；委派
-behalf|n.|[on ~ of sb.]代表某人
+headquarters|n.|总部，总公司；司令部|The company's headquarters is in Paris
+delegation|n.|代表团；委派|The delegation ended their visit to China on March the 30th
+behalf|n.|[on ~ of sb.]代表某人|The president signed the document on behalf of the school
 ---
-police|n.|警察||the police 警方
-statesman|n.|政治家
-mayor|n.|市长
+police|n.|警察|His strange behavior made the police suspicious|the police 警方
+statesman|n.|政治家|He will go down in history as a great statesman|go down in history 名垂青史
+mayor|n.|市长|The mayor is determined to clean up the city
 ---
-service|n.|服务
-office|n.|办公室；要职；官职；[Office]部、局、厅
-bureau|n.|局、处、科；办事处
-department|n.|（政府的）部门；（大学的）系、所
+service|n.|服务|The volunteers for community service are doing a good job
+office|n.|办公室；要职；官职；[Office]部、局、厅|Now he holds office in the foreign ministry
+bureau|n.|局、处、科；办事处|The Bureau of Land Management is not so far from here
+department|n.|（政府的）部门；（大学的）系、所|He worked in the community welfare department
 ---
-harness|v.|利用；控制
-administration|n.|管理；行政
-dominate|v.|支配；控制；占优势
-power|n.|能源；权力；政权；能力
+harness|v.|利用；控制|Some scientists are working hard at how tide can be harnessed to produce electricity
+administration|n.|管理；行政|You will need some experience in administration before you can run the department
+dominate|v.|支配；控制；占优势|A great man can dominate others by force of character
+power|n.|能源；权力；政权；能力|A person should rely upon his or her own power
 ---
-influence|n./v.|影响；作用/影响
-affect|v.|影响；打动；使悲伤
+influence|n./v.|影响；作用/影响|I was influenced by my teacher and chose to study science at college
+affect|v.|影响；打动；使悲伤|The disease affects the central nervous system
 importance|n.|重要，重要性|The police officer emphasised the importance of careful driving|important adj. 重要的；有势力的。realise the importance 意识到重要性
-significance|n.|重要性；意义
+significance|n.|重要性；意义|The fact has little significance for us
 ---
-organization/organisation|n.|组织；团体；机构
-association|n.|协会；团体；关联
-union|n.|联合；联盟；工会
+organization/organisation|n.|组织；团体；机构|They have established a student organization
+association|n.|协会；团体；关联|Have you ever joined the parent teacher association?
+union|n.|联合；联盟；工会|The largest teachers' union supports the education reforms
 ---
-community|n.|社区；群体；（生物的）群落
-consortium|n.|财团；联营企业
-league|n.|联赛；联盟；同盟
+community|n.|社区；群体；（生物的）群落|To host the Olympics Games, Beijing expanded its English speaking community
+consortium|n.|财团；联营企业|Several big companies have formed a consortium
+league|n.|联赛；联盟；同盟|Our club is a member of the football league
 ---
-institution|n.|机构
-unite|v.|联合；团结
-unique|adj.|独一无二的；唯一的；独特的
+institution|n.|机构|Universities are educational institutions
+unite|v.|联合；团结|All parties should unite their efforts to bring peace
+unique|adj.|独一无二的；唯一的；独特的|Each person's fingerprints are unique
 ---
-nation|n.|国家；民族；国民
-global|adj.|全球的；全世界的
-worldwide|adj.|世界范围的；遍及全球的
-federal|adj.|联邦的；联合的
+nation|n.|国家；民族；国民|My judgment may be faulty, but my loyalty to the nation could not be questioned
+global|adj.|全球的；全世界的|In the coming decades, the pacific rim will become the main impetus of the global economy
+worldwide|adj.|世界范围的；遍及全球的|The money came from worldwide contribution
+federal|adj.|联邦的；联合的|Switzerland is a federal state in Europe
 ---
-foreign|adj.|外国的；外来的；外交的
-overseas|adj./adv.|海外的；外国的/向海外；在海外
-abroad|adv.|到国外；在国外；广为流传
+foreign|adj.|外国的；外来的；外交的|The new policy helped us to attract a lot of foreign investment
+overseas|adj./adv.|海外的；外国的/向海外；在海外|The overseas students were concerned about the destiny of their motherland
+abroad|adv.|到国外；在国外；广为流传|The news spread abroad
 ---
-civil|adj.|公民的；国内的；民用的；斯文的
-emigrate|v.|移居国外
-immigrate|v.|（从外地）移居；移入
+civil|adj.|公民的；国内的；民用的；斯文的|Gone With the Wind, a film about American Civil War, is still regarded as one of the best Hollywood films
+emigrate|v.|移居国外|They did not receive the permission to emigrate to the United States
+immigrate|v.|（从外地）移居；移入|Many British colonists immigrated to the new world
 ---
-reign|n./v.|君主统治的时期/统治
-puppet|n.|玩偶；傀儡
-throne|n.|王位；宝座
-crown|n./v.|王冠/为...加冕
-wreath|n.|花环；花冠；花圈
+reign|n./v.|君主统治的时期/统治|The reign of Queen Victoria lasted more than 60 years
+puppet|n.|玩偶；傀儡|Are we the puppets of fate?
+throne|n.|王位；宝座|He was only eight when he ascended the throne
+crown|n./v.|王冠/为...加冕|They crowned him shortly after the old king's death
+wreath|n.|花环；花冠；花圈|A group of students placed a wreath at the tomb of the national hero
 ---
-colony|n.|殖民地
-liberty|n.|自由
-independence|n.|独立；自立
+colony|n.|殖民地|Britain lost its American colonies in a revolution
+liberty|n.|自由|Those prisoners are dreaming of liberty
+independence|n.|独立；自立|The country attained its independence in 1972
 ---
-slum|n.|贫民窟
-refuge|n.|避难；庇护；避难所
-asylum|n.|庇护；精神病院
+slum|n.|贫民窟|I grew up in the East London slums
+refuge|n.|避难；庇护；避难所|A small cave was the only refuge from the cold
+asylum|n.|庇护；精神病院|The terrorist tried to seek political asylum in that country
 ---
-population|n.|人口；人口数量
-demographic|adj.|人口的，人口统计的
-citizen|n.|公民；市民
-resident|n./adj.|居民；居住的
+population|n.|人口；人口数量|There is a stable increase in population of this city
+demographic|adj.|人口的，人口统计的|I have no knowledge of demographic theory
+citizen|n.|公民；市民|She a lawful citizen
+resident|n./adj.|居民；居住的|The residents of the town are proud of its new library
 ---
 ethnic|adj.|民族的；种族的|She is keen on ethnic dance|an ethnic minority 少数民族
-racial|adj.|种族的；人种的
-clan|n.|宗族；家族；帮派
+racial|adj.|种族的；人种的|A new law has been brought in to eliminate racial discrimination
+clan|n.|宗族；家族；帮派|The whole clan will be here over Christmas
 ---
-franchise|v./n.|向…授予（或出售）特许经销权/特许权||the franchise 选举权
-entitle|v.|给...权力（或资格）；给...题名||be entitled to/do sth. 有获得某物/做某事的权利
-preference|n.|偏爱；优先权
+franchise|v./n.|向…授予（或出售）特许经销权/特许权|In Britain, women were given the franchise in 1918|the franchise 选举权
+entitle|v.|给...权力（或资格）；给...题名|This ticket entitles you to one-day admission to all three parks|be entitled to/do sth. 有获得某物/做某事的权利
+preference|n.|偏爱；优先权|A teacher should not show preference for any one of his or her students
 ---
 vote|n./v.|选举权；投票/表决、投票|The vote will be held next month|vote against 投票反对
-elect|v.|选举；选择
-respondent|n.|（民意测验的）调查对象
-poll|n.|民意调查；选举投票；投票数
-ambition|n.|雄心；抱负
+elect|v.|选举；选择|They organized a poll to elect a president
+respondent|n.|（民意测验的）调查对象|Only 34 percent of respondents said they were satisfied
+poll|n.|民意调查；选举投票；投票数|A public opinion poll shows that most people see the protectionist policies negatively
+ambition|n.|雄心；抱负|Her ambition was to be a famous politician
 ---
-nominate|v.|报名；任命
-checklist|n.|清单；选民花名册
-succession|n.|连续；继承权；继位
+nominate|v.|报名；任命|He has been nominated as minister of education
+checklist|n.|清单；选民花名册|The guide contains a useful checklist of points to consider when buying a car
+succession|n.|连续；继承权；继位|He has been late for school three times in succession
 ---
-safety|n.|安全；安全场所
-welfare|n.|健康；幸福
-well-being|n.|康乐；安宁
-harmony|n.|协调；和谐；融洽；和声
-steady|adj.|稳定的；不摇晃的
+safety|n.|安全；安全场所|They ran to safety, away from the fire
+welfare|n.|健康；幸福|In making this decision, the court's main concern is for the welfare of the children
+well-being|n.|康乐；安宁|To reduce public spending on the well-being of the citizens is an act of sheer folly
+harmony|n.|协调；和谐；融洽；和声|They worked in perfect harmony
+steady|adj.|稳定的；不摇晃的|That ladder doesn't look very steady
 ---
-flourish|v.|繁荣；兴旺；茁壮成长
-succeed|v.|成功
+flourish|v.|繁荣；兴旺；茁壮成长|Plants will not flurish without water
+succeed|v.|成功|If you work hard, you will succeed
 prospect|n.|希望；可能性；风景|There is not much prospect of his being elected as a congressman
 perspective|n.|景观；观点|We all have confidence in this new technology from a developmental perspective
 ---
-viewpoint|n.|观点；看法；视角
-standpoint|n.|立场；立足点
-outlook|n.|观点；展望；前景
-guideline|n.|指导方针
+viewpoint|n.|观点；看法；视角|I look at this problem from a different viewpoint
+standpoint|n.|立场；立足点|We all look at things from a certain standpoint
+outlook|n.|观点；展望；前景|The economic outlook is not very bright
+guideline|n.|指导方针|The hospital has issued new guidelines on the treatment of mentally ill patients
 ethic|n.|行为准则；ethics 道德规范，伦理标准|Merchants must observe their code of ethics|ethical adj. 道德的；伦理的。a work ~ 职业道德观
 ---
-suggest|v.|建议；暗示
-advise|v.|劝告；建议；通知
-proposal|n.|提议；建议
-hint|v./n.|暗示，提示
+suggest|v.|建议；暗示|I suggested him tackle the problem in another way
+advise|v.|劝告；建议；通知|She advised the government on economic affairs
+proposal|n.|提议；建议|The proposal of new terms for a peace treaty has been put forward
+hint|v./n.|暗示，提示|When she said she was tired, it was a hint that she wanted us to leave
 ---
-declare|v.|宣布，宣告，宣称，声称
-affirm|v.|断言，坚持声称，证实
-claim|n./v.|声称；主张；索赔/声称；要求（拥有）
-proclaim|v.|声明；清楚的表明
+declare|v.|宣布，宣告，宣称，声称|He declared that he would never come back again
+affirm|v.|断言，坚持声称，证实|The suspect affirmed that he had been at home all day
+claim|n./v.|声称；主张；索赔/声称；要求（拥有）|Every citizen may claim the protection of the law
+proclaim|v.|声明；清楚的表明|His accent proclaimed that he was an American
 ---
-state|v./n.|陈述；说明/国家，州，状况
-announce|v.|宣布，通知
-clarify|v.|澄清，阐明
+state|v./n.|陈述；说明/国家，州，状况|Railways in Britain belong to the state
+announce|v.|宣布，通知|The government announced that they would build a new highway to that area
+clarify|v.|澄清，阐明|The government has clarified its position on equal pay for women
 ---
-assist|v.|帮助；协助
-aid|n.|救助；救援物资；辅助物
-encourage|v.|鼓励，激励，怂恿
+assist|v.|帮助；协助|A team of nurses assisted the doctor in performing the operation
+aid|n.|救助；救援物资；辅助物|An English-Chinese dictionary is an important aid in learning English
+encourage|v.|鼓励，激励，怂恿|Her success encouraged me to try the same thing
 ---
-implement|v./n.|实施；执行/工具；器具
-monitor|v./n.|监视；监听/监控器，监视器，班长
-admit|v.|供认，承认
+implement|v./n.|实施；执行/工具；器具|The new policy on housing will be implemented next month
+monitor|v./n.|监视；监听/监控器，监视器，班长|The agents are monitoring the enemy's radio broadcasts to try to find out their secret plans
+admit|v.|供认，承认|He admitted to his father that he had failed his driving test
 ---
-African|adj./n.|非洲的/非洲人
-European|adj./n.|欧洲的/欧洲人
-Latin|adj./n.|拉丁语的，拉丁人的/拉丁人，拉丁语
-Jewish|adj.|犹太教的，犹太人的
-Arabian|adj.|阿拉伯的
+African|adj./n.|非洲的/非洲人|Many African people are very energetic and outgoing
+European|adj./n.|欧洲的/欧洲人|The Japanese have taken in many European ways of life
+Latin|adj./n.|拉丁语的，拉丁人的/拉丁人，拉丁语|Many languages have Latin as their origin
+Jewish|adj.|犹太教的，犹太人的|Jewish people are scattered around the world
+Arabian|adj.|阿拉伯的|Arabian Nights and Treasure Island are famous romances
 ---
-Portuguese|adj./n.|葡萄牙的/葡萄牙人，葡萄牙语
-Roman|adj./n.|罗马的/罗马人
-Russian|adj./n.|
-Spanish|adj./n.|
-Swiss|adj./n.|瑞士的/瑞士人
+Portuguese|adj./n.|葡萄牙的/葡萄牙人，葡萄牙语|The Portuguese power in the East was on the wane|on the wane 衰落中
+Roman|adj./n.|罗马的/罗马人|The wrote a storybook about ancient Roman
+Russian|adj./n.|俄国的/俄国人|The limit of Russian endurance was reached
+Spanish|adj./n.|西班牙的/西班牙人|French is a sister language of Spanish
+Swiss|adj./n.|瑞士的/瑞士人|The Swiss standard of living is very high
 ---
-Greek|adj./n.|
-Italian|adj./n.|
-soviet|adj./n.|苏联的/苏维埃
-Indian|adj./n.|
+Greek|adj./n.|希腊的/希腊人|The chef is not interested in Greek food
+Italian|adj./n.|意大利的/意大利人|Italian pizza is very popular in China
+soviet|adj./n.|苏联的/苏维埃|The Soviet Union was a major power on the Eurasian continent
+Indian|adj./n.|印度的/印度人|To an Indian, the owl is a symbol of bad luck
 ---
-Australia|n.|澳大利亚
-New Zealand|n.|
-Canada|n.|
+Australia|n.|澳大利亚|Australia is the hometown of kangaroos
+New Zealand|n.|新西兰|Oceania is mainly made up of Australia and New Zealand
+Canada|n.|加拿大|The maple leaf is the emblem of Canada
 ---
-Britain|n.|
-France|n.|
-Germany|n.|
+Britain|n.|英国|The United Kingdom consists of Great Britain and Northern Ireland
+France|n.|法国|The English channel divides England from France
+Germany|n.|德国|I need to buy a round-trip ticket to Germany
 ===
 社会经济
 +++
-economy|n.|经济；节约
-trade|n./v.|贸易/交换
-market|n.|市场；市场需求
-industry|n.|工业；产业；勤劳
+economy|n.|经济；节约|As the war debt lightened, the economy of the country developed quickly
+trade|n./v.|贸易/交换|China does a lot of trade with many countries
+market|n.|市场；市场需求|The market is experiencing depression at the moment
+industry|n.|工业；产业；勤劳|The conference underscored the importance of modern industry
 ---
-merchant|n./adj.|商人/商业的
-financial|adj.|财政的；金融的
-fund|v./n.|资助/基金；资金
-donate|v.|捐款；捐献
-endow|v.|捐赠；赋予
+merchant|n./adj.|商人/商业的|The merchant decided to use camels to carry his goods across the desert
+financial|adj.|财政的；金融的|Southeast Asia's financial crisis taught an important lesson
+fund|v./n.|资助/基金；资金|The research is funded the government
+donate|v.|捐款；捐献|The government calls on the youth to donate their blood voluntarily
+endow|v.|捐赠；赋予|She is endowed with great writing ability
 ---
-commercial|adj./n.|商业的/商业广告
-advertise|v.|做广告
-slogan|n.|标语；口号
+commercial|adj./n.|商业的/商业广告|The downtown area is zoned for commercial use
+advertise|v.|做广告|We advertised in the local press
+slogan|n.|标语；口号|The advertising slogan is play on words
 ---
-purchase|n./v.|购买
-lease|n./v.|租约/出租；租用
-afford|v.|负担得起；提供；给予
+purchase|n./v.|购买|The new couple spent some money for the purchase of the furniture necessary for their new house
+lease|n./v.|租约/出租；租用|We'll lease you the house for one year
+afford|v.|负担得起；提供；给予|I couldn't afford the rent on my own
 ---
-retail|n./v.|零售/以...价格零售
-chain|n.|一连串；连锁店
-grocery|n.|食品杂货店
+retail|n./v.|零售/以...价格零售|These slippers retail at ten dollars per pair
+chain|n.|一连串；连锁店|The strike may produce a chain reaction in other industries
+grocery|n.|食品杂货店|Her mother began to operate a small grocery
 ---
-discount|n./v.|折扣/打折出售
-promotion|n.|促销活动；晋升
-voucher|n.|代金券
-coupon|n.|优惠券
+discount|n./v.|折扣/打折出售|I'll sell at the discount in return for a speedy sale
+promotion|n.|促销活动；晋升|Last year's sales promotions were quite successful
+voucher|n.|代金券|The voucher can be used at most major cinemas
+coupon|n.|优惠券|I have a coupon for thirty percent off any dairy product in this supermarket
 ---
-currency|n.|货币；通用，流行
-exchange|n.|交换；兑换
-swap/swop|v./n.|交换
-receipt|n.|收据；收到
-invoice|n./v.|发票/开发票给
+currency|n.|货币；通用，流行|Our currency will not depreciate
+exchange|n.|交换；兑换|It seems the exchange rate fluctuates almost daily
+swap/swop|v./n.|交换|She swapped her watch for an antique locket
+receipt|n.|收据；收到|When you have paied for something, a receipt is given to you
+invoice|n./v.|发票/开发票给|The seller issued an invoice for the goods
 ---
-tax|n./v.|税/对...征税
-levy|n./v.|税款/征收
-tariff|n.|关税；（公共服务的）收费
-duty|n.|职责；义务；关税
-impose|v.|强加；征收（书款）
+tax|n./v.|税/对...征税|Governments don't tax children
+levy|n./v.|税款/征收|The government has decided to levy a tax on imported cars
+tariff|n.|关税；（公共服务的）收费|There is a very high tariff on alcohol
+duty|n.|职责；义务；关税|I feel it my duty to speak frankly to you
+impose|v.|强加；征收（书款）|She often imposed her values on her daughter
 ---
-consume|v.|消耗，吃，喝
-spend|v./n.|花费/开支
-cost|v./n.|需付费/费用；代价；成本
+consume|v.|消耗，吃，喝|Chinese people consume huge amounts of rice every year
+spend|v./n.|花费/开支|The time I spend in commuting everyday adds up to two hours
+cost|v./n.|需付费/费用；代价；成本|I'm determined to attain my purpose at any cost
 ---
-expense|n.|费用；花费
-revenue|n.|（公司、组织的）收入；（政府的）税收
-gross|adj.|总的；毛的
+expense|n.|费用；花费|Society should try to save every plant and animal species regardless of the expense
+revenue|n.|（公司、组织的）收入；（政府的）税收|State universities in the US get most of their revenue from taxes
+gross|adj.|总的；毛的|GDP stands for Gross Domestic Product
 ---
-recession|n.|经济衰退
-depression|n.|沮丧；消沉；萧条期；不景气
-crisis|n.|危机
+recession|n.|经济衰退|This country was in a deep economic recession
+depression|n.|沮丧；消沉；萧条期；不景气|A holiday may help him cope with feelings of depression
+crisis|n.|危机|They suffered huge losses in the financial crisis
 ---
-security|n.|安全工作；安全；[securities]证券|
-bond|n.|债券
-debt|n.|债务
+security|n.|安全工作；安全；[securities]证券|The government looks after the security of the country
+bond|n.|债券|A company issues a bond to collect money and will pay back with interest
+debt|n.|债务|Liabilities are the debt or obligation that a businessman must pay in money or services at some time in the future
 ---
-deficit|n.|赤字；逆差
-inflation|n.|通货膨胀
-deflation|n.|通货紧缩
+deficit|n.|赤字；逆差|The current trade deficit indicates a serious inbalance between our imports and exports
+inflation|n.|通货膨胀|An inflation erodes the purchasing power of the families with lower income
+deflation|n.|通货紧缩|Deflation and financial distress stifled economic growth
 ---
-dwindle|v.|缩小；减少
-decrease|n./v.|减少；减小/（使）减少；（使）减小
-downsize|v.|使精简；裁员
+dwindle|v.|缩小；减少|The number of people going to the bookstores seems to dwindle steadily
+decrease|n./v.|减少；减小/（使）减少；（使）减小|Her interest in the subject gradually decreases
+downsize|v.|使精简；裁员|The factory has to downsize and more fully utilize the remaining workers
 ---
-decline|v./n.|下降
-diminish|v.|减少；贬低
-reduce|v.|减少，减小
+decline|v./n.|下降|There is a sharp decline in unemployment
+diminish|v.|减少；贬低|We should try to diminish the cost of production
+reduce|v.|减少，减小|The prices in the shop have been reduced, so it's a good time to buy
 ---
-increase|n./v.|增加，增长/（使）增加，（使）增长
-increment|n.|增加量；定期加薪
-growth|n.|增长；生长
+increase|n./v.|增加，增长/（使）增加，（使）增长|His employer has increased his salary
+increment|n.|增加量；定期加薪|Your salary will be 12, 000 a year with annual increments of five hundred dollars
+growth|n.|增长；生长|Cold weather constrained the plant's growth
 ---
-escalate|v.|（使）逐步升级；（使）不断恶化
-expand|v.|扩充；扩大；扩展
-influx|n.|流入，涌进||influx of capital 资本的涌进
+escalate|v.|（使）逐步升级；（使）不断恶化|The cost of living is escalating in the country
+expand|v.|扩充；扩大；扩展|Metals expand when they are heated
+influx|n.|流入，涌进|The country simply can not handle this influx of refugees|influx of capital 资本的涌进
 ---
-affluent|adj.|富裕的；富足的
-enrich|v.|使富有；充实
-sufficient|adj.|足够的||insufficient adj. 不足的
-adequate|adj.|足够的；合格的
+affluent|adj.|富裕的；富足的|We live in an affluent society
+enrich|v.|使富有；充实|Giving much to the poor will enrich a man's store
+sufficient|adj.|足够的|We must work hard, but equally, we must get sufficient rest|insufficient adj. 不足的
+adequate|adj.|足够的；合格的|We had adequate food for a week's journey
 ---
-spare|adj./v.|多余的；空闲的/剩余
-saving|n.|节约；节省
-redundant|adj.|多余的；被裁减的
-lack|n./v.|缺乏；不足/缺少；没有
+spare|adj./v.|多余的；空闲的/剩余|If you have a spare bed, may I stay tonight?
+saving|n.|节约；节省|A saving of twenty percent is obtainable under this scheme
+redundant|adj.|多余的；被裁减的|During the financial crisis, many workers were made redundant
+lack|n./v.|缺乏；不足/缺少；没有|Serious lack of circulating funds forced the closure of the company|circulating funds 流动资金
 ---
-company|n.|公司；陪伴；剧团||keep sb. company 陪伴某人
-firm|n./adj.|公司/坚定的；坚固的
-enterprise|n.|企业；事业
-agent|n.|代理人，代理商
-entity|n.|实体，独立存在物
+company|n.|公司；陪伴；剧团|The company has connections with a number of Canadian firms|keep sb. company 陪伴某人
+firm|n./adj.|公司/坚定的；坚固的|Because of their common values, they soon formed a firm friendship
+enterprise|n.|企业；事业|They are involved in an exciting scientific enterprise
+agent|n.|代理人，代理商|The travel agent has made all their reservations for my journey
+entity|n.|实体，独立存在物|The country is no longer a sovereign entity
 ---
-invest|v.|投资；投入
-input|n.|输入信息；投入物
-product|n.|产品；产物
+invest|v.|投资；投入|The state has planned to invest 2 million in the dam
+input|n.|输入信息；投入物|We must increase the output with less labor input
+product|n.|产品；产物|A series of technical issues delayed the launch of the new product
 ---
-acquisition|n.|获得；（对公司的）并购
-goods|n.|商品；货物
-cargo|n.|货物
+acquisition|n.|获得；（对公司的）并购|The acquisition of knowledge is a social activity
+goods|n.|商品；货物|You give me the money and I'll give you the goods
+cargo|n.|货物|The ship is discharging cargo
 ---
-insure|v.|确保；给...上保险
-guarantee|v./n.|担保；确保/保证；保修单；担保金；担保物
-reliable|adj.|可靠的，可信赖的
+insure|v.|确保；给...上保险|His talent and commitment will insure his success
+guarantee|v./n.|担保；确保/保证；保修单；担保金；担保物|They offer a two-year guarantee on all their household appliances
+reliable|adj.|可靠的，可信赖的|It's reliable to judge a man only by his looks
 ---
-negotiation|n.|谈判，协商
-attend|v.|参加，出席
-absent|adj.|缺席的；不在场的；心不在焉的
+negotiation|n.|谈判，协商|We are statisfied with the smoothness of the negotiation
+attend|v.|参加，出席|A large number of people attended her birthday party
+absent|adj.|缺席的；不在场的；心不在焉的|Daniel was absent from the house all the next day
 ---
-sale|n.|买；销售；销售额
-wholesale|n.| 批发
-auction|v./n.|拍卖
-bid|v./n.|出价；投标
+sale|n.|买；销售；销售额|The store discounted all air conditioners for sale
+wholesale|n.| 批发|These wholesale dealers earned a large sum of money
+auction|v./n.|拍卖|His house was sold at an auction
+bid|v./n.|出价；投标|They lost the contract because their bid was too high
 ---
-deal|v./n.|买卖；[~ with]处理；应付/协议；交易；大量
-transaction|n.|（一笔）交易；业务
-turnover|n.|（人员的）流动率；营业额
-dump|v.|丢弃；倾倒；倾销
+deal|v./n.|买卖；[~ with]处理；应付/协议；交易；大量|I'll deal with the children later
+transaction|n.|（一笔）交易；业务|Because sellers and buyers manage business transactions, it leads companies to keeping in touch with customers
+turnover|n.|（人员的）流动率；营业额|Annual turnover is about 800 million pounds
+dump|v.|丢弃；倾倒；倾销|Some people just dumped their rubbish in the river
 ---
-export|v./n.|出口/出口；出口商品
-import|v./n.|进口/进口；进口商品
-quota|n.|限额；配额；定额
+export|v./n.|出口/出口；出口商品|Oil has supplanted coffee as our main export
+import|v./n.|进口/进口；进口商品|We import a huge amount of produce from other countries every year
+quota|n.|限额；配额；定额|The committee reversed its decision on the import quota
 ---
-share|n./v.|股份，股票；一份/分享；共享；分担
-benefit|n./v.|益处/有利于；获益
-interest|n./v.|兴趣；利益；利息/使感兴趣
-dividend|n.|股息；红利
-stock|n.|股本；股票；库存
+share|n./v.|股份，股票；一份/分享；共享；分担|He has put all his money in stocks and shares
+benefit|n./v.|益处/有利于；获益|A large number of students will benefit from the new teaching method
+interest|n./v.|兴趣；利益；利息/使感兴趣|You must pay interest on that loan
+dividend|n.|股息；红利|The company declared a large dividend at the end of the year
+stock|n.|股本；股票；库存|All stock prices have jumped up this month
 ---
-account|n.|账户；解释
-deposit|n.|存款；押金
-instalment/installment|n.|（分期付款的）一期付款
-cheque/check|n.|支票
+account|n.|账户；解释|Have you got a bank account?
+deposit|n.|存款；押金|The interest of the current account is lower than that of the deposit account|current account 活期存款账户
+instalment/installment|n.|（分期付款的）一期付款|Buying goods in installments has become an epidemic in recent years
+cheque/check|n.|支票|The bank cashed my check
 ---
-cash|n./v.|现金/兑现（支票）
-coin|n./v.|硬币/铸币；创造（新词语）
-shilling|n.|先令
-copper|n.|铜；[~s]铜币；警察||cop n. 警察
+cash|n./v.|现金/兑现（支票）|He paied for the meal in cash
+coin|n./v.|硬币/铸币；创造（新词语）|We'd better not coin terms which are not intelligible
+shilling|n.|先令|Five pence was equal to a shilling
+copper|n.|铜；[~s]铜币；警察|He polished up the old copper coins|cop n. 警察
 ---
-treasure|n.|金银财宝；宝物；珍品
-wealth|n.|财富；丰富
-estate|n.|地产；遗产
+treasure|n.|金银财宝；宝物；珍品|This museum has many art treasures
+wealth|n.|财富；丰富|Health is better than wealth
+estate|n.|地产；遗产|The old lady left an estate of 3 million pounds when she died
 ---
-possess|v.|占用；拥有；影响；控制
-legacy|n.|遗赠；遗产
-descend|v.|下降，下来
+possess|v.|占用；拥有；影响；控制|She was possessed by the desire to be rich
+legacy|n.|遗赠；遗产|The girl received a small legacy from her aunt
+descend|v.|下降，下来|She is said to be descended from a French aristocratic family
 ---
-worthy|adj.|有价值的
-valuable|adj.|很值钱的；贵重的；很重要的
-cheap|adj.|廉价的；质劣价低的
+worthy|adj.|有价值的|This book is worthy of reading
+valuable|adj.|很值钱的；贵重的；很重要的|His wife put on her valuable ring and necklace
+cheap|adj.|廉价的；质劣价低的|Cheap shoes soon wear out
 ---
-incentive|n.|刺激；激励
-accelerate|v.|加速
-prompt|v./adj.|促使/迅速的
+incentive|n.|刺激；激励|Incentives differ from country to country and region to region
+accelerate|v.|加速|Good economic policies can accelerate the economic growth of a society
+prompt|v./adj.|促使/迅速的|What prompted you to do such a thing?
 ---
-salary|n.|工资；（按月领的）薪水
-income|n.|收入
-wage|n.|（通常指按周领的）工钱
+salary|n.|工资；（按月领的）薪水|She was employed with a salary of three thousand dollars a month
+income|n.|收入|Many staff members made an accusation that the earned incomes were not distributed upon the principle of equality
+wage|n.|（通常指按周领的）工钱|These workers demanded a wage rise of 5 percent
 ---
-payment|n.|支付；支付的款项；付款额
-refund|n./v.|退款
-reimburse|v.|赔偿；补偿
+payment|n.|支付；支付的款项；付款额|You may defer payment until next week
+refund|n./v.|退款|We can refund the price difference
+reimburse|v.|赔偿；补偿|We will reimburse the customer for any loss or damage
 ---
-payroll|n.|工资名单
-remuneration|n.|报酬
-subsidy|n.|津贴，补贴||subsidise=subsidize v. 资助，给...发津贴
-earn|v.|赚得；赢得；获得
+payroll|n.|工资名单|Every month she has to make a payroll of the staff
+remuneration|n.|报酬|He received a small remuneration
+subsidy|n.|津贴，补贴|The government has decided to increase subsidies on farm produce|subsidise=subsidize v. 资助，给...发津贴
+earn|v.|赚得；赢得；获得|He has earned a lot of money this month
 ---
 undertaking|n.|任务；事业；许诺；保证|I give an undertaking that we shall proceed with the legislation|a written undertaking 书面保证。an undertaking clause 承诺条款
-career|n.|职业；事业；职业生涯
-profession|n.|职业
+career|n.|职业；事业；职业生涯|After the accident, she realized that her acting career was over
+profession|n.|职业|The medical profession requires a strong sense of responsibility
 ---
-occupation|n.|占领，占据；职业
-job|n.|职业；工作
-vocation|n.|（认为特别适合自己的）职业；使命感
+occupation|n.|占领，占据；职业|I regard being a teacher as a decent occupation and I love being a teacher
+job|n.|职业；工作|The job is not yet finished
+vocation|n.|（认为特别适合自己的）职业；使命感|She struggled for years to find her true vocation
 ---
-labour/labor|n.|劳动；体力劳动
-workforce|n.|劳动力；全体员工
-workaholic|n.|工作狂
-personnel|n.|人员，职员；人事部门
-clerk|n.|店员，办事员，接待员
+labour/labor|n.|劳动；体力劳动|Many women do hard manual labour
+workforce|n.|劳动力；全体员工|This year 5 percent of the workforce will be made redundant
+workaholic|n.|工作狂|I do not want to become a workaholic
+personnel|n.|人员，职员；人事部门|The next project needs new personnel
+clerk|n.|店员，办事员，接待员|The clerk was elevated to a managerial position
 ---
-interview|n./v.|面试；采访/对...进行面试；采访
-résumé/resume|n.|UK /ˈrez.juː.meɪ/ US /ˈrez.ə.meɪ/ 履历；简历；摘要
-recommend|v.|推荐；劝告；介绍
-employ|v.|雇用；采用
-hire|v./n.|雇用；租用/租赁（业）
+interview|n./v.|面试；采访/对...进行面试；采访|The interview has drawn considerable attention to the profession
+résumé/resume|n.|UK /ˈrez.juː.meɪ/ US /ˈrez.ə.meɪ/ 履历；简历；摘要|Please email your personal resume to us before setting a writing test
+recommend|v.|推荐；劝告；介绍|I recommend you to reserve a table in advance
+employ|v.|雇用；采用|They employ casual labor to pick the fruit|casual labor 临时工
+hire|v./n.|雇用；租用/租赁（业）|They hired an advertising company to help sell a new product
 ---
-fire|v./n.|解雇/火
-lay-off|n.|（因岗位不足的）解雇；裁员；歇工期
-dismiss|v.|解雇；解散；驳回
-discharge|v./n.|解雇/卸货
+fire|v./n.|解雇/火|He was fired by his boss
+lay-off|n.|（因岗位不足的）解雇；裁员；歇工期|There are more layoffs in the IT industry this year
+dismiss|v.|解雇；解散；驳回|If you are late again, you will be dismissed
+discharge|v./n.|解雇/卸货|How long will the discharge of the cargo take?
 ---
-resign|v.|辞去；辞职
-sack|n./v.|大口袋，麻布袋/开除
-retire|v.|退休
+resign|v.|辞去；辞职|Catherine was forced to resign from the board of directors
+sack|n./v.|大口袋，麻布袋/开除|The poor guy got sacked yesterday
+retire|v.|退休|If they prove incompetent, they should be demoted or asked to retire|demote v. 降职
 ---
-result|n./v.|结果，后果/导致
-failure|n.|失败；失败的人；失败的事
-abortion|n.|人工流产；中途失败
-loss|n.|遗失；损失；亏损
+result|n./v.|结果，后果/导致|As a result, there is often trouble in American families
+failure|n.|失败；失败的人；失败的事|His failure may lead to the bankruptcy of the company
+abortion|n.|人工流产；中途失败|His attempt proved an abortion
+loss|n.|遗失；损失；亏损|They forfeited the business after only two months and with great loss
 ---
-opportunity|n.|机会；时机
-chance|n.|机会；可能性
-choose|v.|选择
-change|n.|改变
+opportunity|n.|机会；时机|I'd like to take this opportunity to thank everyone for their hard work on this project
+chance|n.|机会；可能性|Her testimony works against his chance of winning the case
+choose|v.|选择|We have many patterns in stock for you to choose from
+change|n.|改变|All our previous ideas are now in the melting pot, which means our jobs are bound to change radically
 ---
-solve|v.|解答，解决
-develop|v.|发展，开发
-sustainable|adj.|可持续的
-improve|v.|改善；改进
+solve|v.|解答，解决|I must alert him to the needs to solve the problem
+develop|v.|发展，开发|The United States can't develop in isolation from the rest of world
+sustainable|adj.|可持续的|Sustainable development is the common target of the human beings
+improve|v.|改善；改进|The offered a suggestion to improve the plan
 ---
-manage|v.|管理；设法做到
-regulate|v.|管理；调整
-sanction|n./v.|批准；制裁/批准；对...制裁
+manage|v.|管理；设法做到|From this day on, I will manage all my affairs on my own
+regulate|v.|管理；调整|You watch is slow. It needs to be regulated
+sanction|n./v.|批准；制裁/批准；对...制裁|The minister can only act in this matter with the sanction of parliament
 ---
-coordinate|v./n.|调和；协调/坐标
-cooperate|v.|合作；协作
-collaborate|v.|合作
+coordinate|v./n.|调和；协调/坐标|Our efforts need to be further coordinated for higher efficiency
+cooperate|v.|合作；协作|If they cooperate with each other, everyone will run smoothly
+collaborate|v.|合作|We would like to ask you to collaborate with us
 ===
 法律法规
 +++
 law|n.|法律；规律；定理|Those who break the law are subjected to justice. 违法者要受到法律的制裁|be subject to something 有；遭受，承受。enact a law 通过法律
-legal|adj.|法律的；合法的
-rule|n./v.|规则/统治
-regulation|n.|规则；规定；管理
+legal|adj.|法律的；合法的|When you are eighteen, you are a legal voter
+rule|n./v.|规则/统治|It's against the rules to pick up the ball
+regulation|n.|规则；规定；管理|The rules and regulations should be made clear to all employees
 ---
 item|n.|条目|This is the next item on the agenda|agenda n. 议事日程;（会议的）议程；议事日程;（会议的）议程
-treaty|n.|条约；协议
-agreement|n.|同意；协定
-charter|n./v.|宪章/租；包（船、车、飞机等）
-protocol|n.|协定书；协议；礼仪
+treaty|n.|条约；协议|In the treaty, both sides pledged to respect human rights
+agreement|n.|同意；协定|The agreement has raised hopes that the war may end soon
+charter|n./v.|宪章/租；包（船、车、飞机等）|The rights of our citizens are granted by the Charter
+protocol|n.|协定书；协议；礼仪|Do we need sign a contract or follow any protocol?
 ---
-norm|n.|标准；[~s]行为准则；规范
-benchmark|n.|基准，水准点
-criteria|n.|[criterion 的复数形式]标准；准则
-standard|n.|标准
-permit|v.|允许；准许
-allow|v.|允许；准许
-admission|n.|承认；入场费；准许入场
+norm|n.|标准；[~s]行为准则；规范|You must adapt to the norms of the society you live in
+benchmark|n.|基准，水准点|Her performances set a new benchmark for dancers throughout the world
+criteria|n.|[criterion 的复数形式]标准；准则|We each have our own criteria for success
+standard|n.|标准|This piece of work does not come up to your usual standard
+permit|v.|允许；准许|Those words hardly permit doubt
+allow|v.|允许；准许|They did not allow the slaves any freedom
+admission|n.|承认；入场费；准许入场|He gained admission into the association
 ---
-perform|v.|履行；执行
-enforce|v.|强制执行；强行实施；迫使
-default|v./n.|不支付、不履行/违约；默认值
-reject|v.|拒绝接受；摒弃
-constraint|n.|约束；限制，克制
+perform|v.|履行；执行|They always perform their duties faithfully
+enforce|v.|强制执行；强行实施；迫使|The police are there to enforce the law
+default|v./n.|不支付、不履行/违约；默认值|The company has already been in default on its loan
+reject|v.|拒绝接受；摒弃|The board of directors rejected the proposal as a non-starter|non-starter n. 毫无希望的计划（或建议）
+constraint|n.|约束；限制，克制|He felt constraint when in her presence
 ---
-official|adj.|正式的；官方的
-mandatory|adj.|法定的；强制的
-potent|adj.|很有效的；强有力的
-bound|adj.|[be ~ to]一定会；很可能会；有义务
-obligation|n.|义务；责任
+official|adj.|正式的；官方的|The mass media demanded that all the official documents concerning the product in question be made public
+mandatory|adj.|法定的；强制的|A reply to this letter is mandatory
+potent|adj.|很有效的；强有力的|The medicine had a potent effect on your disease
+bound|adj.|[be ~ to]一定会；很可能会；有义务|You are not legally bound to answer these questions
+obligation|n.|义务；责任|We are under an obligation to help
 ---
-court|n.|法院；庭院
-supreme|adj.|最高的；最大的
-enact|v.|通过（法律）；表演
-legislate|v.|立法，制定（或通过）法律
+court|n.|法院；庭院|The company is anxious to keep the whole case out of court
+supreme|adj.|最高的；最大的|He was supreme leader of that fascist dictatorship
+enact|v.|通过（法律）；表演|This country has just enacted a law allowing same-sex marriage
+legislate|v.|立法，制定（或通过）法律|The government will legislate against discrimination in the workplace
 ---
-equity|n.|公平
-fair|adj.|公平的；公章的
-just|adj./adv.|公证的；正义的/刚刚；仅仅
-prejudice|n.|偏见；成见
-discrimination|n.|歧视
+equity|n.|公平|They call for laws to promote gender equity
+fair|adj.|公平的；公章的|He won the game, fair and square
+just|adj./adv.|公证的；正义的/刚刚；仅仅|Our aim is a just and lasting peace
+prejudice|n.|偏见；成见|A judge must be free from prejudice
+discrimination|n.|歧视|He is opposed to racial discrimination
 ---
-accuse|v.|控告；指责
-sue|v.|控告，提起诉讼；提出请求
-prosecute|v.|检举；起诉
+accuse|v.|控告；指责|The police accused him of murder
+sue|v.|控告，提起诉讼；提出请求|The company is suing the formal president
+prosecute|v.|检举；起诉|He was prosecuted for robbery
 ---
-condemn|v.|谴责；指责
-complain|v.|抱怨；投诉
-boycott|n./v.|抵制；拒绝购买
+condemn|v.|谴责；指责|Most people would condemn violence of any sort as evil
+complain|v.|抱怨；投诉|She complained that the room is too cold
+boycott|n./v.|抵制；拒绝购买|They boycott all products tested on animals
 ---
-session|n.|会议；会期
-mediate|v.|斡旋；调解||mediate between 在...之间进行调解
-plea|n.|辩解理由；借口；请求
+session|n.|会议；会期|The general sesion approved the report of the investigation committee
+mediate|v.|斡旋；调解|He mediated a settlement between labor and management|mediate between 在...之间进行调解
+plea|n.|辩解理由；借口；请求|His plea was that he did not see the stop signal
 ---
-appeal|v./n.|呼吁；申述
-contradict|v.|反驳；与...矛盾
-persuade|v.|说服；使相信
-controversy|n.|争议；辩论
+appeal|v./n.|呼吁；申述|The response to our appeal was encouraging
+contradict|v.|反驳；与...矛盾|Your actions contradict your belief
+persuade|v.|说服；使相信|The woman persuaded the robber to turn himself in|turn oneself in 自首
+controversy|n.|争议；辩论|The new traffic regulations caused much controversy among drivers
 ---
-whisper|v.|低声说；私下谈论
-mutter|v.|低声低语；小声抱怨
-murmur|n./v.|低声说/咕哝；低语
+whisper|v.|低声说；私下谈论|The children were whispering in the corner
+mutter|v.|低声低语；小声抱怨|That man muttered his dissatisfaction
+murmur|n./v.|低声说/咕哝；低语|There was a low murmur of conversation in the hall
 silent|adj.|沉默的；寂静无声的|He couldn't speak English and was completely silent during the visit|silence n./v. 沉默；寂静/使安静
-mute|adj./n.|缄默的；哑的；无声的/哑巴
+mute|adj./n.|缄默的；哑的；无声的/哑巴|She kept herself mute during the meeting
 ---
-investigate|v.|调查
-witness|n./v.|目击者；见证人/见证
-justify|v.|为...辩护；证明...正当
-reasonable|adj.|合理的；理智的
-suitable|adj.|合适的，适宜的
+investigate|v.|调查|To investigate a problem is indeed to solve it
+witness|n./v.|目击者；见证人/见证|Children in regions of chaos and bloodshed are witnessing a disturbing amount of violence
+justify|v.|为...辩护；证明...正当|Don't try to justify your mistakes
+reasonable|adj.|合理的；理智的|At first sight, their reaction was reasonable
+suitable|adj.|合适的，适宜的|The authorities must provide suitable accommodation for the family
 ---
-judge|n.|法官；裁判员
-jury|n.|陪审团；评判委员会|The jury will retire to consider its verdict today. 陪审团今天将退庭商议其裁决|verdict n. 裁决
-trial|n.|试验；审判
-suspect|n./v.|嫌疑犯/怀疑
+judge|n.|法官；裁判员|TGhe defence counsel said his client was too tired, so the judge called a recess
+jury|n.|陪审团；评判委员会|The jury will retire to consider its verdict today. 陪审团今天将退庭商议其e决|verdict n. 裁决
+trial|n.|试验；审判|I noticed that his report was highly critical of the trial judge of this case
+suspect|n./v.|嫌疑犯/怀疑|The police couldn't prove that the suspect was guilty
 ---
-sentence|n./v.|判决/宣判
-arrest|v./n.|逮捕；吸引（注意）/逮捕||arrest sb.'s attention 引起某人的注意
-jail|n./v.|监狱/监禁
-prison|n.|监狱，监禁
+sentence|n./v.|判决/宣判|He stood emtionless as he heard the judge sentence him to twenty years in prison
+arrest|v./n.|逮捕；吸引（注意）/逮捕|You shouldn't arrest him without an arrest warrant|arrest sb.'s attention 引起某人的注意
+jail|n./v.|监狱/监禁|A bunch of prisoners broke loose from jail
+prison|n.|监狱，监禁|Many people believe that prison isn't a cure for crime
 confine|n./v.|[~s]边界；范围/限制；监禁|this is outside the confines of human knowledge|be confined to 局限于。 within the confines of 在（某范围）之内
 ---
-oversee|v.|监督；监管
-supervise|v.|监督；管理；指导
-restrict|v.|限制；限定；约束
-restrain|v.|抑制；制止||restrain oneself 克制自己
+oversee|v.|监督；监管|You must employ someone to oversee the project
+supervise|v.|监督；管理；指导|This kind of project ought to be supervised by management
+restrict|v.|限制；限定；约束|Don't restrict their proper activities
+restrain|v.|抑制；制止|I can't restrain my anger when I hear someone being cruel to animals|restrain oneself 克制自己
 ---
-commit|v.|犯（罪）；做（坏事）
-sin|n./s.|罪孽/犯戒律
-crime|n.|罪行；犯罪活动
+commit|v.|犯（罪）；做（坏事）|He, who commits a fault, thinks everyone speaks of it
+sin|n./s.|罪孽/犯戒律|She was baptized and she was pure and clean of sin
+crime|n.|罪行；犯罪活动|There is no proof that he was on the crime scene
 ---
-vice|n.|恶行；缺点|Virtue and vise are different things: former leads to peace, the latter to misery|virtue n. 美德；高尚品德。misery n. 痛苦，悲惨；常常不高兴/老发牢骚的人
-bribe|n./v.|贿赂/向...行贿||bribery n. 贿赂行为。bribee n. 受贿者 briber n. 行贿者
-rob|v.|抢劫；夺走
-pirate|n./v.|海盗；盗版者/盗印，窃用
+vice|n.|恶行；缺点|Virtue and vise are two different things: the former leads to peace, the latter to misery|virtue n. 美德；高尚品德。misery n. 痛苦，悲惨；常常不高兴/老发牢骚的人
+bribe|n./v.|贿赂/向...行贿|The counterfeiter bribed the police officer to let him go free|bribery n. 贿赂行为。bribee n. 受贿者 briber n. 行贿者
+rob|v.|抢劫；夺走|They were scheming to rob the bank
+pirate|n./v.|海盗；盗版者/盗印，窃用|The terrible pirates attacked a merchant ship
 ---
-steal|n.|偷，窃取；剽窃
-thief|n.|窃贼；偷窃犯
-murder|n./v.|谋杀
-suicide|n.|自杀
+steal|n.|偷，窃取；剽窃|The young man was sent to prison for stealing
+thief|n.|窃贼；偷窃犯|The thief got in through the open window
+murder|n./v.|谋杀|There have been serveral murder cases this year
+suicide|n.|自杀|He attempted to commit suicide after his firm had gone bankrupt
 ---
-deceive|v.|欺骗；蒙蔽；误导
-cheat|v./n.|欺骗；作弊/作弊者
-fraud|n.|骗子；赝品；欺诈
-liar|n.|说谎的人
+deceive|v.|欺骗；蒙蔽；误导|Nobody can deceive me
+cheat|v./n.|欺骗；作弊/作弊者|She always cheats at cards
+fraud|n.|骗子；赝品；欺诈|People who try to sell you something that can treat all diseases are frauds
+liar|n.|说谎的人|Why did they call him a liar
 ---
-trap|n./v.|陷阱；诡计/诱骗
-trick|n./v.|诡计/哄骗
-pretend|v.|假装，假扮
+trap|n./v.|陷阱；诡计/诱骗|The police set a trap for the thieves
+trick|n./v.|诡计/哄骗|The children played a trick on their teacher
+pretend|v.|假装，假扮|The children pretended to be different animals and danced to the music
 fool|n./v.|蠢人；傻子/欺骗|A fool's haste is no speed. 欲速则不达|foolish adj. 愚蠢的。make a fool of sb. 愚弄某人。haste n. 仓促，匆忙
-stigma|n.|耻辱；污名
+stigma|n.|耻辱；污名|It's a stigma to ask for money
 ---
-confess|v.|供认；忏悔
-conform|v.|遵守；顺从；相符合
-reconcile|v.|使和解；调和
-obey|v.|服从；顺从
-succumb|v.|屈服；屈从
+confess|v.|供认；忏悔|The suspect confessed to the armed robbery
+conform|v.|遵守；顺从；相符合|A coat must conform to the figure of the wearer
+reconcile|v.|使和解；调和|The estranged couple were reconciled after a year
+obey|v.|服从；顺从|The students obeyed the new teacher without hesitation
+succumb|v.|屈服；屈从|The president said his country would never succumb to pressure from other countries
 ---
-penalty|n.|惩罚；处罚
-fine|n./adj.|罚款/美好的
-mortgage|v./n.|抵押（房屋、土地）借款/房贷
-ownership|n.|所有权；物主身份
+penalty|n.|惩罚；处罚|What is the penalty for dangerous driving?
+fine|n./adj.|罚款/美好的|The judge imposed a fine of twenty pounds on him
+mortgage|v./n.|抵押（房屋、土地）借款/房贷|It is easy to get a mortgage on a house
+ownership|n.|所有权；物主身份|The equity ownership ought to be protected
 ---
-copyright|n.|版权
-privilege|n.|特权
-accredit|v.|把...归于；委任
+copyright|n.|版权|He retained the copyright of his book
+privilege|n.|特权|The privilege was abused
+accredit|v.|把...归于；委任|The invention of the electric light is accredited to Edison
 ---
-clue|n.|线索；提示
-access|n.|通路；查阅（或使用、接近）的机会（或权利）
-anonymous|adj.|匿名的
-false|adj.|不正确的；虚假的；伪造的
-genuine|adj.|真诚的；真正的
+clue|n.|线索；提示|The police found a clue which helped them catch the robber
+access|n.|通路；查阅（或使用、接近）的机会（或权利）|Citizens have free access to the library
+anonymous|adj.|匿名的|He received an anonymous letter
+false|adj.|不正确的；虚假的；伪造的|Cutting down on libraries seems a false economy to me
+genuine|adj.|真诚的；真正的|This metal is made of genuine gold
 ---
-procedure|n.|手续；程序
-routine|n./adj.|例行公事；常规/惯例的
-consequence|n.|后果
+procedure|n.|手续；程序|The new work procedure is a great improvement on the old one
+routine|n./adj.|例行公事；常规/惯例的|Our department holds a routine meeting every month
+consequence|n.|后果|Your behavior is of no great consequence
 ---
-demand|v./n.|要求；需要/需求；需求量
-request|n./v.|要求；请求
-require|v.|需要；命令；规定
+demand|v./n.|要求；需要/需求；需求量|This work demands your patience
+request|n./v.|要求；请求|We shall give your request our careful consideration
+require|v.|需要；命令；规定|You are requried by law to wear a seat belt
 ---
-petition|v./n.|请求/请愿书；上诉
-command|v./n.|命令；指挥；统率/命令；指挥；控制；运用能力||have a good command of 能自如地运用
-instruct|v.|指导；讲授；通知；命令
+petition|v./n.|请求/请愿书；上诉|The villagers all signed a petition for a hospital to be built
+command|v./n.|命令；指挥；统率/命令；指挥；控制；运用能力|The army is under the King's command|have a good command of 能自如地运用
+instruct|v.|指导；讲授；通知；命令|The tour guide instructed the tourists in customs regulations|customs regulations 海关条例
 ===
 沙场争锋
 +++
-violence|n.|暴力
-conflict|n./v.|斗争，冲突/冲突
+violence|n.|暴力|The French government today called for an end to the violence
+conflict|n./v.|斗争，冲突/冲突|Many people feel that religion conflicts with science
 raid|n./v.|突袭；突然搜查|We launched a bombing raid on enemy bases.|carry out a raid 实施突然袭击
 enormity|n.|巨大；滔天大罪|The enormity of the crime has shocked even experienced policeman|the enormity of the task 任务的艰巨性
 ---
-campaign|n./v.|战役；（社会、政治）运动/参加（或领导）运动||orginze a compaign
-battle|n./v.|战斗，战役/与...战斗
-struggle|v./n.|挣扎；奋力；奋斗
+campaign|n./v.|战役；（社会、政治）运动/参加（或领导）运动|Those people are campaigning for equal rights for women|orginze a compaign
+battle|n./v.|战斗，战役/与...战斗|Life is a battle from cradle to grave
+struggle|v./n.|挣扎；奋力；奋斗|His father struggled to control his temper
 ---
-explosion|n.|爆发；迸发；爆炸；激增
-bombard|v.|轰击，轰炸；连珠炮般指纹（或批评）|The speaker was bombarded with questions
-bomb|n./v.|炸弹/轰炸
+explosion|n.|爆发；迸发；爆炸；激增|The explosion was caused by a burst gas pipe
+bombard|v.|轰击，轰炸；连珠炮般质问（或批评）|The speaker was bombarded with questions
+bomb|n./v.|炸弹/轰炸|The terrorist planted a bomb in the post office
 ---
 blast|n./v.|爆炸/爆炸，炸毁|It's thought that the blast occurred when volatile chemicals exploded.|volatile adj. 不稳定的；易变的；易怒的，喜怒无常的；（液体或固体）易挥发的，易气化的
-burst|v./n.|爆裂，展开/迸发，爆裂||go burst 破产。burst on 突然在...出现
-spark|n.|火花，火星|A single spark can start prairie fire. 星星之火可以燎原|prairie n.（加拿大和美国北部的）大草原
-twinkle|n./v.|闪烁，闪耀
+burst|v./n.|爆裂，展开/迸发，爆裂|Prices went up and up in those years before the housing bubble burst|go burst 破产。burst on 突然在...出现
+spark|n.|火花，火星|A single spark can start a prairie fire. 星星之火可以燎原|prairie n.（加拿大和美国北部的）大草原
+twinkle|n./v.|闪烁，闪耀|We could see the distant twinkle of the harbor lights
 ---
-gunpowder|n.|火药
-tank|n.|坦克；罐，槽，缸
-cannon|n.|大炮，加农炮||fire a cannon 开炮
+gunpowder|n.|火药|Gunpowder was used for military purposes in China as far back as the 10th Century
+tank|n.|坦克；罐，槽，缸|The tank got bogged down in the mud
+cannon|n.|大炮，加农炮|The fighter planes are all armed with cannons|fire a cannon 开炮
 missile|n.|导弹；投掷物|A hand-grenade is a missile weapon 手榴弹是一种投掷武器|fire a missile 发射导弹
 ---
-weapon|n.|武器；兵器；手段
-pistol|n.|手枪
-rifle|n.|步枪
-bullet|n.|子弹
+weapon|n.|武器；兵器；手段|Their ultimate weapon was the threat of an all-out strike
+pistol|n.|手枪|The robber took a pistol out of his pocket and pointed it at the shopkeeper
+rifle|n.|步枪|He accidentally triggered his rifle
+bullet|n.|子弹|The bullet hit him in the leg
 ---
-target|n.|靶子；目标
-deflect|v.|（使）偏斜，（使）偏转；转移|The bullet struck a wall and deflected from it's course|deflection n. 偏转；偏斜
-mission|n.|使命；重要任务；传教团||missionary n. 传教士
+target|n.|靶子；目标|The hunter's target was a wild beast
+deflect|v.|（使）偏斜，（使）偏转；转移|The bullet struck a wall and was deflected from its course|deflection n. 偏转；偏斜
+mission|n.|使命；重要任务；传教团|He has been on confidential missions to Berlin|missionary n. 传教士
 ---
-flame|n.|火焰；强烈的情感
-flare|n./v.|（闪耀的）火光；闪光信号灯/闪耀||a flare of anger 怒气的爆发
+flame|n.|火焰；强烈的情感|It's been dry for so long that the forest could burst into flames at any moment
+flare|n./v.|（闪耀的）火光；闪光信号灯/闪耀|The flare of the match lit up the little girl's face|a flare of anger 怒气的爆发
 glitter|v./n.|闪烁；闪现/发光小物|The diamond ring on her finger glittered in the moonlight|glittery adj. 闪闪发亮的
 glow|v./n.|发出微弱稳定的光/微弱稳定的光|Maple leaves glowed red in the sunlight 枫叶在阳光里闪耀着红光
 ---
-blade|n.|刃；锋；（螺旋桨的）叶片
-sword|n.|刀；剑||draw a sword 拔剑
-ax|n.|斧头
-hammer|n./v.|锤，榔头/用锤击
+blade|n.|刃；锋；（螺旋桨的）叶片|The blades of the electric fan are covered with dust
+sword|n.|刀；剑|Fame can be a double-edged sword|draw a sword 拔剑
+ax|n.|斧头|He cut a hole through the wall with an ax
+hammer|n./v.|锤，榔头/用锤击|He hammered the nail into the wall with a hammer
 ---
-bow|n.|弓；蝴蝶结
+bow|n.|弓；蝴蝶结|At that time, people hunted with bows and arrows
 arrow|n.|箭头，箭|The arrow pierced her shoulder|pierce v. 刺入；刺穿
-spear|n./v.|矛；标枪/用尖物刺穿
-helmet|n.|头盔
-shield|n./v.|盾；防护物/保护
+spear|n./v.|矛；标枪/用尖物刺穿|The athlete is trying to launch a spear
+helmet|n.|头盔|All visitors to the site must wear a safety helmet
+shield|n./v.|盾；防护物/保护|The shield protected the warrior from the blows of his enemies
 ---
-equip|v.|配备，装备||be equipped for 准备好，对...有所准备。be equipped with 装备有
-prepare|v.|使预备好，为...做准备
-provide|v.|供给；提供
-deploy|v.|部署
+equip|v.|配备，装备|He equipped himself for an expedition to the jungle|be equipped for 准备好，对...有所准备。be equipped with 装备有
+prepare|v.|使预备好，为...做准备|The defence lawyer asked for another week to prepare for their case
+provide|v.|供给；提供|The hotel provides a reservation of tickets for its residents
+deploy|v.|部署|The general ordered his men to deploy in order to meet the offensive of the enemy
 ---
-hit|v./n.|打，击，碰撞/打，击中||hit a level 达到一个水平
-beat|v./n.|打；打败；（心脏等）跳动/节拍；击鼓声||beat a record 打破纪录
+hit|v./n.|打，击，碰撞/打，击中|They insisted that food and medical supplis should be given to the worst hit areas|hit a level 达到一个水平; worst hit area 受灾最严重的地区
+beat|v./n.|打；打败；（心脏等）跳动/节拍；击鼓声|If we don't prepare for the debate, they will beat us|beat a record 打破纪录
 strike|v./n.|打，击，突击；罢工/罢工；打击|The strike has delivered a heavy blow to the management 这场罢工给了资方一个沉重的打击|strike against 为反对...而罢工
 ---
-punch|n./v.|打孔机；重拳打击/给...打孔；拳打|Spectators cheered at his KO punch 观众为他击倒对手的一拳而喝彩|punch in/out 上下班打卡。punch sb. on 击打在某人的...上
-chop|v.|切碎（食物）；劈（木头）||chop away 砍掉，切掉
-stab|v./n.|刺；戳
+punch|n./v.|打孔机；重拳打击/给...打孔；拳打|Spectators cheered at his knockout punch 观众为他击倒对手的一拳而喝彩|punch in/out 上下班打卡。punch sb. on 击打在某人的...上
+chop|v.|切碎（食物）；劈（木头）|onions must be chopped up to make a salad|chop away 砍掉，切掉
+stab|v./n.|刺；戳|She stabbled him in the leg with a knife
 ---
-dilemma|n.| /daɪˈlem.ə/ /dɪˈlem.ə/（进退两难的）困境
+dilemma|n.| /daɪˈlem.ə/ /dɪˈlem.ə/（进退两难的）困境|The man has a scheduling conflict, so now he is in a dilemma
 plight|n.|困境；誓约|This article drew attention to the plight of the unemployed
 pitfall|n.|陷阱；危险；困难|The lawer gave me advice on how to avoid the pitfall of the legal process
-conspiracy|n.|阴谋；密谋；合谋||conspire v. 密谋
+conspiracy|n.|阴谋；密谋；合谋|The conspiracy of the assassination of the president was brought to light in time|conspire v. 密谋
 ---
 destitute|adj.|赤贫的；一无所有的，缺乏|The floods left many people destitute 水灾使很多人一无所有|be destitute of 缺乏
 famine|n.|饥荒|Many people died of famine that year
-starve|v.|使挨饿；饿死||starvation n. 饥饿，极度饥饿
+starve|v.|使挨饿；饿死|They besieged the town and tried to starve the army into surrender|starvation n. 饥饿，极度饥饿
 ---
-deprive|v.|剥夺||deprivation n. 剥夺，丧失。~ sb. of sth. 剥夺某人的某事物
-seize|v.|抓住；夺取||seize on 抓住，利用。seize a moment 抓住时机
-pursue|v.|追赶||pursuit n. 追赶，追求，爱好。pursue pleasure 寻欢作乐
+deprive|v.|剥夺|Sickness deprived me of the pleasure of traveling overseas|deprivation n. 剥夺，丧失。~ sb. of sth. 剥夺某人的某事物
+seize|v.|抓住；夺取|Uncontrollable laughter seized us up|seize on 抓住，利用。seize a moment 抓住时机
+pursue|v.|追赶|Why should we even have to decide whether to pursue truth|pursuit n. 追赶，追求，爱好。pursue pleasure 寻欢作乐
 ---
-threat|n.|威胁；恐吓||threaten v. 威胁；恐吓
-offend|v.|冒犯；犯罪；违反
-aggressive|adj.|侵略的；好斗的
+threat|n.|威胁；恐吓|The United Nations is trying to free the world from the threat of war|threaten v. 威胁；恐吓
+offend|v.|冒犯；犯罪；违反|We mustn't offend the local customs
+aggressive|adj.|侵略的；好斗的|The world dooms itself to war because man is aggressive at heart
 ---
-invade|v.|入侵；侵略；侵扰
-trespass|v./n.|非法入侵/罪过，非法入侵
+invade|v.|入侵；侵略；侵扰|They are determined to resist the invading armies
+trespass|v./n.|非法入侵/罪过，非法入侵|The farmer saied we were trespassing on private land
 intrude|v.|闯入，侵入，侵扰|Employers should not intrude into the private lives of their employees
-violate|v.|违反；违背；侵犯；搅扰
+violate|v.|违反；违背；侵犯；搅扰|The sound of guns violated the usual calm of a Sunday morning
 ---
-attack|v./n.|攻击；进攻||~ sb. by words 用语言抨击某人
-assault|n./v.|猛攻；（身体）侵犯/袭击||an ~ on/against 对...的（人身）侵犯
-challenge|n./v.|挑战/向...挑战||challenging adj. 有挑战性的；挑衅的。face a ~ 遇到挑战。accept a ~ 接受挑战
+attack|v./n.|攻击；进攻|The police are launching a major attack on drug dealers|~ sb. by words 用语言抨击某人
+assault|n./v.|猛攻；（身体）侵犯/袭击|He was accused of sexual assault|an ~ on/against 对...的（人身）侵犯
+challenge|n./v.|挑战/向...挑战|He challenged me to play another tennis game|challenging adj. 有挑战性的；挑衅的。face a ~ 遇到挑战。accept a ~ 接受挑战
 ---
 siege|n.|包围，围攻|The TV station has been under siege from irate viewers phoning in to complain 电视被愤怒的观众围攻，一直打电话来抱怨
-surround|v.|包围；环绕
-enclose|v.|围住；包围；把...封入信封；随信附上||~ sth. with a letter 随信附上某物
+surround|v.|包围；环绕|They have surrounded the town with troops
+enclose|v.|围住；包围；把...封入信封；随信附上|The writer's house is enclosed by a wall|~ sth. with a letter 随信附上某物
 ---
-pause|n./v.|暂停，停顿
+pause|n./v.|暂停，停顿|After she ran up the hill, she paused for a minute to rest
 halt|v./n.|（使）停止/停止|The cab rolled to a halt before the hotel 计程车缓缓地停在了酒店前|halter n. 🐴的缰绳。halt the advance of history 阻挡历史的前进
 cease|v.|终止；停止|At last, they ceased working for lack of capital 他们最终由于缺乏资金停工了|~ fire 停火
 ---
-oppose|v.|反对，抵制
-oppress|v.|压迫；压制；使压抑||oppressive adj. 压制的，压迫的
-counter|v./adv./n.|抵消；反击；反驳/相反的/柜台；工作台
+oppose|v.|反对，抵制|The employees opposed their company's new policies
+oppress|v.|压迫；压制；使压抑|The king oppressed his people with terrible taxes and punishments|oppressive adj. 压制的，压迫的
+counter|v./adv./n.|抵消；反击；反驳/相反的/柜台；工作台|My colleague countered my proposal with one of his own
 ---
-deter|v.|阻止；威慑住
-forbid|v.|禁止；阻止
-prohibit|v.|禁止；不允许
-prevent|v.|预防，防止；阻止，阻碍
+deter|v.|阻止；威慑住|The security camera was installed to deter people from stealing
+forbid|v.|禁止；阻止|Lack of time forbids any further discussion on this issue
+prohibit|v.|禁止；不允许|Smoking is strictly prohibited in the process of handling explosive materials
+prevent|v.|预防，防止；阻止，阻碍|Scientists are trying to find ways to prevent the disease from spreading
 ---
 revolt|n./v.|叛乱；反抗|Autocracy often causes the people to revolt 独裁统治常常引起人民的反抗|revoltive adj. 厌恶的，反感的。rise in revolt 发生叛乱
-betray|v.|背叛；出卖；（无意中）泄露；流露出||betrayal n. 背叛，出卖
-treason|n.|叛国罪；通敌罪
+betray|v.|背叛；出卖；（无意中）泄露；流露出|They have promised never to betray the organization|betrayal n. 背叛，出卖
+treason|n.|叛国罪；通敌罪|They have committed treason against the state
 ---
-rebel|n./v.|反叛者；叛逆者/造反；反抗；反对
-traitor|n.|叛徒，卖国贼
-patriot|n.|爱国者
+rebel|n./v.|反叛者；叛逆者/造反；反抗；反对|The rebels made regular attacks on the railways
+traitor|n.|叛徒，卖国贼|He stuck a knife into the traitor's heart
+patriot|n.|爱国者|A true patriot will never betray his country
 ---
-blame|v./n.|责备，指责/（对坏事应负的）责任
+blame|v./n.|责备，指责/（对坏事应负的）责任|Bad workmen often blame their tools
 reproach|n./v.|责备；指责|His manners are beyond reproach 他的举止无可指摘|bring reproach on oneself 让自己丢脸
-evidence|n.|证据；根据
-proof|n.|证明，证据
+evidence|n.|证据；根据|Can you show me any evidence for your statement?
+proof|n.|证明，证据|Have you got any proof that you own his handbag?
 ---
-terror|n.|恐惧；恐慌||terrorist n. 恐怖分子。in terror 惊慌地
-terrible|adj.|可怕的；糟糕的；极严重的
-terrific|adj.|极好的；很大的；很强的
-horrible|adj.|可怕的；恐怖的
+terror|n.|恐惧；恐慌|His terror is so intense that he can't do anything|terrorist n. 恐怖分子。in terror 惊慌地
+terrible|adj.|可怕的；糟糕的；极严重的|The earthquake was a terrible catastrophe
+terrific|adj.|极好的；很大的；很强的|The ceiling came down with a terrific crash
+horrible|adj.|可怕的；恐怖的|There was a horrible accident here yesterday
 ---
-alarm|n.|惊恐；犹豫；报警；报警器
+alarm|n.|惊恐；犹豫；报警；报警器|The instant they heard the alarm, they fell in for action
 dread|v./n.|极为害怕；非常担心/恐惧忧愁|I dread to think what will happen if she finds out the truth|dreadful adj. 可怕的，糟透的
-frighten|v.|使害怕；使惊恐
+frighten|v.|使害怕；使惊恐|He frightened the old man into giving him all the money
 ---
 tension|n.|紧张；拉紧状态|Tension mounted as we waited for the exam results to be published 在我们等待公布考试成绩时，气氛越来越紧张|tense adj. 绷紧的；紧张的。ease the tension 缓和紧张局势
-turbulent|adj.|动荡的；混乱的；汹涌的||turbulence n. 动荡；骚乱。a turbulent period 动荡时期
+turbulent|adj.|动荡的；混乱的；汹涌的|The sea was to turbulent for us to set sail|turbulence n. 动荡；骚乱。a turbulent period 动荡时期
 turmoil|n.|混乱，骚乱|The demostration turned into turmoil 示威演变成了骚乱
-scenario|n.|可能发生的情况；剧情梗概；脚本
+scenario|n.|可能发生的情况；剧情梗概；脚本|Imagine a scenario where only 20 percent of people have a job
 occasion|n.|场合；时机；机会|A wedding is a very happy occasion|occasionally adv. 偶尔；时而。on occasion 有时；不时
 ---
-limit|n./v.|限度；界限/限制，限定
-boundary|n.|分界线，边界；界限
+limit|n./v.|限度；界限/限制，限定|I'll help as much as I can, but there is a limit to what I can do
+boundary|n.|分界线，边界；界限|The river is the boundary between the two countries
 rein|n./v.|缰绳；控制权/用缰绳勒马；管束|The hourse responds to the slightest pull on the rein|give free rein to 放任，对...不加约束
 ---
-compete|v.|竞争；参加（比赛）
-contest|v./n.|争取赢得；争辩/竞争；比赛||contestant n. 参赛者。a contest with 与...的竞争
-contend|v.|竞争；争辩；主张
+compete|v.|竞争；参加（比赛）|Our products must be able to compete in marketplace
+contest|v./n.|争取赢得；争辩/竞争；比赛|If the election is one-sided, it is really no contest|contestant n. 参赛者。a contest with 与...的竞争
+contend|v.|竞争；争辩；主张|He contended that it was not his fault
 ---
-rival|n./v.|竞争者；对手/与...匹敌||rivalry n. 竞争，敌对状态
-competitor|n.|竞争者；对手
-enemy|n.|敌人；仇敌；敌军
+rival|n./v.|竞争者；对手/与...匹敌|She and I are rivals for the swimming prize|rivalry n. 竞争，敌对状态
+competitor|n.|竞争者；对手|That company is a strong competitor of us
+enemy|n.|敌人；仇敌；敌军|Disease is an enemy of mankind
 ---
-strategy|n.|策略；战略
-tactic|n.|策略，战术
+strategy|n.|策略；战略|Maozedong was a great strategist and skilled in developing military strategies
+tactic|n.|策略，战术|Reducing prices is a common sales tactic
 maneuver/manoeuvre|n.|策略；技巧；[~s]军事演习|The army is doing maneuvers at sea
-blueprint|n.|蓝图；行动计划
+blueprint|n.|蓝图；行动计划|The construction of a concert hall is still in the blueprint stage
 ---
-warn|v.|警告；告诫
-compel|v.|强迫；迫使
-oblige|v.|迫使；强迫；帮忙|The law obliges parent to send their children to school|obligation n. 义务；责任
+warn|v.|警告；告诫|They warned her that if she did it again, she would be sent to prison
+compel|v.|强迫；迫使|I was compelled to find a part-time job because I needed money
+oblige|v.|迫使；强迫；帮忙|The law obliges parents to send their children to school|obligation n. 义务；责任
 ---
-order|n./v.|次序；整齐/命令
-protest|n./v.|抗议；申明/抗议；申辩
+order|n./v.|次序；整齐/命令|Some teachers find it difficult to keep order in class
+protest|n./v.|抗议；申明/抗议；申辩|The diners protested about the bad service at the restaurant
 refute|v.|反驳；驳斥；否认|He had hardly finished when someone rose to refute his points 他还没有说完，就有人起来驳斥他的观点|refute sb.'s argument/claim 驳斥某人的论点/说法
 ---
-might|n.|力量，威力
-force|n./v.|力量；武力/强迫；迫使
-reinforce|v.|增援；增强；加强；加固
+might|n.|力量，威力|We fear the military might of the enemy
+force|n./v.|力量；武力/强迫；迫使|We'll settle the problem by force if necessary
+reinforce|v.|增援；增强；加强；加固|If concrete has steel bars inside it, it is known as reinforced concrete
 ---
 impair|v.|削弱；妨碍|If a witness is allowed to withhold information, it impairs the legal process 如果允许证人知情不报，会妨碍法律程序
 mitigate|v.|减轻；缓和|Nothing could mitigate the cruelty with which she had treated him 她对他太残暴了，没有什么能为她开脱|mitigation n. 缓和；减轻
-comfort|n./v.|安慰；舒适/缓和抚慰
+comfort|n./v.|安慰；舒适/缓和抚慰|A father is a treasure, a brother is a comfort, but a friend is both
 ---
-event|n.|事件；大事；公开活动
-matter|n./v.|事情；物质/要紧||as a matter of fact 事实上
-happen|v.|发生；出现；碰巧
-occur|v.|发生，出现||occurrence n. 发生，出现，发生的事情
+event|n.|事件；大事；公开活动|There will be a fundraising event in the library tomorrow
+matter|n./v.|事情；物质/要紧|He reconsidered his decision on the matter because something unexpected happened|as a matter of fact 事实上
+happen|v.|发生；出现；碰巧|It is important to anticipate when it will happen
+occur|v.|发生，出现|The accident occurred at six o'clock in the morning|occurrence n. 发生，出现，发生的事情
 ---
-savage|adj./v./n.|野蛮的；凶狠的/凶狠的攻击/野蛮人
+savage|adj./v./n.|野蛮的；凶狠的/凶狠的攻击/野蛮人|Elephants are tame most of the time, but they can be very savage
 reckless|adj.|鲁莽的；不计后果的|He is very reckless when he is drunk|recklessness n. 不顾后果，鲁莽。be reckless of 不注意
 fierce|adj.|凶猛的；猛烈的；（天气或温度）恶劣的|They launched a fierce attack against the enemy position 他们向敌人的阵地发起了猛烈的进攻
 ---
 foul|adj./v.|恶臭的；恶劣的；邪恶的/弄脏；对...犯规|The foul weather spoiled our vacation 恶劣的天气毁了我们的假期|a foul deed 邪恶的行为
-evil|n./adj.|邪恶；祸害/邪恶的
-devil|n.|魔鬼；恶棍
+evil|n./adj.|邪恶；祸害/邪恶的|Money is thought to be the root cause of all evil
+devil|n.|魔鬼；恶棍|That enemy officer is the devil incarnate 他是魔鬼的化身
 ---
-punishment|n.|惩罚；处罚
-execute|v.|实行，执行；处死
-hang|n.|悬挂；悬浮；（被）绞死||hang oneself 自缢
+punishment|n.|惩罚；处罚|Punishment had very little effect on him
+execute|v.|实行，执行；处死|We can execute the big volume of orders in 20 days
+hang|n.|悬挂；悬浮；（被）绞死|He was hanged for murder|hang oneself 自缢
 ---
-sacrifice|n./v.|牺牲；献祭/牺牲；以...为祭品
-casualty|n.|伤亡人员
-bury|v.|埋葬
-funeral|n.|葬礼
+sacrifice|n./v.|牺牲；献祭/牺牲；以...为祭品|I would never dream of asking you to make such a sacrifice
+casualty|n.|伤亡人员|In the Iran-Iraq war, both sides incurred heavy casualties
+bury|v.|埋葬|He felt lonely after he buried his good friend
+funeral|n.|葬礼|Funeral customs vary with different religions
 ---
-grave|n./adj.|坟墓；死亡/庄重的；严肃的
-tomb|n.|坟墓；塚
-hell|n.|地狱；苦境
+grave|n./adj.|坟墓；死亡/庄重的；严肃的|The lady's grave is made of granite
+tomb|n.|坟墓；塚|Many things left by the ancient people in tombs haven't been brought to light
+hell|n.|地狱；苦境|The priest said they would go to hell for their sins
 ---
 maritime|adj.|海的，海上的，海事的|That maritime peril happened at night|maritime court 海事法庭
-naval|adj.|海军的||navy n. 海军
-fleet|n.|舰队，船队；机群，车队
+naval|adj.|海军的|He took part in a great naval battle|navy n. 海军
+fleet|n.|舰队，船队；机群，车队|The general ordered the fleet to remain where they were and wait for further instructions
 ---
-troop|n./v.|一群，一对；[~s]军队/结队前行
-landing|n.|着陆；登陆
-hover|v.|盘旋，悬浮；徘徊；处于不确定状态
-proceed|v.|接下来做；继续进行；行进
-progress|n./v.|前进；进步；进程/前进；进步
+troop|n./v.|一群，一对；[~s]军队/结队前行|The troops made good their retreat from the occupied city
+landing|n.|着陆；登陆|The plane circled over the airport before landing
+hover|v.|盘旋，悬浮；徘徊；处于不确定状态|The helicopter is hovering over the cloud
+proceed|v.|接下来做；继续进行；行进|The conference proceeded in a very friendly atmosphere
+progress|n./v.|前进；进步；进程/前进；进步|The building of the largest bridge across a river in that country is in progress
 ---
-military|adj.|军事的，军用的
-nuclear|adj.|原子核的；核能的；核武器的
-poison|n./v.|毒物，毒药/毒害
+military|adj.|军事的，军用的|According to the constitution of the country, all the young men should do a year's military service
+nuclear|adj.|原子核的；核能的；核武器的|Nowadays, more and more people prefer a nuclear family to a standard family
+poison|n./v.|毒物，毒药/毒害|Spiritual rubbish can poison the children's pure minds
 devastate|v.|毁坏，摧毁|They intended to devastate the town at a stroke|devastation n. （尤指大面积）破坏。devastating adj. 毁灭性的
 ---
-risk|n./v.|危险，风险/冒着...的危险
-adventure|n./v.|冒险，冒险尽量/去（某地）探险
+risk|n./v.|危险，风险/冒着...的危险|If you don't warm up before taking exercise, you risk injuring yourself
+adventure|n./v.|冒险，冒险尽量/去（某地）探险|All the children were listening to her adventures with eager attention
 peril|n.|重大危险，险情，危险|Preparedness averts peril|avert v. 防止，避免。at one's (own) peril 自担风险
-catastrophe|n.|重大灾难，大祸
-collapse|n./v.|倒塌，崩溃
+catastrophe|n.|重大灾难，大祸|Their party turned out to be a catastrophe
+collapse|n./v.|倒塌，崩溃|The man lost all his money in the collapse of the stock market
 ---
-torture|n./v.|拷问，痛苦，折磨/拷问，使痛苦
-humiliate|v.|羞辱；使蒙羞
-damage|n./v.|损害；伤害
-harmful|adj.|有害的
+torture|n./v.|拷问，痛苦，折磨/拷问，使痛苦|She suffered the torture of toothache
+humiliate|v.|羞辱；使蒙羞|The team was humiliated in the recent game
+damage|n./v.|损害；伤害|An earthquake sometimes causes extensive damage to a town
+harmful|adj.|有害的|A freezing winter is harmful to orange trees
 ---
-mislead|v.|误导，欺骗，使误入歧途
-disturb|v.|打扰，使焦虑，弄乱
-interfere|v.|干涉；妨碍
-interrupt|v.|打断；中断
+mislead|v.|误导，欺骗，使误入歧途|A description about a product should not mislead the consumers
+disturb|v.|打扰，使焦虑，弄乱|A soft breeze gently disturbed the surface of the pool
+interfere|v.|干涉；妨碍|Don't allow pleasure to interfere with duty
+interrupt|v.|打断；中断|Execuse me, I wonder if I could interrupt you
 ---
-retreat|n./v.|撤退；退避
-shrink|v.|退缩；缩水；（使）减少
-withdraw|v.|回收；（使）撤退；提（款）
+retreat|n./v.|撤退；退避|He immediately sounded a retreat
+shrink|v.|退缩；缩水；（使）减少|The dress shrank when I washed it
+withdraw|v.|回收；（使）撤退；提（款）|She withdrew all her savings from the bank
 withstand|v.|承受；顶住；经受住|The bridge is built to withstand an earthquake of 8.0 magnitude 这座桥可以经受 8 级地震|magnitude n. 巨大；重大；重要性。~ severe tests 经得住严峻的考验
 ---
-compromise|v.|妥协
-surrender|n./v.|投降；（被迫）放弃
-escape|n./v.|逃跑；逃脱；逃避
-avoid|v.|避免；躲开
+compromise|v.|妥协|They cannot compromise with the terrorists on such terms
+surrender|n./v.|投降；（被迫）放弃|Thousands of illegal immigrants have surrendered to police
+escape|n./v.|逃跑；逃脱；逃避|To my suprise, he managed to escape from that big fire
+avoid|v.|避免；躲开|He'll look for any excuse to avoid doing the dishes
 ---
-quit|v.|放弃，停止；辞去，离开
-abandon|v.|放弃，抛弃，丢弃
-forgo/forego|v.|放弃
-discard|v.|丢弃，抛弃
-rid|adj.|[get ~ of]摆脱，丢弃
+quit|v.|放弃，停止；辞去，离开|She has not quit smoking, but is holding down to three cigarettes a day
+abandon|v.|放弃，抛弃，丢弃|Do not abandon yourself to despair
+forgo/forego|v.|放弃|We'll have to forgo our rest hour to gather in the wheat before the storm begins
+discard|v.|丢弃，抛弃|Outdated theory should be discarded
+rid|adj.|[get ~ of]摆脱，丢弃|If you get rid of the water, you get rid of the mosquitoes
 ---
-defend|v.|防御，保护；为...辩护||defendant n. 被告
-safeguard|v./n.|保护，保卫/保护措施
-defeat|v./n.|战胜，击败/失败
-resist|v.|抵制，反对；抵御，忍住
-capture|n./v.|战利品/捕获，夺得
+defend|v.|防御，保护；为...辩护|She demonstrated the best way to defend oneself|defendant n. 被告
+safeguard|v./n.|保护，保卫/保护措施|To safeguard the peace is one of the most important tasks of the army
+defeat|v./n.|战胜，击败/失败|They were defeated in the football match
+resist|v.|抵制，反对；抵御，忍住|She could hardly resist laughing
+capture|n./v.|战利品/捕获，夺得|The fraudster was captured when trying to escape from the city
 ---
-victory|n.|胜利，成功||victorious adj. 胜利的，得胜的
-triumph|n./v.|伟大胜利，非凡的成功/获得胜利
-conquer|v.|征服，客服，战胜
+victory|n.|胜利，成功|The school football team has had three victories this month against other schools|victorious adj. 胜利的，得胜的
+triumph|n./v.|伟大胜利，非凡的成功/获得胜利|It was a great triumph when our team won the race
+conquer|v.|征服，克服，战胜|To conquer or to die
 ---
-monument|n.|纪念碑，历史古迹，典范
-tablet|n.|碑，匾，药片
-statue|n.|雕像，塑像
-medal|n.|勋章，奖章
+monument|n.|纪念碑，历史古迹，典范|This work is one of the great monuments of French literature
+tablet|n.|碑，匾，药片|The doctor told him to take two tablets before every meal
+statue|n.|雕像，塑像|The statue of liberty was presented to the United States of America in the 19th century by the people from France
+medal|n.|勋章，奖章|It was an unbelievable moment when Victoria won the gold medal
 ---
-honor/honour|n./v.|尊敬，敬意，冗余/尊敬，给予表扬
-glorious|adj.|光荣的，荣耀的||glory n. 光荣，荣耀
-contribute|v.|捐献，做贡献，撰稿
-devote|v.|献身，投入
-owe|v.|欠；应把...归功于；欠，感激
+honor/honour|n./v.|尊敬，敬意，冗余/尊敬，给予表扬|He's won an academy award and a host of other honors
+glorious|adj.|光荣的，荣耀的|Our country has a glorious past|glory n. 光荣，荣耀
+contribute|v.|捐献，做贡献，撰稿|She seldom contributes to the discussion
+devote|v.|献身，投入|After she graduated, she continuted to devote herself to research
+owe|v.|欠；应把...归功于；欠，感激|I owe a lot to my wife and children
 ---
-patrol|n./v.|巡逻，巡查
-guard|n./v.|卫兵，警卫员/看守，守卫，保卫
-camouflage|v./n.|伪装||protection camouflage 防护伪装
-obstacle|n.|障碍；障碍物
+patrol|n./v.|巡逻，巡查|Every hour, a policeman patrolled our street
+guard|n./v.|卫兵，警卫员/看守，守卫，保卫|The dog guarded the house against strangers
+camouflage|v./n.|伪装|Many animals have natural camouflage, which hides them from the preditors|protection camouflage 防护伪装
+obstacle|n.|障碍；障碍物|Her father's disapproval remains their obstacle
 burrow|n./v.|地洞，地道/掘地洞|The prairie dog stores food in its burrow|prairie dog 草原犬鼠
 ---
-spy|n./v.|间谍，特务/收集情报，从事间谍活动
-scout|n./v.|侦查员，侦察机/侦查，搜寻
-general|n./adj.|将军/总的，一般性的
-soldier|n.|战士，士兵
+spy|n./v.|间谍，特务/收集情报，从事间谍活动|She hired a detective to spy on her husband
+scout|n./v.|侦查员，侦察机/侦查，搜寻|The scout was searching through the woods
+general|n./adj.|将军/总的，一般性的|As a general rule, prices follow demands
+soldier|n.|战士，士兵|The soldier received a serious wound on the chest
 veteran|n.|老兵，老手|The baseball veteran loved to coach young players
 ===
 社会角色
 +++
-pioneer|n.|先驱，开创者
-prophet|n.|先知；预言家
-herald|n./v.|使者，传令官，先驱；预兆/预告；宣布
-heir|n.|后嗣；继承人
-successor|n.|接替者；继任者；后继的事物
+pioneer|n.|先驱，开创者|Napoleon was a pioneer and a symbol
+prophet|n.|先知；预言家|A prophet made a prophecy that the tyrant would be killed by a young man
+herald|n./v.|使者，传令官，先驱；预兆/预告；宣布|Early green birds are heralds of spring
+heir|n.|后嗣；继承人|In the UK, it is customary for the next heir to the throne to be regent
+successor|n.|接替者；继任者；后继的事物|He is the successor to the throne
 ---
-generation|n.|一代，一代人
-surname|n./v.|姓/给...起别名
-gender|n.|性别
-sex|n.|性别 ；性行为
-female|n./adj.|女子 ；雌性生物/女的；雌性的
+generation|n.|一代，一代人|A mother and her daughters represent two generations
+surname|n./v.|姓/给...起别名|To make a nickname from someone's surname can sometimes be bad
+gender|n.|性别|Please fill in your name, address, age and gender
+sex|n.|性别 ；性行为|What sex is your cat
+female|n./adj.|女子 ；雌性生物/女的；雌性的|We've got three cats, two females and a male
 ---
-couple|n.|夫妻 ，情侣；两个；几个
-spouse|n.|配偶（指夫或妻）
-husband|n.|丈夫
-gay|n./adj.|同性恋者（尤指男性）/同性恋的；快乐的；艳丽的
+couple|n.|夫妻 ，情侣；两个；几个|I waited a couple of hours
+spouse|n.|配偶（指夫或妻）|They get free tickets for their spouses
+husband|n.|丈夫|He is a model husband and father
+gay|n./adj.|同性恋者（尤指男性）/同性恋的；快乐的；艳丽的|The children were all gay at the thought of the coming holidays
 ---
-grandfather|n.|（外）祖父
-father-in-law|n.|岳父，公公
-sibling|n.|兄，弟，姐，妹
+grandfather|n.|（外）祖父|The kid was named after his grandfather
+father-in-law|n.|岳父，公公|He has paid a formal visit to his father-in-law
+sibling|n.|兄，弟，姐，妹|Some young smokers are influenced by their sibling's smoking habit
 ---
-cousin|n.|堂（或表）兄（或弟、姐、妹）
-nephew|n.|侄子；外甥
-niece|n.|侄女；外甥女
-twin|adj./n.|成双的/双胞胎之一
+cousin|n.|堂（或表）兄（或弟、姐、妹）|For our first anniversary, he's taking me to his cousin's cabi
+nephew|n.|侄子；外甥|I'm going to have a nephew soon
+niece|n.|侄女；外甥女|My niece drew a picture of my family when she was four
+twin|adj./n.|成双的/双胞胎之一|You should know that this plan has a twin purpose
 ---
-embryo|n./adj.|胚胎/胚胎的，初期的
-infant|n./adj.|供婴儿用的；婴儿的
-orphan|n./v.|孤儿/使成为孤儿
+embryo|n./adj.|胚胎/胚胎的，初期的|Our plans are still in embryo
+infant|n./adj.|供婴儿用的；婴儿的|The infant mortality rate is highly sensitive barometer of social-economic conditions
+orphan|n./v.|孤儿/使成为孤儿|The three children were orphaned when their parents died in the plane crash
 ---
-juvenile|adj./n.|少年的/少年
-youngster|n.|年轻人；少年
-youth|n.|青年时期；青春；青年
+juvenile|adj./n.|少年的/少年|The problem of juvenile delinquency calls for the attention of the whole society
+youngster|n.|年轻人；少年|These youngsters yarn for an adventure in the wild
+youth|n.|青年时期；青春；青年|We shouldn't blame youth crime simply on unemployment
 ---
-gang|n.|一帮，一伙（常聚在一起闹事、打斗的年轻人）
-teenager|n.|（13 至 19 岁之间的）青少年
-adolescence|n.|青春期||reach one's adolescence
+gang|n.|一帮，一伙（常聚在一起闹事、打斗的年轻人）|Have you seen any of the gang lately?
+teenager|n.|（13 至 19 岁之间的）青少年|The survey shows that four out of five teenagers in this area have experimented with illegal drugs
+adolescence|n.|青春期|His adolescence was not a happy time for him|reach one's adolescence
 ---
-kin|n./adj.|（统称）家属，亲戚/有血缘关系的；类似的
-folk|n.|人们；[~s]家属，亲属
-relative|n./adj.|相对的；有关的
+kin|n./adj.|（统称）家属，亲戚/有血缘关系的；类似的|All his kin were at the wedding
+folk|n.|人们；[~s]家属，亲属|You're on the list of folds I'm indebted to
+relative|n./adj.|相对的；有关的|We do not abandon our relatives when times get tough
 ---
-intimate|adj./n.|亲密的；个人隐私的/密友，至交
-dear|adj./int.|亲爱的/啊呀
-darling|n.|亲爱的；宠儿
-lover|n.|爱好者；（婚外的）情人
-beloved|n./adj.|爱人/深受喜爱的
+intimate|adj./n.|亲密的；个人隐私的/密友，至交|Do you believe these two intimates friends used to be mutual sworn enemies?
+dear|adj./int.|亲爱的/啊呀|Dear John, thanks for asking me to help you with the class trip
+darling|n.|亲爱的；宠儿|Oh darling, I couldn't be more pleased for you
+lover|n.|爱好者；（婚外的）情人|He and his wife are both great lovers of drama
+beloved|n./adj.|爱人/深受喜爱的|This safari park is beloved by tourists from all parts of the globe
 ---
-madam|n.|夫人；女士；[英]自以为是的小姑娘
-hostess|n.|女主人
-landlady|n.|女房东；女地主
-mistress|n.|女主人；情妇
-housewife|n.|家庭主妇
+madam|n.|夫人；女士；[英]自以为是的小姑娘|That poor madam has lost all contact with reality
+hostess|n.|女主人|It's polite to bring flowers, chocolates or a bottle of wine to the hostess
+landlady|n.|女房东；女地主|The landlady has prepared some coffee for us
+mistress|n.|女主人；情妇|Our wife is duty; our mistress is honor
+housewife|n.|家庭主妇|The cleverest housewife can't cook a meal without rice
 ---
-widow|n.|寡妇，遗孀
-maid|n.|女佣，女仆，少女
-maiden|n.|少女，姑娘
+widow|n.|寡妇，遗孀|He left a widow and children totally unprovided for
+maid|n.|女佣，女仆，少女|Those people looked at me like I was just a maid
+maiden|n.|少女，姑娘|She was a tender, watchful maiden
 ---
-household|n.|家庭，一户，家务
-chore|n.|家庭杂物；乏味无聊的工作
-host|n.|主人，东道主
+household|n.|家庭，一户，家务|The appliance of electricity to household makes the housework much easier
+chore|n.|家庭杂物；乏味无聊的工作|It's such a chore to do the shopping everyday
+host|n.|主人，东道主|Do not bring alcoholic beverages in case your host or hostess doesn't drink alcohol
 ---
-landlord|n.|地主；房东；（酒吧）店主
-tenant|n.|客房；租户
-guest|n.|客人，宾客，旅客
-customer|n.|顾客，主顾，客户
-client|n.|顾客；客户；委托人
+landlord|n.|地主；房东；（酒吧）店主|He is the landlord of this house
+tenant|n.|客房；租户|He threatened to take the tenant to court or to have the tenant evicted
+guest|n.|客人，宾客，旅客|The guest who arrives half an hour earlier is the greatest nuisance
+customer|n.|顾客，主顾，客户|If that doesn't work, ask them if they really think customer is King
+client|n.|顾客；客户；委托人|He proves to be a successful lawyer with lots of clients
 ---
-encounter|v./n.|遭遇；偶遇；邂逅
-chase|v./n.|追逐；追求
-miss|v.|想念；未注意到
+encounter|v./n.|遭遇；偶遇；邂逅|The more dangerous we encounter, the harder should we push forward
+chase|v./n.|追逐；追求|Please chased the speeding car
+miss|v.|想念；未注意到|The woman missed her baby dreadfully
 ---
-appointment|n.|约会；指派
-accompany|v.|陪伴；伴随
-dependent|adj.|依靠的；依赖的
+appointment|n.|约会；指派|I made an appointment to see the doctor
+accompany|v.|陪伴；伴随|She accompanied me to the doctors
+dependent|adj.|依靠的；依赖的|She was unemployed for several years and almost totally dependent on welfare to survive
 ---
-propose|v.|提议；向...求婚
-engagement|n.|婚约；约定
-marry|v.|娶，嫁，结婚
+propose|v.|提议；向...求婚|They proposed that a new school should be set up in the suburbs
+engagement|n.|婚约；约定|My younger brother has just told me about his engagement to Anne
+marry|v.|娶，嫁，结婚|It is easier to marry than to divorce
 ---
-wedding|n.|婚礼
-honeymoon|n.|蜜月
-kiss|v./n.|吻，接吻/吻
+wedding|n.|婚礼|They went out to a fancy restaurant to celebrate their wedding anniversary
+honeymoon|n.|蜜月|While on honeymoon in Bali, she learned to surf
+kiss|v./n.|吻，接吻/吻|The singer blew a kiss to the audience
 ---
-divorce|n./v.|离婚；脱离/（与...）离婚；使脱离
-separate|adj./v.|分开的，单独的/（使）分开；分局
-single|adj.|单一的；单身的
-sole|adj.|仅有的；唯一的
+divorce|n./v.|离婚；脱离/（与...）离婚；使脱离|Never be divorced from real life
+separate|adj./v.|分开的，单独的/（使）分开；分局|The children sleep in separate beds
+single|adj.|单一的；单身的|Not a single detail can escape his notice
+sole|adj.|仅有的；唯一的|My sole aim was to discover what had happened during that period
 ---
-respective|adj.|各自的；分别的
-each|pron./det.|各个，各自
-individual|n./adj.|个人；个体/个别的，单独的
+respective|adj.|各自的；分别的|We went back to school and visited our respective teachers
+each|pron./det.|各个，各自|They each have their own dream
+individual|n./adj.|个人；个体/个别的，单独的|The rights of the individual are considered to be very important
 ---
-commuter|n.|上下班，往返者
-neighborhood/neighbourhood|n.|街坊；居住区；周边地区
-member|n.|成员；会员
+commuter|n.|上下班，往返者|The train was packed with sweaty complaining commuters
+neighborhood/neighbourhood|n.|街坊；居住区；周边地区|She was reluctant to leave the neighborhood of Paris
+member|n.|成员；会员|Yesterday, there was a meeting between OPEC member Saudi Arabia and non-member Russia
 ---
-boss|n./v.|老板，上司/对...指手画脚
-manager|n.|经理，管理人
-supervisor|n.|管理者，监督者
-subordinate|n./adj.|部署，下级/次要的；下级的
+boss|n./v.|老板，上司/对...指手画脚|The boss always makes them work overtime without pay
+manager|n.|经理，管理人|She has been promoted to a middle manager
+supervisor|n.|管理者，监督者|This special supervisor inspected this examination
+subordinate|n./adj.|部署，下级/次要的；下级的|The minority is subordinate to the majority
 ---
-partner|n.|伙伴，盟友；合伙人；搭档
-mate|n.|伙伴；[构成复合词]同伴
-colleague|n.|同事；同僚
+partner|n.|伙伴，盟友；合伙人；搭档|He was considered as a partner in the crime
+mate|n.|伙伴；[构成复合词]同伴|The people we work with are called workmates and our friends at school are called classmates
+colleague|n.|同事；同僚|He is getting along well with his colleagues
 ---
-comrade|n.|同志；（尤指共患难的）同伴
-acquaintance|n.|相识之人，泛泛之交；认识；了解
-friendship|n.|友谊；有情；友好
-affection|n.|喜爱，喜欢；[~s]爱情
+comrade|n.|同志；（尤指共患难的）同伴|The medic saved a comrade's life and helped evacuate many other wounded soldiers
+acquaintance|n.|相识之人，泛泛之交；认识；了解|I have some acquaintance with French but don't speak it well
+friendship|n.|友谊；有情；友好|No one can wreck the friendship between them
+affection|n.|喜爱，喜欢；[~s]爱情|I can not believe that you are unaware of my growing affection for you
 ---
-stranger|n.|陌生人；新来者
-apprentice|n./v.|学徒，徒弟/使当...的学徒
-deputy|n.|代理人，副手
+stranger|n.|陌生人；新来者|The region is no stranger to armed conflict
+apprentice|n./v.|学徒，徒弟/使当...的学徒|His father apprenticed him to a barber
+deputy|n.|代理人，副手|John will be my deputy while I'm away
 ---
-hero|n.|男主角；男主；英雄；勇士
-heroine|n.|女主角；女主；女英雄||heroin n. 毒品海洛因（这里没有 e）
-actress|n.|女演员
+hero|n.|男主角；男主；英雄；勇士|The hero of the novel is Bilbo
+heroine|n.|女主角；女主；女英雄|The fairy godmother waves her magic wand and grants the heroine's wishes|heroin n. 毒品海洛因（这里没有 e）
+actress|n.|女演员|This actress was perfect for the part
 ---
-chancellor|n.|（德国或奥地利的）总理；（英国）财政大臣
-commander|n.|司令官；指挥官
-director|n.|主管；理事；导演
-proponent|n.|拥护者；支持者
+chancellor|n.|（德国或奥地利的）总理；（英国）财政大臣|In Britain, the chancelllor of the exchequer deals with the taxes and government spending|exchequer n. 国库，财政部
+commander|n.|司令官；指挥官|You must follow the commander's order
+director|n.|主管；理事；导演|The director cast him as a deaf and dumb man
+proponent|n.|拥护者；支持者|He is one of the leading proponents of the project
 ---
-committee|n.|委员会
-council|n.|委员会；市政委员会
-delegate|n./v.|代表/授权，委派
+committee|n.|委员会|They have set up a committee to inspect the park facilities
+council|n.|委员会；市政委员会|The city council will decide the fate of the building
+delegate|n./v.|代表/授权，委派|I was delegated to approach the local press
 ---
-specialist|n.|专家；专科医生
-consultant|n.|顾问；[英]会诊医师
-veterinary|adj.|兽医的
+specialist|n.|专家；专科医生|She is a specialist in E-business
+consultant|n.|顾问；[英]会诊医师|The consultant committee met at the call of the chairman
+veterinary|adj.|兽医的|Sectioning the nerves in the hoof of a limping horse is a common practice in a veterinary procedure
 ---
-counsellor/counselor|n.|顾问，辅导顾问；（美国的）律师
-solicitor|n.|（英国的）诉状律师，事务律师；（美国的）法务官
-attorney|n.|（美国的）律师
-umpire|n.|裁判员
+counsellor/counselor|n.|顾问，辅导顾问；（美国的）律师|I'd like to talk to my counselor before I answer any of your questions
+solicitor|n.|（英国的）诉状律师，事务律师；（美国的）法务官|We asked a solicitor for advice
+attorney|n.|（美国的）律师|The defense attorney's objection was overruled by the judge
+umpire|n.|裁判员|Mike was thrown out of the game for hitting an umpire
 ---
-cashier|n.|出纳员，收银员
-fireman|n.|消防队员
-nurse|n.|护士；保姆/狐狸
-gardener|n.|园丁，花匠
+cashier|n.|出纳员，收银员|A cashier takes and gives money in a bank or shop
+fireman|n.|消防队员|I saw a fireman racing into the burning house
+nurse|n.|护士；保姆/狐狸|She is waiting for the nurse to give her a injection
+gardener|n.|园丁，花匠|The old gardener had rough hands
 ---
-barber|n.|理发师
-haircut|n.|理发
+barber|n.|理发师|He asked the barber to crop his hair short
+haircut|n.|理发|He was unshaven and badly needed a haircut
 ---
-fisherman|n.|渔民，渔夫，垂钓者
-butcher|n.|屠夫；杀人狂
-groom|n./v.|马夫；新郎/（给动物）刷洗；理毛；梳毛
+fisherman|n.|渔民，渔夫，垂钓者|What is it like to be a tuna fisherman
+butcher|n.|屠夫；杀人狂|Tom is a friendly butcher in our neighborhood
+groom|n./v.|马夫；新郎/（给动物）刷洗；理毛；梳毛|The head groom is responsible for seeing that his stable mates have safe journeys
 ---
-hostage|n.|人质
-toil|n./v.|苦工，苦活，网，圈套/辛勤劳作，苦干
-beggar|n.|乞丐||beg v. 恳求；乞讨
-slave|n.|奴隶
-coward|n.|懦夫，胆小鬼
+hostage|n.|人质|A British hostage was held hostage for over two years
+toil|n./v.|苦工，苦活，网，圈套/辛勤劳作，苦干|They spent months of toil on the water conservation project
+beggar|n.|乞丐|He tossed the beggar a handful of coins|beg v. 恳求；乞讨
+slave|n.|奴隶|Slaves were mercilessly ground down by slave owners
+coward|n.|懦夫，胆小鬼|He is a liar and a coward to boot|to boot 还；而且
 ===
 行为动作
 +++
-act|v./n.|行动/行为
-behave|v.|表现；运转
-deed|n.|行为；功绩；契约
-accustom|v.|使习惯于
+act|v./n.|行动/行为|Dreaming is one thing, but acting is another
+behave|v.|表现；运转|The children must behave in a way which would be socially acceptable
+deed|n.|行为；功绩；契约|The primacy of the deed is over word and thought
+accustom|v.|使习惯于|They have to accustom themselves to the hot weather
 ---
-react|v.|作出反应，反应
-respond|v.|回答；响应，作出反应
-reflect|v.|反应；反射
+react|v.|作出反应，反应|An acid can react with an alkali to form a salt
+respond|v.|回答；响应，作出反应|I offered him a drink, but he didn't respond
+reflect|v.|反应；反射|Her look reflected the thought passing though her mind
 ---
 bear|v.|生（孩子）；容忍；承担（责任）|They must bear most of the blame|bear responsibility for 对...负有责任
-adopt|v.|收养；采取；采纳
-nourish|v.|滋养；给...提供营养
-mow|v./n.|割，修剪/干草堆||mow the lawn
-support|v./n.|支撑；支持；供养/支持；帮助
+adopt|v.|收养；采取；采纳|They adopted our effective methods
+nourish|v.|滋养；给...提供营养|Milk could nourish a baby
+mow|v./n.|割，修剪/干草堆|I want to have my garden mowed|mow the lawn
+support|v./n.|支撑；支持；供养/支持；帮助|We should encourage and support them to participate in collective activities with friends, family, colleagues and support groups
 ---
-exhale|v.|呼气；呼出
-intake|n.|吸入；摄取量；新招收者
-revive|v.|（使）苏醒；（使）复兴；（使）复活
-survive|v.|幸存；生存
+exhale|v.|呼气；呼出|Take a deep breath then exhale slowly
+intake|n.|吸入；摄取量；新招收者|He heard a sharp intake of breath
+revive|v.|（使）苏醒；（使）复兴；（使）复活|The fresh air soon revived him
+survive|v.|幸存；生存|The man was very ill, but he survived
 ---
-glare|v./n.|怒目而视；发出强光/刺眼的光；怒视
-glimpse|v./n.|瞥见/一瞥
-glance|v./n.|瞥，迅速看一眼/一瞥
-peep|v./n.|窥视，偷看/偷偷一瞥
-gaze|v.|凝视，注视
+glare|v./n.|怒目而视；发出强光/刺眼的光；怒视|The glare of the oncoming headlights temporarily blinded me
+glimpse|v./n.|瞥见/一瞥|I caught a glimpse of our new neighbor
+glance|v./n.|瞥，迅速看一眼/一瞥|The man glanced at the burglar climbing out of the window
+peep|v./n.|窥视，偷看/偷偷一瞥|I peeped through the window to see if she was there
+gaze|v.|凝视，注视|The child gazed at the toys in the shop window
 ---
-peer|v./n.|凝视；盯着看/同等地位的人，同辈
-stare|v.|凝视，盯着看||stare at 凝视，盯着看
-contemplate|v.|凝视；沉思；考虑
+peer|v./n.|凝视；盯着看/同等地位的人，同辈|The new postman peered through the mist, trying to find the right house
+stare|v.|凝视，盯着看|He stared at the word, trying to remember what it meant|stare at 凝视，盯着看
+contemplate|v.|凝视；沉思；考虑|The young surgeon contemplated the difficult operation of kidney transplant
 ---
-vow|n./v.|誓约/发誓
-oath|n.|誓言；宣誓
-pledge|v./n.|保证/保证；誓言
-whistle|n./v.|口哨；哨子；汽笛声/吹口哨；吹哨子
+vow|n./v.|誓约/发誓|The couple made their wedding vows at Saint Paul's church
+oath|n.|誓言；宣誓|He swore an oath to support and protect the king
+pledge|v./n.|保证/保证；誓言|The conflicts continued in spite of a no strike pledge by the unions
+whistle|n./v.|口哨；哨子；汽笛声/吹口哨；吹哨子|The referee blew the whistle at the end of the game
 ---
-reply|v./n.|回答，答复
-notify|v.|通知，告知
-assert|v.|断言，坚称；坚持（自己的）主张
+reply|v./n.|回答，答复|He tried to reply and then stopped
+notify|v.|通知，告知|I notified him that the meeting had been postponed
+assert|v.|断言，坚称；坚持（自己的）主张|Justice will assert itself
 ---
-explain|v.|说明；解释
-quarrel|v./n.|吵架，争论
-dispute|v./n.|争论，辩论
-argument|n.|辩论，争论；论点，论据
+explain|v.|说明；解释|He explained his plan in detail
+quarrel|v./n.|吵架，争论|We had a quarrel about the price
+dispute|v./n.|争论，辩论|A long dispute means that both parties are wrong
+argument|n.|辩论，争论；论点，论据|We accepted the agreement without argument
 ---
-mention|v./n.|提及；说起
-hurry|v./n.|赶紧；催促/匆忙
-hasten|v.|赶紧；促进|It was now obvious that she was hastening to restore the car to it's owner
-urge|v.|催促，敦促/冲动
+mention|v./n.|提及；说起|As for that film you mentioned, not my scene|not my scene 不是我的菜
+hurry|v./n.|赶紧；催促/匆忙|I'm in no hurry to get back to school
+hasten|v.|赶紧；促进|It was now obvious that she was hastening to restore the car to its owner
+urge|v.|催促，敦促/冲动|They urged Washington to reconsider its decision
 ---
-scold|v.|责骂，斥责
-curse|v./n.|诅咒；咒骂/咒语
-swear|v.|诅咒；咒骂；发誓；保证
-provoke|v.|激怒，挑拨；引起||thought-provoking adj. 引起思考的，发人深省的
+scold|v.|责骂，斥责|Don't scold the children without reason
+curse|v./n.|诅咒；咒骂/咒语|A light purse is a heavy curse 贫穷是沉重的诅咒
+swear|v.|诅咒；咒骂；发誓；保证|He had to swear that his story was true
+provoke|v.|激怒，挑拨；引起|Mind you, that dog is very dangerous when provoked|thought-provoking adj. 引起思考的，发人深省的
 ---
-preach|v.|宣扬||preach at/to sb. 对某人说教
-boast|v./n.|自夸，吹嘘
-tease|v.|取笑；嘲弄
-mock|v./adj.|嘲笑；嘲弄/模拟的；假装的
+preach|v.|宣扬|He was always preaching about the benefits of exercise and fresh air|preach at/to sb. 对某人说教
+boast|v./n.|自夸，吹嘘|Nobody should boast of his knowledge
+tease|v.|取笑；嘲弄|If you always tease others like that, you'll forfeit the good opinions of your friends
+mock|v./adj.|嘲笑；嘲弄/模拟的；假装的|They mocked at my timidity|timidity n. 胆小，羞怯
 ---
-touch|v./n.|触摸；触动/触觉，接触
-hug|v./n.|拥抱
-tap|v.|轻拍，轻扣，开发
-clap|v./n.|拍手；轻拍/鼓掌||clap hands 拍手
-applaud|v.|鼓掌；称赞；赞许
+touch|v./n.|触摸；触动/触觉，接触|By the way, you don't want to touch the onion and then touch your eyes
+hug|v./n.|拥抱|He hugged his daughter tightly
+tap|v.|轻拍，轻扣，开发|My father tapped me on the shoulder
+clap|v./n.|拍手；轻拍/鼓掌|Let's give the children a big clap|clap hands 拍手
+applaud|v.|鼓掌；称赞；赞许|Everyone applauded when the play ended
 ---
-kneel|v.|跪下，跪
-catch|v.|捉住；赶上；领会
-snatch|v.|一把抓住；迅速夺取
-grab|v.|抓住，攫取；（匆忙的）取
-grasp|v.|抓牢 ，握紧；完全理解，全面领会
+kneel|v.|跪下，跪|The man knelt down to say his pray
+catch|v.|捉住；赶上；领会|It is natural for a cat to catch mice
+snatch|v.|一把抓住；迅速夺取|The snatched the book from my hands
+grab|v.|抓住，攫取；（匆忙的）取|She grabbed the seat near the fire before I could
+grasp|v.|抓牢 ，握紧；完全理解，全面领会|A man who grasps at too much may lose everything
 ---
-overtake|v.|追上，超过；（情感）压倒
-follow|v.|跟随；是...的必然结果；遵循
-grip|v./n.|紧握，抓牢/紧握，抓牢；理解，了解||in the grip of 受制于；受...严重影响
+overtake|v.|追上，超过；（情感）压倒|I had to drive very fast to overtake you
+follow|v.|跟随；是...的必然结果；遵循|You are to follow his advice
+grip|v./n.|紧握，抓牢/紧握，抓牢；理解，了解|She has a fragile grip on reality|in the grip of 受制于；受...严重影响
 ---
 mess|n./v.|混乱，脏乱/弄乱|Your books and magazines are all in a mess; go and put them in order.|messy adj. 凌乱的；难以处理的。mess up 弄乱，弄脏
-twist|v./n.|拧，扭；使缠绕/拧，扭动
-scatter|v.|撒；（使）散开
+twist|v./n.|拧，扭；使缠绕/拧，扭动|Twist the lid to open it
+scatter|v.|撒；（使）散开|The crowd scattered when a dustbin suddenly exploded
 ---
-fold|v.|折叠，对折
-fasten|v.|扣牢，系紧
-loosen|v.|解开，松开，放宽
+fold|v.|折叠，对折|She folded the letter so that it would fit into her bag
+fasten|v.|扣牢，系紧|Please fasten your seatbelts while the plane is taking off
+loosen|v.|解开，松开，放宽|My belt is too tight. I must loosen it
 ---
-smash|v.|打碎；（使）猛烈撞击；（打球时）扣球
-scratch|v./n.|擦破，刮坏；搔/乱涂；划痕，擦伤
-wipe|v.|揩，擦
-scrape|v./n.|刮掉；擦坏；勉强获得/刮；擦伤
-polish|v.|擦光，擦亮；使完美，改进
+smash|v.|打碎；（使）猛烈撞击；（打球时）扣球|Although the bed was smashed to pieces, the man was miraculously unhurt
+scratch|v./n.|擦破，刮坏；搔/乱涂；划痕，擦伤|He scratched the insect bite on his arm
+wipe|v.|揩，擦|She wiped off dust with a rag
+scrape|v./n.|刮掉；擦坏；勉强获得/刮；擦伤|The family has to scrape by on social security|scrape by 勉强度日
+polish|v.|擦光，擦亮；使完美，改进|Silver can be easily polished with this special cloth
 ---
-peel|v.|剥落；掉漆；脱皮
-split|v.|（使）开裂、分开
-sway|v.|（使）摇摆、摆动、摇晃
-shake|v./n.|摇动；（使）颤动/摇动；颤动
-vibrate|v.|（使）震动、摇摆
+peel|v.|剥落；掉漆；脱皮|My skin always peels when I've been in the sun
+split|v.|（使）开裂、分开|The crowd split into several groups
+sway|v.|（使）摇摆、摆动、摇晃|Swaying hips properly is the basis of the heel-and-toe walking race
+shake|v./n.|摇动；（使）颤动/摇动；颤动|The movie didn't give me any kind of shake
+vibrate|v.|（使）震动、摇摆|Some insects' wings vibrate so fast that the movement is invisible to human eyes
 ---
-whirl|v./n.|（使）回旋/回旋
-rotate|v.|（使）旋转、转动
-reel|v.|眩晕；混乱
-shuffle|v.|洗（牌）；拖着脚走；搅乱...的次序/洗牌||resuffle n. 改组，公司重组
+whirl|v./n.|（使）回旋/回旋|He whirled about in the yard
+rotate|v.|（使）旋转、转动|You can rotate the wheel with your hand
+reel|v.|眩晕；混乱|My head reeled with the facts and figures
+shuffle|v.|洗（牌）；拖着脚走；搅乱...的次序/洗牌|With sore legs and aching chest, he shuffled over to the bathroom|resuffle n. 改组，公司重组
 ---
-collide|v.|碰撞；抵触
-contact|n./v.|接触，联系
-connect|v.|（使）连接；（使）接通（电源等）
+collide|v.|碰撞；抵触|In running around the corner, he collided with another man
+contact|n./v.|接触，联系|This remote tribe had little contact with the outside world
+connect|v.|（使）连接；（使）接通（电源等）|Has the phone been connected yet?
 ---
-combine|v.|（使）联合、结合
-bond|v./n.|与...黏合（或连接）/黏合；（情感的）纽带
-integrate|v.|（使）成为一体、合并
+combine|v.|（使）联合、结合|Carbon, hydrogen, and oxygen can combine to form carbohydrates and fats
+bond|v./n.|与...黏合（或连接）/黏合；（情感的）纽带|These two different materials weren't bond together
+integrate|v.|（使）成为一体、合并|Little attempt was made to integrate the parts into a coherent whole
 ---
-wrap|v.|包；裹；用...缠绕
-penetrate|v.|刺入；穿透；渗透；洞察
-pierce|v.|刺穿，刺破，穿透；使心如刀割
-insert|v./n.|插入；嵌入/插入物
+wrap|v.|包；裹；用...缠绕|Wrapped up in this shawl, you look more pretty
+penetrate|v.|刺入；穿透；渗透；洞察|Western ideas penetrate slowly through the east
+pierce|v.|刺穿，刺破，穿透；使心如刀割|The needle pierced the material
+insert|v./n.|插入；嵌入/插入物|He inserted the key into the lock but could not open the door
 ---
-tilt|v.|（使）倾斜、歪斜
-tow|v./n.|拖、拉；牵引/牵引
-trail|v./n.|（使）拖在后面/踪迹
+tilt|v.|（使）倾斜、歪斜|I tilted the cup to drink out of it
+tow|v./n.|拖、拉；牵引/牵引|We towed the car to the garage
+trail|v./n.|（使）拖在后面/踪迹|The carriage drove along a dirt road and left a trail of dust
 ---
-arrange|v.|安排，整理，使有条理
-manipulate|v.|（熟练的）操作；操纵
-steer|v.|掌舵；驾驶；操纵
+arrange|v.|安排，整理，使有条理|Contact your local branch to arrange an appointment
+manipulate|v.|（熟练的）操作；操纵|He uses his credit to manipulate his supporters
+steer|v.|掌舵；驾驶；操纵|He steered the ship carefully among the reefs
 ---
-baptize/baptise|v.|给...施行洗礼||baptism n. 洗礼；浸礼
-bet|v./n.|下注；打赌；敢说/打赌；赌注
-stake|n./v.|赌注；桩/以...打赌
-gamble|v./n.|赌博；冒险
-promise|n./v.|诺言/承诺
+baptize/baptise|v.|给...施行洗礼|It transpired that Mark had been baptized a catholic|baptism n. 洗礼；浸礼
+bet|v./n.|下注；打赌；敢说/打赌；赌注|I bet our team will win
+stake|n./v.|赌注；桩/以...打赌|I'd stake my all on it
+gamble|v./n.|赌博；冒险|Don't gamble with your future
+promise|n./v.|诺言/承诺|I hope you'll keep your promise to come for a long visit
 ---
-attract|v.|吸引；引起
-obsess|v.|（是）痴迷、心神不宁||be obsessed by/with 被...迷住，对...着迷
-mesmerize/mesmerise|v.|吸引；迷住
-nightmare|n.|噩梦，梦魇
+attract|v.|吸引；引起|She was attracted by the novel advertisement
+obsess|v.|（是）痴迷、心神不宁|He became absolutely obsessed with the girl in red|be obsessed by/with 被...迷住，对...着迷
+mesmerize/mesmerise|v.|吸引；迷住|I stood by the lake, mesmerized by the flashing colors of the fish
+nightmare|n.|噩梦，梦魇|This mid-term exam is a nightmare
 ---
-amaze|v.|使惊奇，使惊愕
-marvel|v./n.|感到惊讶，大为赞叹/奇迹
-astonish|v.|使惊讶
+amaze|v.|使惊奇，使惊愕|John amazed his friends by suddenly getting married
+marvel|v./n.|感到惊讶，大为赞叹/奇迹|I marvel at how it can be so
+astonish|v.|使惊讶|We were astonished to hear that their football team had won the championship
 ---
-involve|v.|参加；牵涉
-annoy|v.|使恼怒；打扰
-upset|v.|使心烦意乱；使生气；搅乱；打翻
-bewilder|v.|使迷惑，使不知所措
+involve|v.|参加；牵涉|This forum will involve people with specialist knowledge
+annoy|v.|使恼怒；打扰|Sometimes we annoy or upset others unintentionally
+upset|v.|使心烦意乱；使生气；搅乱；打翻|I hope I haven't said anything to upset you
+bewilder|v.|使迷惑，使不知所措|A new environment can bewilder and frighten a child
 ---
-irony|n.|反话；有讽刺意味的情形
-indignity|n.|侮辱；轻蔑
-contempt|n.|轻视，藐视
-neglect|v./n.|忽视；忽略
-disregard|v./n.|不顾，漠视/忽视，漠视
+irony|n.|反话；有讽刺意味的情形|The irony is that some of the poorest countries have the richest natural resources
+indignity|n.|侮辱；轻蔑|The soldiers who were captured had to endure many indignities at the hands of the enemy
+contempt|n.|轻视，藐视|A liar is held in contempt 说谎者为人所轻视
+neglect|v./n.|忽视；忽略|In course of time, old customs and observances tend to fall into neglect
+disregard|v./n.|不顾，漠视/忽视，漠视|Disregarding all difficulties, we succeeded in bringing them around in the end
 ---
-ignorance|n.|无知，愚昧
-bias|v./n.|使有偏见；使偏心/偏见；偏心
-deviate|v.|偏离；背离
-expel|V.|驱逐；开除；排出
-flee|v.|逃避，逃离
+ignorance|n.|无知，愚昧|Where ignorance is bliss, 'tis folly to be wise
+bias|v./n.|使有偏见；使偏心/偏见；偏心|His experiences bias him against businessmen
+deviate|v.|偏离；背离|His statement deviates from the truth
+expel|V.|驱逐；开除；排出|The pupil was expelled for stealing
+flee|v.|逃避，逃离|Follow love and it will flee, flee love and it will follow thee
 ---
-bully|v./n.|恐吓，欺凌/恃强凌弱者
-panic|n./v.|惊慌，惊恐/（使）惊恐、惊慌
-terrify|v.|使恐惧，使非常害怕
-revenge|n./v.|报仇，复仇/为...报仇
+bully|v./n.|恐吓，欺凌/恃强凌弱者|He's always bullying smaller boys
+panic|n./v.|惊慌，惊恐/（使）惊恐、惊慌|When the theater caught fire, there was a panic
+terrify|v.|使恐惧，使非常害怕|Her husband's violence terrified her
+revenge|n./v.|报仇，复仇/为...报仇|Hamlet took revenge for his father's murder
 ---
-kidnap|v.|绑架；劫持
-hijack|v.|劫持（飞机或其他交通工具）
-smuggle|v.|走私，投运
-convict|v./n.|定罪；宣判...有罪/已决犯
+kidnap|v.|绑架；劫持|A businessman has been kidnapped
+hijack|v.|劫持（飞机或其他交通工具）|The terrorists hijacked the plane and held all the passengers hostage
+smuggle|v.|走私，投运|He was caught smuggling cameras into the country
+convict|v./n.|定罪；宣判...有罪/已决犯|He was convicted of murder
 ---
-strangle|v.|扼杀，压制，勒死，扼死
-massacre|n./v.|残杀。屠杀
-decimation|n.|大批杀死，大量毁灭；大大削弱
-intervene|v.|插话；干扰；干涉
-impede|v.|妨碍，阻止
+strangle|v.|扼杀，压制，勒死，扼死|The economist argues that high taxation strangles the economy
+massacre|n./v.|残杀。屠杀|The massacre of Jews by Nazi in World War II was appalling|appalling 骇人听闻的
+decimation|n.|大批杀死，大量毁灭；大大削弱|Those policies resulted in a decimation of essential services used by the poor
+intervene|v.|插话；干扰；干涉|I shall leave on Sunday if nothing intervenes
+impede|v.|妨碍，阻止|Nothing can impede his progress
 ---
-allure|v.|吸引，引诱
+allure|v.|吸引，引诱|Those unwary investors are allured by promises of quick profits
 bait|v./n.|使上当发火/诱饵，诱惑物|He is known for baiting his opponents. 众所周知，他善于激怒对手
-induce|v.|引诱，劝说
-tempt|v.|引诱，诱惑，怂恿
+induce|v.|引诱，劝说|Nothing shall induce me to join their club
+tempt|v.|引诱，诱惑，怂恿|Apply generous amounts of sunscreen 15 minutes before you go out. Don't allow impatience to tempt you into sunburn
 ---
-designate|v.|指明；选派；指派||appoint v. 指派
-assign|v.|布置；分配；指定；确定
-distribute|v.|分发，分配
-despatch/dispatch|v.|派遣；调派；迅速处理
-detach|v.|（使）分开，（使）分离；派遣
+designate|v.|指明；选派；指派|He designated Smith as his successor|appoint v. 指派
+assign|v.|布置；分配；指定；确定|It is not possible to assign this building an exact date
+distribute|v.|分发，分配|His part-time job on Sunday was to distribute leaflets on the street
+despatch/dispatch|v.|派遣；调派；迅速处理|He dispatched his breakfast and left
+detach|v.|（使）分开，（使）分离；派遣|He had to detach himself from social activities for the time being in order to concentrate on his studies
 ---
-undo|v.|解开，打开，取笑
-disguise|v./n.|掩饰；假扮；伪装/假扮；伪装物
-conceal|v.|掩盖
+undo|v.|解开，打开，取笑|He finally managed to undo this knot
+disguise|v./n.|掩饰；假扮；伪装/假扮；伪装物|The spy disguised himself as a nurse
+conceal|v.|掩盖|He was unable to conceal his surprise
 ---
-refuse|v.|拒绝；回绝
-exclude|v.|把...排除在外；拒绝
-reverse|v./n./adj.|颠倒；彻底改变；撤销/相反的情况；反面/相反的
+refuse|v.|拒绝；回绝|Jonah's mother refused to let him go abroad
+exclude|v.|把...排除在外；拒绝|They excluded people under 18 to join the club
+reverse|v./n./adj.|颠倒；彻底改变；撤销/相反的情况；反面/相反的|He reversed the judgement and set the prisoner free
 ---
-assure|v.|向...保证；保证；保险
-undertake|v.|承担；许诺；保证
-stipulate|v.|规定；明确要求；保证
-convince|v.|使确信，使信服，说服
-reassure|v.|使安心；使放心
+assure|v.|向...保证；保证；保险|I can assure you of the reliability of the news
+undertake|v.|承担；许诺；保证|The developed countries should undertake the main responsibilities of global warming
+stipulate|v.|规定；明确要求；保证|We have stipulated a date of payment and a price
+convince|v.|使确信，使信服，说服|He finally convinced us of his innocence
+reassure|v.|使安心；使放心|When the child was afraid in the storm, his parents reassured him
 ---
-wish|v./n.|想要（某事发生）/希望
-aspire|v.|有志于；渴望||aspire to do sth. 渴望做某事
-desire|n./v.|愿望；欲望/渴望，期望
+wish|v./n.|想要（某事发生）/希望|I wish it to be clearly understood
+aspire|v.|有志于；渴望|These college graduates aspire to careers in finance|aspire to do sth. 渴望做某事
+desire|n./v.|愿望；欲望/渴望，期望|He desired a college education
 yearn|v.|渴望；向往|The children who had been abducted and sold yearned to return to their homes|yearn for 渴望。abduct v. 绑架，劫持，诱拐
-invoke|v.|唤起（情感等）；向...祈求帮助；恳求||invoke sb.'s help 恳求某人帮忙
+invoke|v.|唤起（情感等）；向...祈求帮助；恳求|The man despaired and invoked to gods|invoke sb.'s help 恳求某人帮忙
 ---
-itch|v./n.|发痒；渴望/痒；渴望
-attempt|v./n.|尝试；试图/尝试；企图
-strive|v.|努力；奋斗||strive after/for 为...奋斗
-effort|n.|努力；努力的成果
-fulfil/fulfill|v.|履行；实现；完成；满足
+itch|v./n.|发痒；渴望/痒；渴望|I've gotten itch on my back
+attempt|v./n.|尝试；试图/尝试；企图|He studied hard in an attempt to pass the exam
+strive|v.|努力；奋斗||strive after/for 为...奋斗|With the power of will and wisdom, we can strive for victory
+effort|n.|努力；努力的成果|Our effects were unveiling
+fulfil/fulfill|v.|履行；实现；完成；满足|We're determined to fulfill the task
 ---
-range|v.|（在一定幅度内的）变动||ranger n. 护林员；公园看管人
-sort|n./v.|种类，类别/把...分类
-loom|v./n.|（庞然大物或形状模糊之物）隐现；逼近/织布机
-launch|v.|发射；发布；推出；发起
-commence|v.|开始；着手
+range|v.|（在一定幅度内的）变动|The price is ranged from 10 pounds to 20 pounds|ranger n. 护林员；公园看管人
+sort|n./v.|种类，类别/把...分类|We must sort out the good apples from the bad ones
+loom|v./n.|（庞然大物或形状模糊之物）隐现；逼近/织布机|A hard struggle looms ahead
+launch|v.|发射；发布；推出；发起|Full market research is needed before a new proudct is launched
+commence|v.|开始；着手|I will commence around a visit
 ---
-exploit|v.|开发；开采；开拓
-explore|v.|勘察；考察；探讨
-exert|v.|运用，行驶；施加||exert an influence on 对...施加影响
+exploit|v.|开发；开采；开拓|They plan to exploit oil under the sea
+explore|v.|勘察；考察；探讨|We explore all the possibilities to find the solution
+exert|v.|运用，行驶；施加|For college students to do a part-time job, we'll exert a profound influence on their personality and life|exert an influence on 对...施加影响
 ---
-tackle|v./n.|处理；应对；处理/用具；器材
-cope|v.|处理；应付
-dispose|v.|布置；安排||disposal n. 处理；清除。dispose of sth. 清除某物；处理某事；解决某事
-conduct|v./n.|进行；实施/举止；行为
+tackle|v./n.|处理；应对；处理/用具；器材|Everyone has their own problems to tackle
+cope|v.|处理；应付|I'm afraid I can't cope with these troubles
+dispose|v.|布置；安排|I have to dispose of this pile of old papers and magazines|disposal n. 处理；清除。dispose of sth. 清除某物；处理某事；解决某事
+conduct|v./n.|进行；实施/举止；行为|His conduct contradicts his words
 ---
-omit|v.|遗漏 ；省略；删去
-delete|v.|删除；删掉
-cancel|v.|取消；废除
-clear|adj./v.|清晰的；明显的/清除
-erase|v.|清除；抹去
+omit|v.|遗漏 ；省略；删去|The secretary omitted the date when typing the contract
+delete|v.|删除；删掉|References to places of battle were deleted from soldiers' letters during the war
+cancel|v.|取消；废除|The match had to be canceled due to the bad whether
+clear|adj./v.|清晰的；明显的/清除|It seems clear that he has no reasonable alternative
+erase|v.|清除；抹去|Jim tried to erase the idea from his mind
 ---
-rescue|v./n.|营救；救援
-resort|v./n.|求助于；采取；诉诸/（度假）胜地
-recover|v.|重新拿回；恢复健康；复原
-restore|v.|恢复；归还；修复
-rectify|v.|纠正；矫正；改正||correct v. 改正
+rescue|v./n.|营救；救援|They rescued the boy who fell into the river
+resort|v./n.|求助于；采取；诉诸/（度假）胜地|I'm sorry you have resorted to deception
+recover|v.|重新拿回；恢复健康；复原|She soon recovered and stopped crying
+restore|v.|恢复；归还；修复|It's hard to restore a broken mirror
+rectify|v.|纠正；矫正；改正|I hope I can find a way to rectify your opinion of my behavior|correct v. 改正
 ---
-redeem|v.|赎回；挽回；补偿；兑现
-offset|v./n.|补偿；抵消||offset sth. by (doing) sth. 以某物/做某事来补偿（或抵消）某事物
-replenish|v.|重新装满；补充
+redeem|v.|赎回；挽回；补偿；兑现|You botched the last job, but can redeem yourself on this one
+offset|v./n.|补偿；抵消|He offset his small salary by living economically|offset sth. by (doing) sth. 以某物/做某事来补偿（或抵消）某事物
+replenish|v.|重新装满；补充|Your body is in survival mode and needs food to replenish its energy
 ---
-obtain|v.|获得；得到||obtain employment 实现就业；找到工作
-gain|v./n.|获得；增加/增加；改进
-supply|v./n.|供给；供应；提供/供应量；[supplies]补给品
-offer|n./v.|给予（物）；提议/提供；出（价）
-render|v.|给予，提供；翻译
+obtain|v.|获得；得到|It is wise to obtain an independent valuation|obtain employment 实现就业；找到工作
+gain|v./n.|获得；增加/增加；改进|every time they reap gains from their investment, more people wish to join them
+supply|v./n.|供给；供应；提供/供应量；[supplies]补给品|Domestic consumers were supplied enough necessities by those companies
+offer|n./v.|给予（物）；提议/提供；出（价）|They reject all our offers to help
+render|v.|给予，提供；翻译|You have rendered great service
 ---
-enlarge|v.|扩大，扩展；放大
-augment|v.|扩大；增加；加强；提高
-magnify|v.|放大；夸大
+enlarge|v.|扩大，扩展；放大|This photograph probably won't enlarge well
+augment|v.|扩大；增加；加强；提高|With the birth of his third son, he found it necessary to do something to augment his income
+magnify|v.|放大；夸大|Fame is a magnifying glass
 ---
-amplify|v.|增强；扩大（声音）；充实（陈述）
-exaggerate|v.|夸张；夸大
-prolong|v.|延长
+amplify|v.|增强；扩大（声音）；充实（陈述）|The student amplified his new findings with drawings and figures
+exaggerate|v.|夸张；夸大|A painter may exaggerate or distort shapes and forms
+prolong|v.|延长|We must prolong the runway of the airfield
 ---
-uphold|v.|支持；维护；维持
-backup|n./adj.|后援；支持（文件等的）备份/备用的
-propel|v.|推动；驱使；推进||propeller n. 螺旋桨
-update|v.|更新；使现代化
+uphold|v.|支持；维护；维持|The appeal court upheld the sentence
+backup|n./adj.|后援；支持（文件等的）备份/备用的|Make a backup of any work you do on the computer
+propel|v.|推动；驱使；推进||propeller n. 螺旋桨|His addiction to drugs propelled him towards a life of crime
+update|v.|更新；使现代化|Our email addresses are unlikely to be updated everyday
 raise|v.|举起；引起；抚养；提高；筹募|Please raise your hand if you've been told you're too aggressive at work|raise a price 涨价。raise capital 筹集资本。raise sb's awareness of 提高某人在...方面的意识
 ---
-leak|v./n.|泄露/漏洞，裂缝
-spill|v.|（使）溢出||spill over 溢出；蔓延；波及
-seep|v.|渗出；渗透
-ooze|v.|渗出；洋溢着
+leak|v./n.|泄露/漏洞，裂缝|A small leak will sink a great ship
+spill|v.|（使）溢出|The teacup is so full that the tea might spill over|spill over 溢出；蔓延；波及
+seep|v.|渗出；渗透|Rain seeped through the roof
+ooze|v.|(浓液等)渗出；洋溢着|Blood oozed from his wound
 ---
-evacuate|v.|疏散；撤离
-trench|v./n.|掘沟于；砍除/沟，渠，壕沟
-saturate|v.|使饱和；使充满；浸透
+evacuate|v.|疏散；撤离|The village was evacuated because of the threat of a flood
+trench|v./n.|掘沟于；砍除/沟，渠，壕沟|The fireman's successfully trenched the roof, preventing the fire spreading further down the block
+saturate|v.|使饱和；使充满；浸透|The air was saturated with the perfume of flowers
 ---
-excuse|v./n.|原谅；同意免除/理由；借口
-forgive|v.|原谅，宽恕，饶恕
-contain|v.|包含，容纳；抑制（感情）
+excuse|v./n.|原谅；同意免除/理由；借口|There is no excuse for treapassing on private property
+forgive|v.|原谅，宽恕，饶恕|I'll never forgive you for what have done wrong to my friend
+contain|v.|包含，容纳；抑制（感情）|The speech contained some interesting ideas
 ---
-regard|n./v.|尊重；问候/看待
-flatter|v.|奉承，讨好，向...谄媚
-worship|n./v.|崇拜，礼拜，爱慕/做礼拜
+regard|n./v.|尊重；问候/看待|You can't regard him as a friend but a business associate
+flatter|v.|奉承，讨好，向...谄媚|He flattered her on her cooking
+worship|n./v.|崇拜，礼拜，爱慕/做礼拜|She gazed at the famous singer with worship in her eyes
 ---
-cause|n./v.|原因，理由，事业/引起；导致
-sake|n.|理由，目的||for the sake of 为了...起见，因为...的缘故
-purpose|n.|目的
-objective|n./adj.|宗旨；目标/客观的
+cause|n./v.|原因，理由，事业/引起；导致|Police are investigating the likely cause of the explosion
+sake|n.|理由，目的|You should take care of your niece for the sake of your sister|for the sake of 为了...起见，因为...的缘故
+purpose|n.|目的|Their purpose is to build a fair society and a strong economy
+objective|n./adj.|宗旨；目标/客观的|My objective this summer is to learn to swim
 ---
-arouse|v.|唤起；激起；引起
-trigger|v./n.|引发；触发/扳机
-seek|v.|寻找；寻求
-retrieve|v.|取回；挽回
+arouse|v.|唤起；激起；引起|The young man's behavior aroused the suspicions of the police
+trigger|v./n.|引发；触发/扳机|He accidentally triggered his revolver
+seek|v.|寻找；寻求|They are seeking the most reasonable diet, which will do good to their health
+retrieve|v.|取回；挽回|Henry did his best to retrieve the situation
 ---
-testify|v.|作证；证明
-verify|v.|证实；核实；查清
-specify|v.|具体指定；详细说明
+testify|v.|作证；证明|I won't testify aginst my friend
+verify|v.|证实；核实；查清|He tried in every way to verify this theory
+specify|v.|具体指定；详细说明|Can you specify the reasons
 ---
-enlighten|v.|启发；开导；启迪
-impart|v.|传授；透露
-deserve|v.|应得；应受
+enlighten|v.|启发；开导；启迪|For all my effort to enlighten her, she was still all adrift
+impart|v.|传授；透露|She imparted the secret to her boyfriend
+deserve|v.|应得；应受|You deserve a reward for being so helpful
 ---
-drop|v./n.|（使）落下；（使）降低；断绝关系/滴
-sink|v.|（使）下沉；下降
-plummet|v.|垂直掉下；（价格、水平等）骤然下跌
-muffle|v.|使（声音）减弱
-overshadow|v.|隐蔽；使黯然失色
+drop|v./n.|（使）落下；（使）降低；断绝关系/滴|In the winter, the temperature often drops below freezing
+sink|v.|（使）下沉；下降|The captain of the sinking ship used flares to attract the attention of the coast guard
+plummet|v.|垂直掉下；（价格、水平等）骤然下跌|The damaged aircraft plummeted down to earth
+muffle|v.|使（声音）减弱|The sound of the bell was muffled by the curtains
+overshadow|v.|隐蔽；使黯然失色|He overshadowed all his competitors
 ---
-invite|v.|邀请
-welcome|int./n./v.|欢迎
-greet|v.|向...问好；迎接；对...做出反应
-salute|v./n.|（向...）行礼；致敬/行礼；致敬
+invite|v.|邀请|She invited us to her party
+welcome|int./n./v.|欢迎|We welcome constructive criticism
+greet|v.|向...问好；迎接；对...做出反应|The audiences greeted his speech with a great cheer
+salute|v./n.|（向...）行礼；致敬/行礼；致敬|They saluted each other by raising their hats
 ---
-celebrate|v.|庆祝（节日、事件等）
-congratulate|v.|祝贺；向...道贺
-bless|v.|祝福；为...祈求上帝保佑
-participate|v.|参加；参与
-farewell|int./n.|再会/告别
+celebrate|v.|庆祝（节日、事件等）|They all passed the exam and celebrated with a party
+congratulate|v.|祝贺；向...道贺|My must congratulate you on your engagement
+bless|v.|祝福；为...祈求上帝保佑|It is more blessed to give than to receive
+participate|v.|参加；参与|If only I could participate in your good fortune
+farewell|int./n.|再会/告别|The girl had come on the pretext of bidding him farewell
 ---
-assort|v.|把...分类；相配，协调
-correspond|v.|符合；相一致；通信
-accord|v./n.|与...一致；给予/协议
-attribute|v./n.|把...归因于/属性，特性
+assort|v.|把...分类；相配，协调|His actions do not assort with his promises
+correspond|v.|符合；相一致；通信|These goods don't correspond with my order
+accord|v./n.|与...一致；给予/协议|The government and the rebels are in accord on one point
+attribute|v./n.|把...归因于/属性，特性|David attributed his company success to the unity of the staff and their persevering hard word
 ---
-recall|v.|回忆，回想起
-recollect|v.|记忆，想起
-remind|v.|提醒；使想起
+recall|v.|回忆，回想起|Recall the misery of the past and contrast it with the happiness of today
+recollect|v.|记忆，想起|I can recollect hearing his speech
+remind|v.|提醒；使想起|This photos remind me of my childhood
 ---
-retell|v.|重新讲述；复述
-repeat|v./adj.|重复/再次光顾的
-retrospect|n.|[in ~]回顾
-impress|v.|给...深刻的印象；使铭记
+retell|v.|重新讲述；复述|The student was asked to retell the story in his own words
+repeat|v./adj.|重复/再次光顾的|A large proportion of our bookings come from repeat business and personal recommendation
+retrospect|n.|[in ~]回顾|It was in retrospect the happiest day of her life
+impress|v.|给...深刻的印象；使铭记|His courage and determination impressed his rivals
 ---
-surmount|v.|克服；置于...的顶端
-mortify|v.|使难堪；使羞愧
-pervade|v.|弥漫；渗透；遍及
+surmount|v.|克服；置于...的顶端|The hill is surmounted by a church
+mortify|v.|使难堪；使羞愧|He was mortified by his inability to answer the question
+pervade|v.|弥漫；渗透；遍及|The smell of cooking pervaded the entire house
 ---
-replace|v.|代替；取代
-substitute|v./n.|替换/替代品，替补
+replace|v.|代替；取代|We'll get someone or other to replace him
+substitute|v./n.|替换/替代品，替补|We recommended this brand as a substitute
 distinguish|v.|区别，辨别；使出众；使著名|Some people cannot distinguished between some colors|distinguished adj. 著名的；卓越的。distinction n. 差别；区分。distinct adj. 明显的；截然不同的
-differentiate|v.|区分；区别；差别对待
+differentiate|v.|区分；区别；差别对待|This company does not differentiate between men and women. They employ and pay both equally
 ---
 incline|v./n.|（使）倾向于、倾斜/斜坡；倾斜|What he said inclines me to think that he will agree to our plan
-lean|v./adj.|（使）倚靠；倾斜/瘦的；贫乏的
-sideways|adv.|向（或从、往）一侧
+lean|v./adj.|（使）倚靠；倾斜/瘦的；贫乏的|She leaned against his shoulder
+sideways|adv.|向（或从、往）一侧|The dog swatted the hedgehog sideways|hedgehog n. 刺猬
 ===
 身心健康
 +++
 feel|v.|感觉到，感知；触碰|Can you feel the tension in this room?|feeling n. 感情；感觉
-mood|n.|心情，情绪；气氛
-emotion|n.|情绪，情感，感情
+mood|n.|心情，情绪；气氛|I'm not in the mood to argue with you
+emotion|n.|情绪，情感，感情|She was good at hiding her emotions
 ---
-temper|n./v.|坏脾气；情绪；心情/是缓和
-manner|n.|举止；礼貌；风俗；方式
-attitude|n.|态度；看法
+temper|n./v.|坏脾气；情绪；心情/使缓和|He is in a very bad temper today
+manner|n.|举止；礼貌；风俗；方式|He is easy in conversation and graceful in manner
+attitude|n.|态度；看法|We must maintain a firm attitude
 ---
-character|n.|性格；特征；人物；角色
-personality|n.|个性；人格
-trait|n.|特点；特性
+character|n.|性格；特征；人物；角色|The new buildings have changed the character of the village
+personality|n.|个性；人格|The boy is developing a fine personality
+trait|n.|特点；特性|Thousands of years later, people are still arguing for vehemently against each other over whether personality traits are born or learned
 ---
-virtue|n.|美德；德行；优点
-feature|n./v.|特征；面容的一部分/以...为特色
-stature|n.|身高；身材；（精神、道德等的）高度
+virtue|n.|美德；德行；优点|Patriotism, respect, and patience are always good virtues
+feature|n./v.|特征；面容的一部分/以...为特色|Her eyes were her best feature
+stature|n.|身高；身材；（精神、道德等的）高度|Bernard was short in stature with a large head
 ---
-flesh|n.|肉；人类
-mankind|n.|人类；男人
-human|adj./n.|人类的；有人性的/人类
+flesh|n.|肉；人类|The pain was almost more than flesh could take
+mankind|n.|人类；男人|Mankind learns its first language in early childhood
+human|adj./n.|人类的；有人性的/人类|The accident was caused by human error
 ---
-bone|n.|骨；骨骼
-backbone|n.|脊柱；骨干；中坚；骨气
-skeleton|n.|骨骼；骨架；框架；梗概
+bone|n.|骨；骨骼|Once cancer has spread to the bone, it's difficult to treat
+backbone|n.|脊柱；骨干；中坚；骨气|The bachelors are the backbone of this community
+skeleton|n.|骨骼；骨架；框架；梗概|A long illness made a skeleton out of him
 ---
-skull|n.|头脑；头骨
-brain|n.|脑；[~s]智力；智慧
-mind|n.|头脑；思维；思考能力；意见；记忆力
-physical|adj.|身体的；物质的；物理的
-mental|adj.|精神的；思想上的；智力的
+skull|n.|头脑；头骨|He can't seem to get it into his skull that I'm just not interested in him 他似乎无法理解我对他没有兴趣
+brain|n.|脑；[~s]智力；智慧|His brain was working overtime
+mind|n.|头脑；思维；思考能力；意见；记忆力|The mind is the kingdom of thought
+physical|adj.|身体的；物质的；物理的|Physical fitness means having a strong, healthy body
+mental|adj.|精神的；思想上的；智力的|He got the answer by mental arithmetic|mental arithmetic 心算
 ---
-cheek|n.|面颊
-forehead|n.|额
-brow|n.|额；眉毛
-eyelash|n.|眼睫毛
+cheek|n.|面颊|A bumblebee stung me on the cheek
+forehead|n.|额|The cut on his forehead scarred over|scar over 结疤
+brow|n.|额；眉毛|He furrowed his brows in thought
+eyelash|n.|眼睫毛|She batted her long, dark eyelashes at him
 ---
-lip|n.|嘴唇；（洞口、伤口等的）边缘||lipstick n. 口红；唇膏
-mouth|n.|口；嘴；河口
-tongue|n.|舌头；语言
-throat|n.|喉咙；窄路；嗓子；嗓音
-gorge|n./v.|咽喉；暴食；山峡；峡谷/狼吞虎咽
-chin|n.|下巴
+lip|n.|嘴唇；（洞口、伤口等的）边缘|They came to the lip of a dead crater 死火山口|lipstick n. 口红；唇膏
+mouth|n.|口；嘴；河口|They gave him mouth-to-mouth resuscitation and heart massage 人工呼吸和心脏按摩
+tongue|n.|舌头；语言|The tongue is one of the organs for pronouciation
+throat|n.|喉咙；窄路；嗓子；嗓音|His throat was dry and sore
+gorge|n./v.|咽喉；暴食；山峡；峡谷/狼吞虎咽|We live near the three gorges
+chin|n.|下巴|Ben caught him on the chin with a uppercut 本一记上勾拳击中了他的下巴
 ---
-jaw|n.|颌；下巴；狭窄入口；唠叨
-neck|n.|脖子；已领；海峡
-beard|n.|胡须
+jaw|n.|颌；下巴；狭窄入口；唠叨|He fingered his jaw thoughtfully
+neck|n.|脖子；衣领；海峡|The races were neck and neck at the finish|neck and neck 并驾齐驱，不分上下
+beard|n.|胡须|He has a light beard and never shaves it
 ---
-shoulder|n.|肩膀
-limb|n.|肢；树枝
-elbow|n./v.|肘部；弯头；扶手/用肘挤
-wrist|n.|腕；腕关节
+shoulder|n.|肩膀|I stand shoulder to shoulder with Julia on this important issue
+limb|n.|肢；树枝|Men and women have four limbs, two arms and two legs
+elbow|n./v.|肘部；弯头；扶手/用肘挤|He was elbowed aside on the bus
+wrist|n.|腕；腕关节|His injured wrist began to swell
 ---
-thumb|n.|拇指
-palm|n./v.|棕榈树；手掌/把...藏在手中
-finger|n.|手指
-fist|n.|拳头
+thumb|n.|拇指|She gave him a thumbs up sign
+palm|n./v.|棕榈树；手掌/把...藏在手中|He put the insect on the palm of his hand
+finger|n.|手指|My fingers prick 刺痛
+fist|n.|拳头|We will extend the hand if you're willing to unclench your fist|unclench v. 松开；撬开
 ---
-chest|n.|胸；胸部
-abdomen|n.|腹；腹部
-rib|n.|肋骨；排骨
-waist|n.|腰；腰部
+chest|n.|胸；胸部|The swordsman wore chest protectors
+abdomen|n.|腹；腹部|I have pain in the lower abdomen
+rib|n.|肋骨；排骨|He suffered three cracked ribs in the accident
+waist|n.|腰；腰部|She took in the waist of her dress 她把裙子的腰身改小了
 ---
-organ|n.|器官；手风琴；机构
-liver|n.|肝脏
-stomach|n.|胃口；胃；腹部
-womb|n.|子宫；发源地
-kidney|n.|肾脏
+organ|n.|器官；手风琴；机构|The heart is a vital organ
+liver|n.|肝脏|The poor man has a serious disease of the liver
+stomach|n.|胃口；胃；腹部|He had eaten too much and his stomach started to kick up|kick up v. 反胃；呕吐
+womb|n.|子宫；发源地|The competition basically starts when the kids are in the womb
+kidney|n.|肾脏|Each peason has a pair of kidneys
 ---
-lung|n.|肺
-gland|n.|腺
-chamber|n.|室；腔；议院
-intestine|n.|肠
+lung|n.|肺|A lot of patients are suffering the pain of lung cancer
+gland|n.|腺|His internal secretary gland can not work 内分泌腺
+chamber|n.|室；腔；议院|The heart has four chambers
+intestine|n.|肠|Each day 7 to 10 liters of water enter the small intestine
 ---
-thigh|n.|大腿；股
-joint|n./adj.|结合处；关节/共同的；联合的
-knee|n.|膝盖
-lap|n.|大腿部；下摆；环节；一圈
+thigh|n.|大腿；股|Fat tends to accumulate around the hips and thighs
+joint|n./adj.|结合处；关节/共同的；联合的|Our arms and legs bends at the joints, which are known as the elbows and knees
+knee|n.|膝盖|I accidentally hit my knee on the desk
+lap|n.|大腿部；下摆；环节；一圈|They are on the last lap of their journey around the world
 ---
-ankle|n.|踝关节
-heel|n.|足跟||high-heel n. 高跟鞋
-toe|n.|脚趾；足尖
+ankle|n.|踝关节|Her ankle was very painful
+heel|n.|足跟|There's a hole in the heel of my stocking|high-heel n. 高跟鞋
+toe|n.|脚趾；足尖|He cut his big toe on a sharp stone
 ---
-muscle|n.|肌肉
-pore|n./v.|毛孔；小孔；气孔/凝视；沉思
-pulse|n.|脉搏；脉冲
-artery|n.|动脉；干线
+muscle|n.|肌肉|Physical exercises develop muscle
+pore|n./v.|毛孔；小孔；气孔/凝视；沉思|He beamed and laughed, and in the exuberance of his delight, sweated at every pore
+pulse|n.|脉搏；脉冲|The doctor felt her pulse on her wrist
+artery|n.|动脉；干线|Any beat of the heart might open the artery and spray the brain with blood
 ---
-nerve|n.|神经；紧张；焦虑
-hormone|n.|荷尔蒙；激素
-immune|adj.|免疫的；不受影响的；免除的
-stimulus|n.|刺激物；促进因素||复数形式：stimuli
+nerve|n.|神经；紧张；焦虑|She gets nerves before every examination
+hormone|n.|荷尔蒙；激素|hormones can control certain organs with your body
+immune|adj.|免疫的；不受影响的；免除的|The child is immune to measles|measles n. 麻疹
+stimulus|n.|刺激物；促进因素|Light is a stimulus to growth in plants|复数形式：stimuli
 ---
-biorhythm|n.|生物节律||rhythm n. 韵律；节律。biorhythm upset 生物节律失调
-lifestyle|n.|生活方式
-habit|n.|习惯
+biorhythm|n.|生物节律|Living in a noisy environment for a long time might disturb one's biorhythm|rhythm n. 韵律；节律。biorhythm upset 生物节律失调
+lifestyle|n.|生活方式|He was troubled by the lifestyle of his son
+habit|n.|习惯|He is in a habbit of rising early
 ---
-sense|n.|感官；感觉
-sight|n.|视力；看见；景物
-eyesight|n.|视力
-view|n.|视野；见解；风景；察看
+sense|n.|感官；感觉|I had the sense that he was worried about something
+sight|n.|视力；看见；景物|I'm having laser treatment to improve my sight
+eyesight|n.|视力|The eye drops will help improve your eyesight
+view|n.|视野；见解；风景；察看|His view of life is different from yours
 ---
-visual|adj.|视力的；视觉的
-visible|adj.|看得见的，可见的
-vague|adj.|含糊的；不清楚的；模糊的
-blind|adj.|盲目的；瞎的；未察觉的
+visual|adj.|视力的；视觉的|Her designs have a strong visual appeal
+visible|adj.|看得见的，可见的|The comet is visible to the naked eye
+vague|adj.|含糊的；不清楚的；模糊的|In the fog, we could only see the vague outline of a tall building
+blind|adj.|盲目的；瞎的；未察觉的|She wanted it so much that she became so stupid and blind
 ---
-dumb|adj.|哑的；不肯开口的||dumb-bell 哑铃
-aural|adj.|耳的；听觉的；气味的；先兆的
-dental|adj.|牙的；牙科的
+dumb|adj.|哑的；不肯开口的|They remains dumb at the meeting|dumb-bell 哑铃
+aural|adj.|耳的；听觉的；气味的；先兆的|The opera was an aural as well as a visual delight
+dental|adj.|牙的；牙科的|Some hospitals in Ireland provide free dental treatment to certain citizens
 ---
-awake|adj.|醒着的；警觉的；
-yawn|v./n.|打哈欠；裂开/呵欠
-nap|n.|小睡；绒毛
-doze|v.|小睡；打盹儿||dose n. (药物的)一剂
-quiet|adj.|安静的；寂静的；平静的
-asleep|adj.|睡着的；不活跃的；麻木的
+awake|adj.|醒着的；警觉的；|The children sare still wide awake
+yawn|v./n.|打哈欠；裂开/呵欠|I felt so sleepy that I couldn't stop yawning
+nap|n.|小睡；绒毛|It's my habit to take a nap at noon
+doze|v.|小睡；打盹儿|He dozed away the whole afternoon|dose n. (药物的)一剂
+quiet|adj.|安静的；寂静的；平静的|When you are in a library, you must be quiet
+asleep|adj.|睡着的；不活跃的；麻木的|He soon fell asleep with weariness|weariness n. 疲倦；厌倦
 ---
-cripple|n./v.|跛子；残疾人/使跛
-lame|adj.|跛的；瘸的；（解释或接口）无说服力的
-dwarf|n./adj.|（童话中的）小矮人；侏儒/矮小的
+cripple|n./v.|跛子；残疾人/使跛|She was crippled in a car accident
+lame|adj.|跛的；瘸的；（解释或接口）无说服力的|The lame child lagged behind
+dwarf|n./adj.|（童话中的）小矮人；侏儒/矮小的|There is a dwarf apple tree in our garden
 ---
-pregnancy|n.|怀孕；妊娠
-born|adj./v.|天生的；与生俱来的/[be ~]出生||be born of 出生于...家庭
-condom|n.|避孕套
-clone|v./n.|克隆/克隆的动植物
+pregnancy|n.|怀孕；妊娠|The pregnancy was an accident
+born|adj./v.|天生的；与生俱来的/[be ~]出生|The youngest is a born politician|be born of 出生于...家庭
+condom|n.|避孕套|When a woman finds lipstick stains on her husband's clothing or unfamiliar condoms in his pocket, it brings the worst in her
+clone|v./n.|克隆/克隆的动植物|He was opposed to using this unusual animal husbandry technique to clone humans
 ---
-symptom|n.|征兆；症状
-disease|n.|疾病
-illness|n.|疾；疾病
+symptom|n.|征兆；症状|Fever is a symptom of many illnesses
+disease|n.|疾病|The entire population of this village was wiped out by this terrible disease
+illness|n.|疾；疾病|His illness diminished his health
 ---
-moan|n./v.|呻吟；哀悼
-infection|n.|传染；传染病；影响
-detriment|n.|损害；损害物
+moan|n./v.|呻吟；哀悼|Each time she moved her head, she let out a moan
+infection|n.|传染；传染病；影响|Are you sure there is no danger of infection now?
+detriment|n.|损害；损害物|Smoking is now considered a detriment to health
 ---
-broken|adj.|弄坏的；破碎的
-disable|v.|使丧失能力，使伤残
-invalid|n./adj.|病弱者；伤残者/病弱的；伤残的
-patient|n./adj.|病人/有耐心的；能忍耐的
-dysfunction|n.|（身体）功能障碍
+broken|adj.|弄坏的；破碎的|He likes to tinker with broken gadgets
+disable|v.|使丧失能力，使伤残|He was disabled in an accident and couldn't play football anymore
+invalid|n./adj.|病弱者；伤残者/病弱的；伤残的|The old lady resented being treated as an invalid
+patient|n./adj.|病人/有耐心的；能忍耐的|He is a patient man, but not even he could sit down under that kind of provocation
+dysfunction|n.|（身体）功能障碍|The neurological dysfunction disabled him
 ---
-diabetes|n.|糖尿病
-obesity|n.|（过度）肥胖；肥胖症
-overweight|adj./n./v.|超重的；过胖的/超重/使超重；过于重视
-hypertension|n.|高血压
-paralyse/paralyze|v.|使麻痹；使瘫痪；使无助
+diabetes|n.|糖尿病|The poor old man was afflicted with diabetes
+obesity|n.|（过度）肥胖；肥胖症|Obesity is a problem for many people in contemporary society
+overweight|adj./n./v.|超重的；过胖的/超重/使超重；过于重视|Too many people in the United States are overweight
+hypertension|n.|高血压|They claim that hypertension has numerous causes
+paralyse/paralyze|v.|使麻痹；使瘫痪；使无助|The electricity failure paralyzed the train service
 ---
-dizzy|adj./v.|头晕目眩的；眩晕的/使眩晕
-insane|adj.|患精神病的；疯狂的|His must insane to drive his car so fast|an insane asylum 精神病院
-insomnia|n.|失眠；失眠症
+dizzy|adj./v.|头晕目眩的；眩晕的/使眩晕|The old woman was dizzied by the strong wind
+insane|adj.|患精神病的；疯狂的|He must insane to drive his car so fast|an insane asylum 精神病院
+insomnia|n.|失眠；失眠症|He suffered from insomnia and was taking sleeping pills each night
 ---
-allergy|n.|敏感症；过敏性
-heart attack|n.|心脏病发作
-cancer|n.|癌
-arthritis|n.|关节炎
-pimple|n.|粉刺；丘疹
+allergy|n.|敏感症；过敏性|People with allergies and other respiratory and heart ailments may be more seriously affected
+heart attack|n.|心脏病发作|Heart attack is a sudden severe instance of abnormal heart function
+cancer|n.|癌|The patient finally died from cancer
+arthritis|n.|关节炎|The medicine can cure arthritis
+pimple|n.|粉刺；丘疹|He has a lot of pimples on his face
 ---
-stroke|n.|中风；打击；一笔（画）
+stroke|n.|中风；打击；一笔（画）|I know a doctor who is expert in curing stroke
 plague|n.|瘟疫|Plague came in the wake of earthquake
-flu/influenze|n.|流行性感冒
-fever|n./v.|狂热；发烧；发热/（使）发烧；（使）狂热
+flu/influenze|n.|流行性感冒|The bird flu can spread quickly
+fever|n./v.|狂热；发烧；发热/（使）发烧；（使）狂热|Football fever gripped the town when the local team reached the final
 ---
-headache|n.|头痛
-swell|v.|肿胀；膨胀；（使）增加
-choke|v.|（使）窒息；阻塞；说不出话
+headache|n.|头痛|The aspirins erased my headache
+swell|v.|肿胀；膨胀；（使）增加|These small items help to swell the total greatly
+choke|v.|（使）窒息；阻塞；说不出话|She found it hard to choke down her anger
 ---
-injure|v.|伤害；使遭受损伤；损害
-injury|n.|伤害；损害
-hurt|v.|损害；伤害；（使）疼痛
-bleed|v.|流血；榨取；给...放血；放掉（水或气体）
+injure|v.|伤害；使遭受损伤；损害|Don't injure yourself with that tool
+injury|n.|伤害；损害|She still suffers considerable discomfort from her injury
+hurt|v.|损害；伤害；（使）疼痛|The rumors hurt his reputation badly
+bleed|v.|流血；榨取；给...放血；放掉（水或气体）|All the soldiers are ready to bleed for their country
 ---
-bruise|n./v.|瘀伤；伤痕/擦伤
-scar|n.|疤痕；伤疤
-wound|n.|创伤；伤害；伤口
-trauma|n.|外伤；身体上的伤；精神创伤；痛苦经历
-lump|n./v.|块；肿块/使成块状
+bruise|n./v.|瘀伤；伤痕/擦伤|Who removes stones bruise their fingers
+scar|n.|疤痕；伤疤|The wound left a scar
+wound|n.|创伤；伤害；伤口|I hope her emotional wound will heal with the passing of time
+trauma|n.|外伤；身体上的伤；精神创伤；痛苦经历|That's trauma five years ago, left more than 90, 000 people dead or missing
+lump|n./v.|块；肿块/使成块状|There is a nasty lump on her neck
 ---
-pain|n./v.|痛苦；疼痛/使痛苦
-death|n.|死；死亡；毁灭
-mortal|adj./n.|必死的；致命的/凡人；人类
-demise|n./v.|死亡；君权的转移或授予；禅让/遗赠；转让
-doom|n./v.|厄运；毁灭/使注定失败（或死亡等）
+pain|n./v.|痛苦；疼痛/使痛苦|His leg was broken and he suffered great pain
+death|n.|死；死亡；毁灭|The seedling was frozen to death
+mortal|adj./n.|必死的；致命的/凡人；人类|It is an indisputable fact that man is mortal|indisputable adj. 无可争辩的；不容置疑的
+demise|n./v.|死亡；君权的转移或授予；禅让/遗赠；转让|The land demised to a charitable institution
+doom|n./v.|厄运；毁灭/使注定失败（或死亡等）|Dissonance among three partners doomed the project
 ---
-fatal|adj.|致命的；毁灭性的；决定性的
-lethal|adj.|致命的
-corpus|n.|尸体；文集；本金
+fatal|adj.|致命的；毁灭性的；决定性的|The fatal hour has come
+lethal|adj.|致命的|This pesticide is not only lethal to pests, but also dangerous to your pets
+corpus|n.|尸体；文集；本金|He asked his children to have his corpus burnt after his death
 ---
-overwork|n./v.|过度操劳；过度工作/（使）过度工作
-tire|v.|（使）感到疲劳；厌烦
-exhaust|v.|使精疲力竭；用完；耗尽
-fatigue|n./v.|疲劳/（使）疲劳
+overwork|n./v.|过度操劳；过度工作/（使）过度工作|I was completely knackered from overwork
+tire|v.|（使）感到疲劳；厌烦|My legs began to tire after half an hour's aerobic workout
+exhaust|v.|使精疲力竭；用完；耗尽|The enemy troops were exhausted and demoralized|demoralize v. 使士气低落；使泄气
+fatigue|n./v.|疲劳/（使）疲劳|The patient fatigues easily
 ---
-faint|adj./v.|模糊的；微弱的；虚弱的/晕倒
-feeble|adj.|虚弱的；无力的；微弱的
-weary|adj.|疲倦的；厌烦的
+faint|adj./v.|模糊的；微弱的；虚弱的/晕倒|He felt faint because of starvation
+feeble|adj.|虚弱的；无力的；微弱的|Grandmother has been getting feebler lately
+weary|adj.|疲倦的；厌烦的|After many hours in the saddle, he was very weary
 ---
-weaken|v.|减弱；削弱；变软弱
-uncomfortable|adj.|不舒服的；不自在的
-unconscious|adj.|无意识的；失去知觉的
+weaken|v.|减弱；削弱；变软弱|Because transplants weaken the immune system, they can not be performed on sick patients
+uncomfortable|adj.|不舒服的；不自在的|I have an uncomfortable feeling deep in my throat
+unconscious|adj.|无意识的；失去知觉的|This wounded soldier was unconscious from his loss of blood
 ---
-chronic|adj.|慢性的；长期的
-acute|adj.|（疾病）急性的；敏锐的；深刻的
-sore|adj.|疼痛的；恼火的；严重的
+chronic|adj.|慢性的；长期的|He is good at treating chronic diseased patients
+acute|adj.|（疾病）急性的；敏锐的；深刻的|He has given an acute analysis of the situation
+sore|adj.|疼痛的；恼火的；严重的|My legs are sore from all that running yesterday
 ---
-sorrow|n.|悲伤；悲痛
-suffering|n.|苦难；折磨
-lament|n../v.|悲伤；哀悼/哀悼；对...感到悔恨
+sorrow|n.|悲伤；悲痛|He told me with sorrow that his mother was ill
+suffering|n.|苦难；折磨|Inward suffering is the worst nemesis
+lament|n../v.|悲伤；哀悼/哀悼；对...感到悔恨|He lamented his thoughtless acts
 ---
-hospital|n.|医院
-therapy|n.|治疗
-health care|n.|医疗保健
-sanitary|adj.|卫生的；清洁的
+hospital|n.|医院|When I left hospital, I was completely cured
+therapy|n.|治疗|Physical therapy will alternate with chemical therapy
+health care|n.|医疗保健|I watched a program about health care
+sanitary|adj.|卫生的；清洁的|There was a small and not very sanitary inn nearby
 ---
-medical|adj.|医学的；医疗的
-curative|adj./n.|治疗的/药品
-hygiene|n.|卫生（学）；保健（学）
-fitness|n.|健康；合适
+medical|adj.|医学的；医疗的|Before you join the company, you will have to have a medical examination
+curative|adj./n.|治疗的/药品|This herb was once thought to be curative
+hygiene|n.|卫生（学）；保健（学）|Wash yourself regularly to ensure personal hygiene
+fitness|n.|健康；合适|The long climb tested our fitness and stamina|stamina n. 耐力；持久力
 ---
-clinic|n.|诊所；门诊部
-physician|n.|内科医生
-surgeon|n.|外科医生
-operation|n.|手术；操作；经营；运转
+clinic|n.|诊所；门诊部|The psychological clinic is located near the newly built railway station
+physician|n.|内科医生|He prevails to be a surgeon rather than a physician
+surgeon|n.|外科医生|The surgeon has performed an operation
+operation|n.|手术；操作；经营；运转|The operation of this machine is simple
 ---
-cure|v./n.|治好；治愈/疗法；治疗
-heal|v.|治愈；愈合
-treatment|n.|治疗；疗法；待遇
-check|v./n.|检查；核对/[美]账单
+cure|v./n.|治好；治愈/疗法；治疗|What can't be cured must be endured
+heal|v.|治愈；愈合|The terrible wound took a long time to heal
+treatment|n.|治疗；疗法；待遇|A proper treatment will do great goods to both his body and his psychology
+check|v./n.|检查；核对/[美]账单|Do look out for spelling mistakes when you check your homework
 ---
-prescription|n.|处方；药方；秘诀
-transplant|v.|移植
-X-ray|n./v.|X射线/用 X 射线检查
-injection|n.|注射；注射物；单射（函数）
+prescription|n.|处方；药方；秘诀|What's your prescription for a happy marriage?
+transplant|v.|移植|The patient rejected the transplanted heart
+X-ray|n./v.|X射线/用 X 射线检查|She went to the hospital for an X-ray yesterday
+injection|n.|注射；注射物；单射（函数）|The doctor gave her an injection to alleviate the pain
 ---
-precaution|n.|预防；警惕；预防措施
-vaccinate|v.|给...接种疫苗；预防接种
-quarantine|v./n.|对...进行隔离检疫/检疫；隔离检查期
-segregate|v.|隔离
-isolate|v.|使隔离；使孤立；使脱离
+precaution|n.|预防；警惕；预防措施|Safety first, precaution crucial
+vaccinate|v.|给...接种疫苗；预防接种|Many people are vaccinated against smallpox as children
+quarantine|v./n.|对...进行隔离检疫/检疫；隔离检查期|The quarantine is now abolished
+segregate|v.|隔离|The doctor segregated the child sick with scarlet fever
+isolate|v.|使隔离；使孤立；使脱离|The farm is isolated and the nearest house is 30 kilometers away
 ---
-pharmacy|n.|药店；药剂学
-medicine|n.|药；医学
-remedy|n.|药物；治疗法；解决方法
+pharmacy|n.|药店；药剂学|In the west, you probably don't go to the hospital to buy drugs. You go to the pharmacy or drugstore
+medicine|n.|药；医学|I have a stomach ache. May I have some medicine?
+remedy|n.|药物；治疗法；解决方法|Your only remedy is to go to law|go to law 诉诸法律
 ---
-drug|n.|毒品；药
-pill|n.|药丸
-antibiotic|n.|抗生素
+drug|n.|毒品；药|His medicine is a drug that can be injected or taken by mouth
+pill|n.|药丸|The doctor told him to take six pills a day until he fully recovered
+antibiotic|n.|抗生素|The factory is specialized in the production of antibiotics
 ---
-acupuncture|n.|针灸
-penicillin|n.|青霉素
-morphine|n.|吗啡
-dose|n./v.|一剂/给...服药
+acupuncture|n.|针灸|Do you believe in Chinese acupuncture?
+penicillin|n.|青霉素|He gave me a second shot of penicillin
+morphine|n.|吗啡|Morphine, like cocaine, is addictive
+dose|n./v.|一剂/给...服药|Take one dose of this cough syrup three times a day
 ---
-recovery|n.|恢复；痊愈
-refresh|v.|使恢复精神
-relief|n.|宽恕；轻松；减轻；缓解
-relieve|v.|救济；减轻；解除（痛苦、不快等）
-alleviate|n.|减轻（痛苦等）；缓解
+recovery|n.|恢复；痊愈|We are suprised by the speed of her recovery
+refresh|v.|使恢复精神|A cool drink refreshed me after my long walk
+relief|n.|宽恕；轻松；减轻；缓解|I felt great relief when I heard I had passed the examination
+relieve|v.|救济；减轻；解除（痛苦、不快等）|The government acted quickly to relieve the widespread distress caused by the earthquake
+alleviate|n.|减轻（痛苦等）；缓解|The docker gave her an injection to alleviate the pain
 ---
-resume|v.|重新开始；（中断后的）继续
-ease|v./n.|减轻；返送；缓和/容易；悠闲
-relax|v.|放松
+resume|v.|重新开始；（中断后的）继续|We resumed our work after a rest
+ease|v./n.|减轻；返送；缓和/容易；悠闲|He is expected to win the game with ease
+relax|v.|放松|Relax for a while and take it easy
 ---
-normal|adj.|正常的；正规的；规范的
-common|adj.|共同的；普通的；平常的
-usual|adj.|通常的；惯常的
+normal|adj.|正常的；正规的；规范的|The normal price of a ticket is 230 dollars
+common|adj.|共同的；普通的；平常的|We have common topics to talk about
+usual|adj.|通常的；惯常的|We have mainly adopted some usual international practices
 ---
-optimistic|adj.|乐观主义的；乐观的
-pessimistic|adj.|悲观的；悲观主义的
-positive|adj.|肯定的；值得的；绝对的
-negative|adj.|怀疑的，消极的
-passive|adj.|被动的，消极的
+optimistic|adj.|乐观主义的；乐观的|We are optimistic about its future
+pessimistic|adj.|悲观的；悲观主义的|He is pessimistic about the future
+positive|adj.|肯定的；值得的；绝对的|It was a positive delight to hear her sing so beautifully
+negative|adj.|怀疑的，消极的|Petroleum extraction can have a negative impact on the environment
+passive|adj.|被动的，消极的|It lands the manager in a passive position
 ---
-enthusiastic|adj.|热心的；热情的
-indifferent|adj.|漠不关心的；无关紧要的；平庸的；中立的
-apathetic|adj.|无动于衷的；漠不关心的
-negligible|adj.|可以忽略的；微不足道的
+enthusiastic|adj.|热心的；热情的|You were so enthusiastic, so I couldn't say no to your invitation
+indifferent|adj.|漠不关心的；无关紧要的；平庸的；中立的|He is indifferent to the result of the exam
+apathetic|adj.|无动于衷的；漠不关心的|I can not understand your apathetic attitude
+negligible|adj.|可以忽略的；微不足道的|The damage to my car is negligible
 ---
-happiness|n.|幸福；快乐；适当
-delight|v./n.|（使）高兴；爱好/乐趣
-merry|adj.|愉快的；欢乐的；微醉的
+happiness|n.|幸福；快乐；适当|I desire happiness
+delight|v./n.|（使）高兴；爱好/乐趣|She delights in cooking lovely meals
+merry|adj.|愉快的；欢乐的；微醉的|There is a merry smile on her face
 ---
-fun|n./adj.|乐趣；玩笑/有趣的
-joke|n./v.|笑话；玩笑/说笑话；开玩笑
-laughter|n.|笑；笑声
-joy|n.|欢乐，喜悦；乐趣
+fun|n./adj.|乐趣；玩笑/有趣的|I'm learning to cook just for the fun of it
+joke|n./v.|笑话；玩笑/说笑话；开玩笑|He closed his speech with a funny joke
+laughter|n.|笑；笑声|We couldn't withhold our laughter
+joy|n.|欢乐，喜悦；乐趣|He is in a mesurable joy
 ---
-please|v./adv.|使高兴；取悦/请
-rejoice|v.|（使）高兴、欢喜
-thrill|n./v.|（使）激动；感到紧张
-cheer|v.|使振作；（向...）欢呼
+please|v./adv.|使高兴；取悦/请|It's difficult to please everybody
+rejoice|v.|（使）高兴、欢喜|We rejoiced at the good new
+thrill|n./v.|（使）激动；感到紧张|It's a site that never fails to thrill me
+cheer|v.|使振作；（向...）欢呼|They beat drums to cheer up the players
 ---
-pleasure|n.|愉快；高兴；荣幸
-agreeable|adj.|使人愉快的；（欣然）同意的
-exhilarate|v.|使高兴；使兴奋
+pleasure|n.|愉快；高兴；荣幸|She took no please in her work
+agreeable|adj.|使人愉快的；（欣然）同意的|My parents are quite agreeable to my decision to study abroad
+exhilarate|v.|使高兴；使兴奋|His bold designs always exhilarate the viewers
 ---
-satisfactory|adj.|令人满意的
-desirable|adj.|可取的；值得拥有的；合意的
-exciting|adj.|令人兴奋的；使人激动的
+satisfactory|adj.|令人满意的|The efficacy of the medicine is satisfactory
+desirable|adj.|可取的；值得拥有的；合意的|It is most desirable that he should attend the conference
+exciting|adj.|令人兴奋的；使人激动的|I like the exciting rhythm of African drum music
 ---
-keen|adj.|强烈的；敏锐的；渴望的；有强烈兴趣的
-zeal|n.|热心；热情；热忱
-lively|adj.|活泼的；活跃的；栩栩如生的
+keen|adj.|强烈的；敏锐的；渴望的；有强烈兴趣的|They are rather keen on your new type woolens
+zeal|n.|热心；热情；热忱|Jack served everyone with zeal
+lively|adj.|活泼的；活跃的；栩栩如生的|He is an outgoing and lively person
 ---
-lovely|adj.|可爱的；令人愉快的
-fond|adj.|喜爱的；溺爱的
-favor/favour|n.|偏爱；赞同；恩惠；帮助
+lovely|adj.|可爱的；令人愉快的|The girl's rosy cheeks made her look very lovely
+fond|adj.|喜爱的；溺爱的|A fond mother may spoil her children
+favor/favour|n.|偏爱；赞同；恩惠；帮助|Would you please do me a favor, Ben?
 ---
-surprising|adj.|令人惊讶的；出人意料的
-startle|v./n.|使大吃一惊/吃惊
-amazing|adj.|令人惊叹的；惊人的
-astound|v.|使大吃一惊；使惊骇
-hectic|adj.|兴奋活跃的；忙乱的；繁忙的
+surprising|adj.|令人惊讶的；出人意料的|It is surprising that a man like that were elected
+startle|v./n.|使大吃一惊/吃惊|He was startled by the news
+amazing|adj.|令人惊叹的；惊人的|It's amazing that human beings can always survive all kinds of difficulties
+astound|v.|使大吃一惊；使惊骇|He was astounded when he heard that his son had taken drugs
+hectic|adj.|兴奋活跃的；忙乱的；繁忙的|The journalist led a hectic life
 ---
-liberal|adj.|慷慨的；大方的；自由主义的
-generous|adj.|慷慨的；宽厚的
-gentle|adj.|温和的；文雅的；出身名门的
-humble|adj.|谦虚的；卑微的
-modest|adj.|谦虚的；谦逊的
+liberal|adj.|慷慨的；大方的；自由主义的|My father gives me a liberal amount of money every week
+generous|adj.|慷慨的；宽厚的|She was always very generous in making donations to charity
+gentle|adj.|温和的；文雅的；出身名门的|Gentle music can relax me
+humble|adj.|谦虚的；卑微的|Being humble means that you do not allow your current opinions and beliefs to get in the way of new learning
+modest|adj.|谦虚的；谦逊的|She is very modest about the prizes she has won
 ---
-humorous|adj.|幽默的；诙谐的
-polite|adj.|有礼貌的；客气的
-frank|adj.|坦白的；直率的
-mysterious|adj.|神秘的；不可思议的
-curious|adj.|好奇的；好求知的
-daring|adj.|勇敢的；大胆的
-manly|adj.|有男子气概的；果断的
-direct|adj.|直接的；直率的
+humorous|adj.|幽默的；诙谐的|I have plenty of humorous tales
+polite|adj.|有礼貌的；客气的|It is not polite of you to cut the speaker off
+frank|adj.|坦白的；直率的|A frank discussion can help clear the air
+mysterious|adj.|神秘的；不可思议的|That enchanter is very mysterious
+curious|adj.|好奇的；好求知的|It is good to be curious about the world around you
+daring|adj.|勇敢的；大胆的|He had proved himself a most daring adventurer
+manly|adj.|有男子气概的；果断的|He looks very manly in his uniform
+direct|adj.|直接的；直率的|I'm in direct contact with hijackers
 ---
-earnest|adj.|认真的；诚恳的
-honesty|n.|诚实；正直
-proud|adj.|骄傲的；自豪的；令人自豪的
-rational|adj.|理性的；合理的
-seriously|adv.|严肃得；认真地；严重地
-stern|adj.|严厉的；坚定的
+earnest|adj.|认真的；诚恳的|I'm sure he was earnest when he said he would come
+honesty|n.|诚实；正直|I respect you for your honesty
+proud|adj.|骄傲的；自豪的；令人自豪的|It was a proud day for us when we won the trophy
+rational|adj.|理性的；合理的|Man is rational being
+seriously|adv.|严肃地；认真地；严重地|The judge appeared to weigh the matter seriously
+stern|adj.|严厉的；坚定的|She had a stern father who never praised her
 ---
-friendly|adj.|友好的；友善的
-hospitable|adj.|好客的；热情友好的
-romantic|adj.|浪漫的；充满传奇色彩的
+friendly|adj.|友好的；友善的|The meeting has a very friendly atmosphere
+hospitable|adj.|好客的；热情友好的|Be hospitable. Sometimes cups of tea or even slices of toast can give you a head start in making friends|head start 先发优势
+romantic|adj.|浪漫的；充满传奇色彩的|It is said that Frenchmen are among the most romantic people in the world
 ---
-freedom|n.|自由；独立自主
-careful|adj.|仔细地；细致的；小心的；谨慎的
-concern|n./v.|关心；忧虑/涉及；使担忧；关心
-confidence|n.|自信；信任
+freedom|n.|自由；独立自主|By persistence, many countries won freedom
+careful|adj.|仔细地；细致的；小心的；谨慎的|He is careful in his speech
+concern|n./v.|关心；忧虑/涉及；使担忧；关心|As far as I'm concerned, I'm not against your plan
+confidence|n.|自信；信任|I have full confidence that you will succeed
 ---
-considerate|adj.|考虑周到的；体谅的
-thoughtful|adj.|认真思考的；考虑周到的；体贴的
-sympathetic|adj.|同情的；和谐的
-ready|adj.|准备好的；愿意的
+considerate|adj.|考虑周到的；体谅的|It was considerate of you to bring me my raincoat
+thoughtful|adj.|认真思考的；考虑周到的；体贴的|It was thoughtful of you to inform me of your arrival
+sympathetic|adj.|同情的；和谐的|The volunteers felt sympathetic to the victims
+ready|adj.|准备好的；愿意的|They got ready to launch an attack
 ---
-apologize/apologise|v.|道歉；赔罪
-apology|n.|道歉；辩解
-mercy|n.|仁慈；宽容；怜悯
-admire|v.|赞美；钦佩；仰慕
+apologize/apologise|v.|道歉；赔罪|He will apologize to her for not going to her party
+apology|n.|道歉；辩解|Please accept my apology
+mercy|n.|仁慈；宽容；怜悯|We were treated with mercy
+admire|v.|赞美；钦佩；仰慕|Everybody admires him for his fine sense of humor
 ---
-remarkable|adj.|值得注意的；非凡的；卓越的
-grateful|adj.|感激的；表示感谢的
-gratitude|n.|感谢；感激；感恩
-eager|adj.|渴望的；热切的
-sound|adj./n./v.|健全的；（睡眠）酣畅的；合理地/声音/发出声音；听起来
+remarkable|adj.|值得注意的；非凡的；卓越的|He has a remarkable memory
+grateful|adj.|感激的；表示感谢的|She was grateful beyond words
+gratitude|n.|感谢；感激；感恩|I am full of gratitude to you for helping me
+eager|adj.|渴望的；热切的|He is eager to take you to meet his friends
+sound|adj./n./v.|健全的；（睡眠）酣畅的；合理地/声音/发出声音；听起来|The book is full of sound advice
 ---
-picturesque|adj.|如画的；独特的
-promising|adj.|大有希望的；有前途的
-prominent|adj.|突出的；显著的；重要的；杰出的
-awesome|adj.|卓越的；引起敬畏的
+picturesque|adj.|如画的；独特的|I was attracted by the picturesque scene on the West Lake
+promising|adj.|大有希望的；有前途的|The whether looks promising
+prominent|adj.|突出的；显著的；重要的；杰出的|A single tree in a field is prominent
+awesome|adj.|卓越的；引起敬畏的|My truth, and your surest help in time of need, is as awesome as the night sky and as simply incontrovertibly trustful as a baby's gurgle
 ---
-arduous|adj.|辛勤的；费力的；陡峭的
-tough|adj.|艰难的；坚强的；强硬的
-robust|adj.|强壮的；强健的
-sturdy|adj.|强健的；坚定的
-steadfast|adj.|坚定的
+arduous|adj.|辛勤的；费力的；陡峭的|In those days, long distance travel was slow and arduous
+tough|adj.|艰难的；坚强的；强硬的|You need to be tough to survive in a society full of competition
+robust|adj.|强壮的；强健的|His robust strength was a counterpoise to the disease
+sturdy|adj.|强健的；坚定的|The child had sturdy legs
+steadfast|adj.|坚定的|He was a steadfast bachelor and intended to remain so
 ---
-tender|adj./v.|脆弱的；温柔的；软弱的；疼痛的/（正式）提出；投标
-temperate|adj.|（气候）温和的；温带的；有节制的；心平气和的
+tender|adj./v.|脆弱的；温柔的；软弱的；疼痛的/（正式）提出；投标|My finger is tender because I cut it on a piece of glass yesterday
+temperate|adj.|（气候）温和的；温带的；有节制的；心平气和的|A temperate diet ought to be encouraged, especially among those with obesity
 delicate|adj.|精致的；微妙的；脆弱的|Delicate plants must be protected from cold wind and frost
-mundane|adj.|平凡的；世俗的；世界的
+mundane|adj.|平凡的；世俗的；世界的|Even the most mundane things can become objects of beauty in a Frenchman's eyes
 ---
-naive|adj.|天真的；幼稚的
-childish|adj.|孩子般的；幼稚的
-sincere|adj.|真诚的；诚挚的
-liable|adj.|有责任的；有...倾向的，可能的
-trustworthy|adj.|值得信赖的，可靠的
+naive|adj.|天真的；幼稚的|He makes fun of her naive attitude
+childish|adj.|孩子般的；幼稚的|The little girl spoke in a high, childish voice
+sincere|adj.|真诚的；诚挚的|Please accept my sincere congratulations
+liable|adj.|有责任的；有...倾向的，可能的|He is liable to come today
+trustworthy|adj.|值得信赖的，可靠的|The firm is one of our trustworthy concerns
 ---
-enterprising|adj.|有事业心的；有进取心的；有魄力的
-sane|adj.|心智健全的；理智的
-strenuous|adj.|发奋的；繁重的；艰苦的
+enterprising|adj.|有事业心的；有进取心的；有魄力的|Some enterprising students are designing management software for the university
+sane|adj.|心智健全的；理智的|He is a very sane person
+strenuous|adj.|发奋的；繁重的；艰苦的|Sherry's been making a strenuous effort to lose weight
 ---
-rigorous|adj.|严格的；严厉的；一丝不苟的
-strict|adj.|严格的；严厉的
-severe|adj.|严厉的；十分严重的；艰巨的
+rigorous|adj.|严格的；严厉的；一丝不苟的|We should obey the rigorous discipline
+strict|adj.|严格的；严厉的|Our teacher is strict. We have to do what she says
+severe|adj.|严厉的；十分严重的；艰巨的|That severe teacher has gone abroad, so you can breathe freely again
 ---
-mutual|adj.|相互的；彼此的；共同的
-resemble|v.|与...相像；类似
-similar|adj.|相似的；类似的
-familiar|adj.|熟悉的
+mutual|adj.|相互的；彼此的；共同的|You need mutual understanding to set up your cooperation
+resemble|v.|与...相像；类似|She resembles her sister in appearance, but not in character
+similar|adj.|相似的；类似的|I know how you feel, because I've had a similar experience myself
+familiar|adj.|熟悉的|This song sounds familiar
 ---
-naked|adj.|裸体的；赤条条的
-bare|adj.|赤裸的，无遮蔽的
-private|adj.|私人的；个人的；私下的
+naked|adj.|裸体的；赤条条的|He rushed out naked
+bare|adj.|赤裸的，无遮蔽的|Don't walk on that broken glass with bare feet
+private|adj.|私人的；个人的；私下的|We each have our private views about it
 ---
-intuition|n.|直觉
-spontaneous|adj.|自发的；自然的；本能的；自然产生的
-implicit|adj.|暗示的；含蓄的；不怀疑的；无保留的
+intuition|n.|直觉|My intuition turned out to be correct
+spontaneous|adj.|自发的；自然的；本能的；自然产生的|It is a spontaneous cheer from the crowd
+implicit|adj.|暗示的；含蓄的；不怀疑的；无保留的|She has implicit trust in her secretary
 ---
-illusion|n.|错觉；幻想
-imaginary|adj.|想像的；虚构的
-fancy|n./v.|想象（力）；爱好/认为；想象||fantasy n. 幻想
-fate|n.|命运；宿命
-fortune|n.|命运；运气；财产
+illusion|n.|错觉；幻想|Some hairstyles can give an illusion of extra thickness
+imaginary|adj.|想像的；虚构的|An imaginary confrontation was played out in my mind
+fancy|n./v.|想象（力）；爱好/认为；想象|I fancy that it's going to rain|fantasy n. 幻想
+fate|n.|命运；宿命|She wondered what fate had in store for her next
+fortune|n.|命运；运气；财产|Everyone is the architect of his own fortune
 ---
-agony|n.|极度的痛苦；挣扎
-grief|n.|极度悲伤
-grieve|v.|（使）悲痛
+agony|n.|极度的痛苦；挣扎|It was great agony to watch him passing away
+grief|n.|极度悲伤|She did not show her grief when her son died
+grieve|v.|（使）悲痛|It grieves me to see him in such bad health
 ---
-miserable|adj.|极不愉快的；痛苦的
-distress|n./v.|悲痛；穷困；不幸/使伤心；使忧虑
-sadness|n.|悲痛；悲哀
+miserable|adj.|极不愉快的；痛苦的|The child is cold, hungry, and tired, so of course he's feeling miserable
+distress|n./v.|悲痛；穷困；不幸/使伤心；使忧虑|I pray that you will have pity on my distress
+sadness|n.|悲痛；悲哀|There was a tinge of sadness in the man's voice
 ---
-gloomy|adj.|幽暗的；令人沮丧的
-disappoint|v.|使失望；使受挫折
-discourage|v.|使灰心；使气馁；劝阻
+gloomy|adj.|幽暗的；令人沮丧的|Being alone in that gloomy house made me nervous
+disappoint|v.|使失望；使受挫折|The result disappointed him
+discourage|v.|使灰心；使气馁；劝阻|The woman tried to discourage her husband from driving too fast
 ---
-wretched|adj.|不幸的；可怜的；悲惨的；恶劣的
-frustrating|adj.|令人灰心的；是人沮丧的
-mourn|v.|（因失去...而）哀痛；哀悼
+wretched|adj.|不幸的；可怜的；悲惨的；恶劣的|I was shocked to see their wretched living conditions
+frustrating|adj.|令人灰心的；使人沮丧的|After two hours of frustrating delay, the train at last arrived
+mourn|v.|（因失去...而）哀痛；哀悼|We mourn for our fallen soldiers
 ---
-anger|n./v.|怒；怒气/使发怒
-furious|adj.|狂怒的；暴怒的
-frown|n./v.|皱眉；不悦/皱眉；表示不悦
+anger|n./v.|怒；怒气/使发怒|His face was inflamed with anger
+furious|adj.|狂怒的；暴怒的|The furious workers instigated the strike|instigate v. 煽动；教唆
+frown|n./v.|皱眉；不悦/皱眉；表示不悦|We interpret frown as a sign of disapproval
 ---
 rage|n.|盛怒；狂怒|My father was in a rage last night|be all the rage 非常流行；风靡一时。in a rage 怒气冲冲。road rage 路怒
-irritate|v.|激怒；使急躁；刺激
-hate|v.|恨；憎恨；不喜欢
+irritate|v.|激怒；使急躁；刺激|The noise of the children was irritating me
+hate|v.|恨；憎恨；不喜欢|They hate each other
 hatred|n.|憎恶；憎恨；仇恨|His words stirred up my hatred. 他的话激起了我的仇恨
 ---
-nuisance|n.|讨厌或麻烦的人或物||Commit No Nuisance 禁止随地小便
-disgust|v./n.|使厌恶；使作呕/厌恶
+nuisance|n.|讨厌或麻烦的人或物|Don't make yourself a nuisance to others|Commit No Nuisance 禁止随地小便
+disgust|v./n.|使厌恶；使作呕/厌恶|The smell filled me with disgust
 vex|v.|使烦恼；使恼火|She was vexed at her failure. 她因失败而恼火
-harass|v.|烦扰
+harass|v.|烦扰|A gang of delinquents harassed the storekeeper from time to time|delinquent n. 违法者；失职者；不良青少年
 ---
-bore|v./n.|烦扰；钻孔/讨厌的人；令人生厌的事
-bother|v./n.|花费时间精力（做某事）；（使）苦恼/麻烦，困难
-troublesome|adj.|令人烦恼的；麻烦的
+bore|v./n.|烦扰；钻孔/讨厌的人；令人生厌的事|Don't bore me with these boring jokes
+bother|v./n.|花费时间精力（做某事）；（使）苦恼/麻烦，困难|We had a lot of bother finding a way to his house
+troublesome|adj.|令人烦恼的；麻烦的|You must learn to rid yourself of such troublesome thoughts
 ---
-awful|adj.|令人不愉快的；极讨厌的
-unpleasant|adj.|令人不愉快的；讨厌的
-adverse|adj.|敌对的；不友好的；不利的
+awful|adj.|令人不愉快的；极讨厌的|It would be awful if you found out the truth
+unpleasant|adj.|令人不愉快的；讨厌的|It happened with unpleasant consequences
+adverse|adj.|敌对的；不友好的；不利的|This policy was having an adverse effect on our new project
 ---
-hostile|adj.|怀有敌意的；不友善的；敌对的
-indignant|adj.|愤慨的
-radical|adj.|激进的；根本的
-mad|adj.|发疯的；恼火的
-crazy|adj.|疯狂的；荒唐的
+hostile|adj.|怀有敌意的；不友善的；敌对的|Ever since I got better marks than Parker, he has been hostile to me
+indignant|adj.|愤慨的|He is indignant at the false accusation
+radical|adj.|激进的；根本的|His opinions are very radical
+mad|adj.|发疯的；恼火的|She was almost mad with grief when her son died
+crazy|adj.|疯狂的；荒唐的|Are you crazy?
 ---
-wicked|adj.|邪恶的；缺德的
-vicious|adj.|邪恶的；不道德的
-vulgar|adj.|粗俗的；庸俗的
-mean|adj./v.|卑鄙的；吝啬的/意思是
+wicked|adj.|邪恶的；缺德的|It is wicked of you to torment the poor dog
+vicious|adj.|邪恶的；不道德的|She was shocked by the vicious criticism
+vulgar|adj.|粗俗的；庸俗的|Vulgar fashions filled the store windowns
+mean|adj./v.|卑鄙的；吝啬的/意思是|The guy is mean, I mean, really mean. You should stay away from him
 ---
-ego|n.|自我；自尊；自负
-selfish|adj.|自私的；利己主义的
-nasty|adj.|下流的；肮脏的；险恶的
-rash|adj.|草率的；鲁莽的
+ego|n.|自我；自尊；自负|That promotion really boosted her ego
+selfish|adj.|自私的；利己主义的|He is probably the most selfish man in town
+nasty|adj.|下流的；肮脏的；险恶的|He is a nasty guy
+rash|adj.|草率的；鲁莽的|May I remind you it was your own rash actions that got us into this predicament|predicament n. 困境；窘境
 ---
-volatile|adj.|容变的；反复无常的；易挥发的
-weird|adj.|怪诞的；古怪的
-excessive|adj.|过分的；过多的
+volatile|adj.|容变的；反复无常的；易挥发的|People are afraid to change jobs in today's volatile economy
+weird|adj.|怪诞的；古怪的|Her weird dress attracted attention in the small town
+excessive|adj.|过分的；过多的|Excessive patriotism can lead to xenophobia
 ---
-anxiety|n.|焦虑；担心；渴望
-restless|adj.|不安定的；焦躁不安的；不耐烦的
-uneasy|adj.|心神不安的；忧虑的
+anxiety|n.|焦虑；担心；渴望|It proved difficult to disguise his anxiety
+restless|adj.|不安定的；焦躁不安的；不耐烦的|The audience was becoming restless
+uneasy|adj.|心神不安的；忧虑的|Due to your injury, I feel uneasy
 ---
-fear|n./v.|害怕；担心
-timid|adj.|胆小的；羞怯的
-fuss|n.|大惊小怪；无所谓的纷扰
+fear|n./v.|害怕；担心|The thought of returning filled him with fear
+timid|adj.|胆小的；羞怯的|You are every inch as timid as a mouse. Just speak up
+fuss|n.|大惊小怪；无所谓的纷扰|They're sure to be a fuss when they find the windows broken
 ---
-insult|v./n.|侮辱；凌辱/侮辱，凌辱
-unkind|adj.|不和善的；不仁慈的；刻薄的
-envy|n./v.|羡慕；嫉妒
-jealous|adj.|嫉妒的；妒忌的
+insult|v./n.|侮辱；凌辱/侮辱，凌辱|He insulted her by calling her an idiot
+unkind|adj.|不和善的；不仁慈的；刻薄的|Don't be so unkind to your brother
+envy|n./v.|羡慕；嫉妒|The boy's new electronic toy train was the envy of his friends
+jealous|adj.|嫉妒的；妒忌的|Guild is always jealous
 ---
-doubt|n./v.|怀疑，疑问/怀疑；不信
-suspicion|n.|怀疑，嫌疑
-skeptical/sceptical|adj.|怀疑的
+doubt|n./v.|怀疑，疑问/怀疑；不信|There is no doubt about it
+suspicion|n.|怀疑，嫌疑|He is under suspicion of murder
+skeptical/sceptical|adj.|怀疑的|He has a skeptical attitude towards all religions
 ---
-unsatisfactory|adj.|不能令人满意的；不符合要求的；不足的
-unstable|adj.|不稳定的；易变的；不牢固的
-unsuitable|adj.|不合适的；不适宜的
+unsatisfactory|adj.|不能令人满意的；不符合要求的；不足的|They demand a refund on unsatisfactory goods
+unstable|adj.|不稳定的；易变的；不牢固的|This book case is too unstable to hold so many books
+unsuitable|adj.|不合适的；不适宜的|The dress is unsuitable for summer
 ---
-unwilling|adj.|不愿意的；不情愿的；勉强的
-reluctant|adj.|不情愿的；勉强的
-hesitate|v.|犹豫不决；顾虑
-confuse|v.|使困惑；把（某人）弄糊涂；混淆
+unwilling|adj.|不愿意的；不情愿的；勉强的|He is unwilling to give up the opportunity
+reluctant|adj.|不情愿的；勉强的|She was reluctant to leave the neighbourhood of Paris
+hesitate|v.|犹豫不决；顾虑|Please don't hesitate to do it
+confuse|v.|使困惑；把（某人）弄糊涂；混淆|Don't confuse Austria with Australia
 ---
-guilty|adj.|有罪的；内疚的
-embarrass|v.|使尴尬，使窘迫，使局促不安
-regret|n./v.|遗憾；抱歉；悲叹/后悔；痛惜；惋惜
-repent|v.|忏悔；后悔
-ashamed|adj.|惭愧的；感到难为情的
+guilty|adj.|有罪的；内疚的|Whenever I think of how hard my parents are saving for my education and how little I've learned, I feel guilty
+embarrass|v.|使尴尬，使窘迫，使局促不安|I was embarrassed by their compliments
+regret|n./v.|遗憾；抱歉；悲叹/后悔；痛惜；惋惜|You will regret it when you're older
+repent|v.|忏悔；后悔|He repented of his action
+ashamed|adj.|惭愧的；感到难为情的|You should be ashamed of yourself
 ---
-sigh|n./v.|叹息；叹气
-weep|v./n.|哭泣；流泪；哀悼/哭泣
-tolerance|n.|忍受；容忍；宽容
-ignorant|adj.|无知的；没有学识的；愚昧的
-endure|v.|忍耐；忍受；持久
+sigh|n./v.|叹息；叹气|She let out a long sigh of despair
+weep|v./n.|哭泣；流泪；哀悼/哭泣|Laugh and a world laughs with you; weep and you weep alone
+tolerance|n.|忍受；容忍；宽容|We should always try to show tolerance to other people
+ignorant|adj.|无知的；没有学识的；愚昧的|Wise men become wiser as they grow older, ignorant men more ignorant
+endure|v.|忍耐；忍受；持久|I can't endure her endless complaints a moment longer
 ---
-sly|adj.|狡猾的；狡诈的
-cunning|adj.|狡猾的；巧妙的
-arbitrary|adj.|武断的；专断的；任意的
+sly|adj.|狡猾的；狡诈的|She had a sly personality
+cunning|adj.|狡猾的；巧妙的|You're cunning and I can't work you out
+arbitrary|adj.|武断的；专断的；任意的|My choice was quite arbitrary
 ---
-ridiculous|adj.|荒谬的；可笑的
-stupid|adj.|愚蠢的；麻木的；乏味的/傻瓜；笨蛋
-awkward|adj.|笨拙的；尴尬的；棘手的；不合适的
+ridiculous|adj.|荒谬的；可笑的|Who made this ridiculous rule?
+stupid|adj.|愚蠢的；麻木的；乏味的/傻瓜；笨蛋|The man in the post office was too stupid for words
+awkward|adj.|笨拙的；尴尬的；棘手的；不合适的|The child is still awkward with his chopsticks
 ---
-clumsy|adj.|笨拙的
-careless|adj.|粗心的；无忧无虑的；淡漠的
-oblivious|adj.|不知道的；未注意的
+clumsy|adj.|笨拙的|You are so clumsy. You've knocked over my cup of coffee
+careless|adj.|粗心的；无忧无虑的；淡漠的|This man was severely put down for his careless work
+oblivious|adj.|不知道的；未注意的|She is oblivious to our warnings
 ---
-naughty|adj.|淘气的；顽皮的
-greedy|adj.|贪吃的；贪婪的
-obtrusive|adj.|过分炫耀的；过分突出的；眨眼的
+naughty|adj.|淘气的；顽皮的|Those naughty boys have been acting up again|act up 调皮捣蛋
+greedy|adj.|贪吃的；贪婪的|The greedy man is alway needy
+obtrusive|adj.|过分炫耀的；过分突出的；扎眼的|Try to wear something less obtrusive
 ---
-slothful|adj.|偷懒的；懒散的
-sluggish|adj.|行动迟缓的
-impulse|n.|冲动；心血来潮
+slothful|adj.|偷懒的；懒散的|Fatigue had made him slothful
+sluggish|adj.|行动迟缓的|If you don't eat breakfast, you'll feel tired and sluggish
+impulse|n.|冲动；心血来潮|He bought the house on an impulse
 ---
-rigid|adj.|固执的；严格的；刚硬的
-stubborn|adj.|顽固的；固执的
-stereotype|n.|老一套；模式化观念；刻板印象
+rigid|adj.|固执的；严格的；刚硬的|The old man is very rigid in his ideas
+stubborn|adj.|顽固的；固执的|She won't do what I ask. She is very stubborn
+stereotype|n.|老一套；模式化观念；刻板印象|This idea is an old-fashioned stereotype
 ===
 时间日期
 +++
-daily|adj./n.|每日的/日报
-monthly|adj./adv./n.|每月的/每月一次/月刊
-quarterly|adj./adv./n.|季度的/按季度地/季刊
+daily|adj./n.|每日的/日报|The best treatment for pain is daily exercise
+monthly|adj./adv./n.|每月的/每月一次/月刊|The common monthly publications can be found in the library
+quarterly|adj./adv./n.|季度的/按季度地/季刊|This journal is bi-monthly, and that one quarterly
 ---
-annual|adj./n.|每年的；一年的/年报
-yearly|adj./adv.|每年的；一年的/每年地
-anniversary|n.|周年纪念日
+annual|adj./n.|每年的；一年的/年报|The firm has an annual turnover of 800 million pounds
+yearly|adj./adv.|每年的；一年的/每年地|The yearly conference will be held next month
+anniversary|n.|周年纪念日|Jack and Kim celebrated their 20th wedding anniversary in January
 ---
-era|n.|时代；年代；纪元
-present|adj./n.|现在的/目前；礼物；赠送物
+era|n.|时代；年代；纪元|We are living in the information era
+present|adj./n.|现在的/目前；礼物；赠送物|There is no certain cure for this illness at present
 contemporary|adj.|当代的；同时代的|These clothes are more contemporary and wearable
 ---
-medieval|adj.|中世纪的；守旧的
-century|n.|世纪；百年
-millennium|n.|一千年；千年期；千禧年
+medieval|adj.|中世纪的；守旧的|Parents with a medieval attitude toward dating are not popular with the young
+century|n.|世纪；百年|It was considered one of the best films of the 20th century
+millennium|n.|一千年；千年期；千禧年|What did you do to celebrate the new millennium?
 ---
-million|num.|百万；大量
-billion|num.|十亿；大量
-dozen|n.|一打；十二个；十来个
+million|num.|百万；大量|It was estimated that the damage was over 1 million dollars
+billion|num.|十亿；大量|THe human brain contains billions of nerve cells
+dozen|n.|一打；十二个；十来个|The turkey is large enough to feed a dozen
 ---
-dawn|n./v.|黎明；开端/破晓
-midday|n.|正午；中午
-midnight|n.|午夜；子夜；半夜
-overnight|adv.|在晚上；突然；一夜之间
-night|n.|夜；夜间；晚上；夜场
+dawn|n./v.|黎明；开端/破晓|We set sail at dawn and headed for New York
+midday|n.|正午；中午|We finished work at midday
+midnight|n.|午夜；子夜；半夜|According to astronomers, the best time for viewing is between midnight and dawn
+overnight|adv.|在晚上；突然；一夜之间|I stayed overnight at a friend's home
+night|n.|夜；夜间；晚上；夜场|The city's nightclubs are open all night for eating, drinking, and dancing
 ---
-modern|adj.|现代的；近代的
-recent|adj.|最近的
-up-to-date|adj.|直到目前的；现代的
+modern|adj.|现代的；近代的|The girl can't adjust herself to the world of modern life in this big city
+recent|adj.|最近的|The vase looks old, but was a recent fake
+up-to-date|adj.|直到目前的；现代的|Up-to-date information about the research on climate change can be found on this website
 ---
-first|ord./adv.|第一/最初
-secondly|adv.|第二；其次
-finally|adv.|最后；终于；决定性地
-finish|v./n.|完成；结束/结尾；最后部分
+first|ord./adv.|第一/最初|What is your first impression of Beijing?
+secondly|adv.|第二；其次|To start with, we don't enough money. Secondly, we're too busy
+finally|adv.|最后；终于；决定性地|Today I finally get to look at the man that I love, and finally say, will you please marry me?
+finish|v./n.|完成；结束/结尾；最后部分|When would you finish your college course?
 ---
-immediately|adv.|立即；直接地
-instant|n./adj.|瞬间；立即的
-moment|n.|片刻；时刻
-minute|n./adj.|分；分钟；一会儿/细微的
+immediately|adv.|立即；直接地|I will then immediately send confirmation and the application process begins
+instant|n./adj.|瞬间；立即的|Just for an instant, I thought you was going to refuse
+moment|n.|片刻；时刻|Love is a moment that lasts forever
+minute|n./adj.|分；分钟；一会儿/细微的|It's only several minutes from here to the supermarket
 ---
-prior|adj.|在先的；在前的
-former|adj./pron.|以前的；前者的/前者
-preceding|adj.|在前的；在先的
+prior|adj.|在先的；在前的|I have a prior appointment, so I can't go with you
+former|adj./pron.|以前的；前者的/前者|Many of his former supporters voted against him
+preceding|adj.|在前的；在先的|She had been in Mexico the preceding summer
 ---
 precedent|n.|先例；常规|They were determined to break with precedent|unprecedented adj. 史无前例的；绝无仅有的
-foremost|adj.|最前的；最重要的
-opening|adj./n.|开始的/开始；开端
-initially|adv.|最初
+foremost|adj.|最前的；最重要的|He is one of the foremost scientists in China
+opening|adj./n.|开始的/开始；开端|The book's opening is dull, but the last chapter is interesting
+initially|adv.|最初|Initially, I disagreed with their proposal, but later I changed my mind
 ---
-intermediate|adj.|中间的
-midst|n.|中部；中间
-meantime|n.|[in the ~]其间；同时/[for the ~]眼下；暂时
+intermediate|adj.|中间的|This country is still at an intermediate stage of development
+midst|n.|中部；中间|We are lucky to have such a man in our midst
+meantime|n.|[in the ~]其间；同时/[for the ~]眼下；暂时|I like skiing, in the meantime, I know it is very dangerous
 ---
-meanwhile|adv.|同时；其间
-simultaneous|adj.|同时发生（或进行）的
-ongoing|adj.|进行中的；继续存在的
+meanwhile|adv.|同时；其间|The media, meanwhile, has blown hot and cold on the affair
+simultaneous|adj.|同时发生（或进行）的|The event was almost simultaneous with that one
+ongoing|adj.|进行中的；继续存在的|The discussions are still ongoing
 ---
 everlasting|adj.|永恒的|The man told the women that he loved her with an everlasting love
-permanent|adj.|永久的
-punctual|adj.|准时的；守时的
-duration|n.|持续时间；期间
-consecutive|adj.|连续不断的
+permanent|adj.|永久的|We have no permanent friends or enemies, only interests
+punctual|adj.|准时的；守时的|He is always reliable and punctual
+duration|n.|持续时间；期间|Difficulties will be experienced throughout the duration of the war
+consecutive|adj.|连续不断的|He has been absent from school for four consecutive days
 ---
 periodically|adv.|周期性地；定期地|Sea mammals must emerge periodically to breath
 imminent|adj.|（尤指不愉快的事）即将发生的；逼近的|They are unaware of the imminent danger.

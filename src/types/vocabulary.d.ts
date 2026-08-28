@@ -1,8 +1,6 @@
+/** Pure vocabulary content. Practice state lives in composables/practice.ts, not here. */
 export interface VocabularyItem {
   id: number
-  spellError: boolean
-  spellValue: string
-  showSource: boolean
   word: string[]
   pos: string
   meaning: string

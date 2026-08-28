@@ -2,9 +2,12 @@
 import type { VocabularyData, VocabularyItem } from '~/types/vocabulary'
 import { onMounted, onUnmounted, reactive, ref, watch } from 'vue'
 import { audioManager } from '~/composables/audio'
+import { createSpellingSession } from '~/composables/practice'
 import vocabulary from './vocabulary'
 
 const CHAPTER_KEY = 'vocabulary_chapter'
+
+const session = createSpellingSession()
 
 const isTrainingModel = ref(false)
 const isShowMeaning = ref(true)
@@ -28,24 +31,9 @@ watch(category, (newVal) => {
 })
 
 function calcStats() {
-  let error = 0
-  let missing = 0
-  let correct = 0
-  if (isTrainingModel.value) {
-    const cur = refVocabulary[category.value]
-    // 遍历所有单词的属性
-    for (const group of cur.words) {
-      for (const item of group) {
-        if (item.spellValue) {
-          if (item.spellError)
-            error++
-          else
-            correct++
-        }
-        else { missing++ }
-      }
-    }
-  }
+  if (!isTrainingModel.value)
+    return ''
+  const { missing, correct, error } = session.statsOf(refVocabulary[category.value])
   return `${missing} 个未完成，${correct} 个正确，${error} 个错误`
 }
 
@@ -100,9 +88,8 @@ onUnmounted(() => {
   document.removeEventListener('keydown', handleKeyDown)
 })
 
-function play(audioPath: string) {
-  // Use the global audio manager to ensure only one audio plays at a time
-  audioManager.play(audioPath).catch((error) => {
+function playWord(item: VocabularyItem) {
+  audioManager.playVocabularyWord(category.value, item.word[0]).catch((error) => {
     console.error('Failed to play audio:', error)
   })
 }
@@ -122,22 +109,14 @@ function onInputKeydown(e: KeyboardEvent) {
   }
 }
 
-function onInputFocusIn(e: FocusEvent, audioPath: string) {
+function onInputFocusIn(e: FocusEvent, item: VocabularyItem) {
   if (isAutoPlayWordAudio.value)
-    play(audioPath)
+    playWord(item)
 }
 
 function onInputFocusOut(e: FocusEvent, item: VocabularyItem) {
   const target = e.target as HTMLInputElement
-  const spellValue = target.value.toLowerCase().trim()
-  if (spellValue.length < 1) {
-    item.spellValue = ''
-    item.spellError = false
-  }
-  else {
-    item.spellValue = spellValue
-    item.spellError = !item.word.map((v: string) => v.toLowerCase().trim()).includes(spellValue)
-  }
+  session.submit(item, target.value)
   trainingStats.value = calcStats()
 }
 
@@ -147,24 +126,19 @@ function getInputStyleClass(item: VocabularyItem) {
     normal: 'ml-4 inline-block border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400',
     success: 'ml-4 bg-green-50 border border-green-500 text-green-900 dark:text-green-400 placeholder-green-700 dark:placeholder-green-500 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 inline-block p-2.5 dark:bg-gray-700 dark:border-green-500',
   }
+  const state = session.entryOf(item.id)
   if (isFinishTraining.value) {
-    if (item.spellError)
+    if (state.error)
       return cls.error
-    if (item.spellValue.length > 0 && !item.spellError)
+    if (state.value.length > 0 && !state.error)
       return cls.success
   }
   return cls.normal
 }
 
 function copyAllError() {
-  const words = refVocabulary[category.value].words
-  const errorWords: string[] = []
-  for (const group of words) {
-    for (const item of group) {
-      if (item.spellError)
-        errorWords.push(`${item.word.join(' ')} ${item.pos} ${item.meaning}`)
-    }
-  }
+  const errorWords = session.errorsOf(refVocabulary[category.value])
+    .map(item => `${item.word.join(' ')} ${item.pos} ${item.meaning}`)
   navigator.clipboard.writeText(errorWords.join('\n\n'))
 }
 
@@ -319,7 +293,7 @@ function retryLoad() {
                   <template v-for="(wordGroup, i) of refVocabulary[category].words" :key="wordGroup[0]?.id">
                     <tr
                       v-for="item of wordGroup"
-                      v-show="(isTrainingModel && (isOnlyShowErrors ? item.spellError : true)) || !isTrainingModel" :id="`tr_${item.id}`"
+                      v-show="(isTrainingModel && (isOnlyShowErrors ? session.entryOf(item.id).error : true)) || !isTrainingModel" :id="`tr_${item.id}`"
                       :key="item.id"
                       :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
                     >
@@ -329,25 +303,25 @@ function retryLoad() {
                       <td>
                         <i
                           class="i-ph-speaker-simple-high-bold inline-block cursor-pointer"
-                          @click="play(`vocabulary/audio/${category}/${item.word[0]}.mp3`)"
+                          @click="playWord(item)"
                         />
 
                         <template v-if="isTrainingModel">
                           <i
-                            :class="`${item.showSource ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
-                            title="显示原词" @click="item.showSource = !item.showSource"
+                            :class="`${session.entryOf(item.id).revealed ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
+                            title="显示原词" @click="session.toggleRevealed(item.id)"
                           />
                           <input
                             :id="`${item.id}`" autocomplete="off" :class="getInputStyleClass(item)"
                             type="text"
                             @focusout="onInputFocusOut($event, item)"
-                            @focusin="onInputFocusIn($event, `vocabulary/audio/${category}/${item.word[0]}.mp3`)"
+                            @focusin="onInputFocusIn($event, item)"
                             @keydown="onInputKeydown"
                           >
                         </template>
                       </td>
                       <td class="group relative whitespace-nowrap p-4">
-                        <div v-if="!isTrainingModel || item.showSource || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
+                        <div v-if="!isTrainingModel || session.entryOf(item.id).revealed || (isTrainingModel && isOnlyShowErrors && session.entryOf(item.id).error) || isShowSource">
                           <p v-for="w in item.word" :key="w">
                             <a
                               class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"

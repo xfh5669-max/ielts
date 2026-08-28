@@ -9,7 +9,11 @@
     "typecheck": "vue-tsc --noEmit",
     "preview": "vite preview",
     "test": "vitest",
-    "up": "taze major -I"
+    "up": "taze major -I",
+    "data": "node scripts/generate-data.mjs",
+    "predev": "node scripts/generate-data.mjs",
+    "prebuild": "node scripts/generate-data.mjs",
+    "pretypecheck": "node scripts/generate-data.mjs"
   },
   "dependencies": {
     "@vueuse/core": "^13.5.0",

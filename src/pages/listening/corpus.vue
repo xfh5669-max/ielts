@@ -1,4 +1,5 @@
 <script setup>
+import { normalizeQuery, textMatches } from '~/composables/search'
 import chapterData from './spelling_convention'
 
 const keyword = ref('')
@@ -9,13 +10,17 @@ const chapters = [
   'Chapter 4 形容词副词',
 ]
 
-const curCharpter = computed(() => {
-  const { rows } = chapterData[chapter.value]
-  rows.forEach((e) => {
-    if (typeof e[0] === 'string')
-      e[0] = e[0].split(', ')
-  })
-  return chapterData[chapter.value]
+// Rows are content-only: the first cell is always an array of spellings.
+// Source data is never mutated.
+const curChapter = computed(() => {
+  const data = chapterData[chapter.value]
+  const query = normalizeQuery(keyword.value)
+  const rows = query
+    ? data.rows.filter(row => row.some(cell =>
+        textMatches(Array.isArray(cell) ? cell.join(', ') : String(cell), query),
+      ))
+    : data.rows
+  return { ...data, rows }
 })
 </script>
 
@@ -34,9 +39,6 @@ const curCharpter = computed(() => {
           v-model="chapter"
           class="block w-full flex-1 border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
         >
-          <!-- <option value="">
-            全部章节
-          </option> -->
           <option
             v-for="k in chapters"
             :key="k"
@@ -61,103 +63,54 @@ const curCharpter = computed(() => {
     </div>
   </div>
   <div class="mt-6">
-    <template v-if="chapter === 'Chapter 2 拼写规范' || chapter === 'Chapter 3 特别名词' || chapter === 'Chapter 4 形容词副词'">
-      <div class="mb-4 mt-6 items-center justify-between lg:flex">
-        <div class="mb-4 lg:mb-0">
-          <h3 class="mb-2 font-bold text-gray-900 dark:text-white">
-            {{ curCharpter.title }}
-          </h3>
-          <span class="text-base font-normal text-gray-500 dark:text-gray-400">{{ curCharpter.desc }}</span>
-        </div>
+    <div class="mb-4 mt-6 items-center justify-between lg:flex">
+      <div class="mb-4 lg:mb-0">
+        <h3 class="mb-2 font-bold text-gray-900 dark:text-white">
+          {{ curChapter.title }}
+        </h3>
+        <span class="text-base font-normal text-gray-500 dark:text-gray-400">{{ curChapter.desc }}</span>
       </div>
-      <table class="w-full text-left text-sm text-gray-500 dark:text-gray-400">
-        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-400">
-          <tr>
-            <th class="w-0 px-6 py-3">
-              #
-            </th>
-            <th
-              v-for="label in curCharpter.columns"
-              :key="label"
-              class="w-0 px-6 py-3"
-            >
-              {{ label }}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr
-            v-for="(row, index) in curCharpter.rows"
-            :key="row[0]"
-            class="border-b bg-white dark:border-gray-700 dark:bg-gray-800"
-          >
-            <td class="px-6 py-4">
-              {{ index }}
-            </td>
-            <th class="whitespace-nowrap px-6 py-4 font-medium text-gray-900 dark:text-white">
-              <a
-                class="hover:underline"
-                :title="`在剑桥词典中查询 ${row[0][0]}`"
-                :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${row[0][0]}`"
-                target="_blank"
-              >{{ row[0].join(', ') }}</a>
-            </th>
-            <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-900 dark:text-white">
-              {{ row[1] }}
-            </td>
-            <td class="whitespace-nowrap px-6 py-4">
-              {{ row[2] }}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </template>
-    <!-- <table class="w-full text-left text-sm text-gray-500 dark:text-gray-400">
+    </div>
+    <table class="w-full text-left text-sm text-gray-500 dark:text-gray-400">
       <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-400">
         <tr>
           <th class="w-0 px-6 py-3">
             #
           </th>
-          <th class="w-0 px-6 py-3" />
-          <th scope="col" class="w-0 px-6 py-3">
-            考点词
-          </th>
-          <th scope="col" class="w-0 px-6 py-3">
-            词性
-          </th>
-          <th scope="col" class="w-80 px-6 py-3">
-            词义
-          </th>
-          <th scope="col" class="px-6 py-3">
-            同义替换
+          <th
+            v-for="label in curChapter.columns"
+            :key="label"
+            class="w-0 px-6 py-3"
+          >
+            {{ label }}
           </th>
         </tr>
       </thead>
       <tbody>
-        <tr v-for="w in ws" :key="w.index" class="border-b bg-white dark:border-gray-700 dark:bg-gray-800">
+        <tr
+          v-for="(row, index) in curChapter.rows"
+          :key="index"
+          class="border-b bg-white dark:border-gray-700 dark:bg-gray-800"
+        >
           <td class="px-6 py-4">
-            {{ w.index }}
+            {{ index }}
           </td>
-          <td class="px-6 py-4">
-            <button type="button" class="i-carbon-volume-up-filled block" @click="play(w.word)" />
-          </td>
-          <th scope="row" class="whitespace-nowrap px-6 py-4 font-medium text-gray-900 dark:text-white">
+          <th class="whitespace-nowrap px-6 py-4 font-medium text-gray-900 dark:text-white">
             <a
-              :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${w.word}`"
+              class="hover:underline"
+              :title="`在剑桥词典中查询 ${row[0][0]}`"
+              :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${row[0][0]}`"
               target="_blank"
-            >{{ w.word }}</a>
+            >{{ row[0].join(', ') }}</a>
           </th>
-          <td class="px-6 py-4 italic">
-            {{ w.type }}
+          <td class="whitespace-nowrap px-6 py-4 font-medium text-gray-900 dark:text-white">
+            {{ row[1] }}
           </td>
           <td class="px-6 py-4">
-            {{ w.meaning }}
-          </td>
-          <td class="px-6 py-4">
-            {{ w.replace.join(', ') }}
+            {{ row[2] }}
           </td>
         </tr>
       </tbody>
-    </table> -->
+    </table>
   </div>
 </template>

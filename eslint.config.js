@@ -31,6 +31,10 @@ export default antfu(
       'coverage',
       '*.min.*',
       'public',
+      // Generated word-list data (scripts/generate-data.mjs)
+      'src/pages/vocabulary/vocabulary.ts',
+      'src/pages/reading/reading538words.js',
+      'src/pages/listening/listening_words.js',
     ],
   },
 )

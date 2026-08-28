@@ -19,9 +19,16 @@ IELTS Vocabulary (Liu Hongbo's orange book)
 Features:
 - Interactive vocabulary training with audio pronunciation
 - Spelling practice mode with error tracking
+- Typing practice mode
 - Word groups organized by categories
 - Audio playback controls with keyboard shortcuts
 - Copy functionality for words and error review
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="public/screenshot/typing-vocabulary-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="public/screenshot/typing-vocabulary-light.png">
+  <img alt="Typing practice" src="public/screenshot/typing-vocabulary-light.png">
+</picture>
 
 ### Grammar
 New Oriental IELTS Grammar
@@ -66,6 +73,8 @@ pnpm run dev
 # Build
 pnpm run build
 ```
+
+Word-list data (`vocabulary.ts`, `reading538words.js`, `listening_words.js`) is generated from plain-text sources (`vocabulary.txt`, `538keyword.md`, `listening179.json`) by `scripts/generate-data.mjs`, which runs automatically before `dev` / `build` / `typecheck`. To edit word lists, change the source files and run `pnpm data`; never edit the generated files.
 
 ## Note
 This project is for personal IELTS preparation use only. All materials are collected from public sources for educational purposes.

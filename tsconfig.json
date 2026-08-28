@@ -28,5 +28,5 @@
     "src/**/*.vue",
     "src/types/**/*.d.ts"
   ],
-  "exclude": ["dist", "node_modules", "src/pages/vocabulary/vocabulary.js"]
+  "exclude": ["dist", "node_modules"]
 }
