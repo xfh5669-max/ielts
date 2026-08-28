@@ -1,6 +1,6 @@
 <script setup lang="ts" generic="T extends any, O extends any">
 import type { VocabularyData, VocabularyItem } from '~/types/vocabulary'
-import { onMounted, onUnmounted, reactive, ref, watch } from 'vue'
+import { onMounted, reactive, ref, watch } from 'vue'
 import { audioManager } from '~/composables/audio'
 import { createSpellingSession } from '~/composables/practice'
 import vocabulary from './vocabulary'
@@ -23,7 +23,6 @@ const trainingStats = ref('')
 const chapters = Object.keys(vocabulary)
 const category = ref(localStorage.getItem(CHAPTER_KEY) || chapters[0])
 
-const loaded = ref(false)
 const refVocabulary = reactive(vocabulary as VocabularyData)
 
 watch(category, (newVal) => {
@@ -37,43 +36,13 @@ function calcStats() {
   return `${missing} 个未完成，${correct} 个正确，${error} 个错误`
 }
 
-// Keyboard event handler
-function handleKeyDown(ev: KeyboardEvent) {
-  // 激活的那个音频可以通过方向键进行快进/退
-  if (['ArrowLeft', 'ArrowRight', ' '].includes(ev.key)) {
-    ev.preventDefault()
-
-    // For space key, we'll use the global audio manager
-    if (ev.key === ' ') {
-      // Audio play/pause is handled by the audioManager
-      return
-    }
-
-    // For arrow keys, we'll use the global audio manager if needed
-    const keyMap = {
-      ArrowLeft: -5,
-      ArrowRight: 5,
-    }
-
-    if (keyMap[ev.key as keyof typeof keyMap]) {
-      // Audio seeking would be handled by individual audio components
-      // This is a simplified approach - in a full implementation,
-      // we would need to track which audio is currently active
-    }
-  }
-}
-
 onMounted(() => {
   isLoading.value = true
   try {
     // Simulate async loading
     setTimeout(() => {
-      loaded.value = true
       isLoading.value = false
     }, 300)
-
-    // Add keyboard event listener
-    document.addEventListener('keydown', handleKeyDown)
   }
   catch (error) {
     isLoading.value = false
@@ -81,11 +50,6 @@ onMounted(() => {
     errorMessage.value = '词汇数据加载失败，请稍后重试'
     console.error('Failed to load vocabulary data:', error)
   }
-})
-
-onUnmounted(() => {
-  // Clean up keyboard event listener
-  document.removeEventListener('keydown', handleKeyDown)
 })
 
 function playWord(item: VocabularyItem) {
