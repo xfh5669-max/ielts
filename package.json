@@ -13,7 +13,12 @@
     "data": "node scripts/generate-data.mjs",
     "predev": "node scripts/generate-data.mjs",
     "prebuild": "node scripts/generate-data.mjs",
-    "pretypecheck": "node scripts/generate-data.mjs"
+    "pretypecheck": "node scripts/generate-data.mjs",
+    "dev:app": "vite --host 0.0.0.0 --port 3333 --strictPort",
+    "predev:app": "node scripts/generate-data.mjs",
+    "build:app": "vite build --base=./",
+    "prebuild:app": "node scripts/generate-data.mjs",
+    "tauri": "tauri"
   },
   "dependencies": {
     "@vueuse/core": "^13.5.0",
@@ -40,7 +45,8 @@
     "vite": "^7.0.6",
     "vite-plugin-pages": "^0.33.1",
     "vitest": "^3.2.4",
-    "vue-tsc": "^3.0.3"
+    "vue-tsc": "^3.0.3",
+    "@tauri-apps/cli": "^2.0.0"
   },
   "eslintConfig": {
     "extends": [
