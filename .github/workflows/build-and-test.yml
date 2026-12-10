@@ -1,0 +1,100 @@
+name: My IELTS - Windows and iOS simulator
+
+on:
+  push:
+    branches: [app-port]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-installer:
+    name: Build Windows installer
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+          run_install: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+      - name: Type check
+        run: pnpm typecheck
+      - name: Unit tests
+        run: pnpm exec vitest run
+      - name: Generate icons
+        run: pnpm tauri icon src-tauri/icons/app-icon.svg
+      - name: Build MSI and NSIS
+        run: pnpm tauri build --bundles msi,nsis
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MyIELTS-Windows-installers
+          path: src-tauri/target/release/bundle/**
+          if-no-files-found: error
+          retention-days: 14
+
+  ios-simulator:
+    name: Build and launch iOS Simulator app
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+          run_install: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+      - name: Type check and unit tests
+        run: |
+          pnpm typecheck
+          pnpm exec vitest run
+      - name: Generate Xcode project
+        run: pnpm tauri ios init
+      - name: Generate iOS icons
+        run: pnpm tauri icon src-tauri/icons/app-icon.svg --ios-color '#ffffff'
+      - name: Build iOS simulator app
+        shell: bash
+        run: |
+          set -euo pipefail
+          PROJECT="$(find src-tauri/gen/apple -maxdepth 3 -name '*.xcodeproj' -print -quit)"
+          test -n "$PROJECT"
+          SCHEME="$(xcodebuild -list -json -project "$PROJECT" | python3 -c 'import json,sys; p=json.load(sys.stdin)["project"]; s=[x for x in p["schemes"] if not x.endswith("Tests")]; print(s[0] if s else p["schemes"][0])')"
+          DERIVED="$RUNNER_TEMP/MyIELTS-iOS-Simulator"
+          xcodebuild -project "$PROJECT" -scheme "$SCHEME" -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build
+          APP="$(find "$DERIVED/Build/Products/Debug-iphonesimulator" -maxdepth 1 -type d -name '*.app' -print -quit)"
+          test -n "$APP"
+          echo "IOS_SIM_APP_PATH=$APP" >> "$GITHUB_ENV"
+      - name: Install and launch on iPhone simulator
+        shell: bash
+        run: |
+          set -euo pipefail
+          DEVICE="$(xcrun simctl list devices available -j | python3 -c 'import json,sys; d=json.load(sys.stdin); a=[x for g in d["devices"].values() for x in g if x["isAvailable"] and x["name"].startswith("iPhone")]; print(a[0]["udid"] if a else "")')"
+          test -n "$DEVICE"
+          xcrun simctl boot "$DEVICE" 2>/dev/null || true
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl install "$DEVICE" "$IOS_SIM_APP_PATH"
+          xcrun simctl launch "$DEVICE" com.xfh5669.myielts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MyIELTS-iOS-Simulator-app
+          path: ${{ env.IOS_SIM_APP_PATH }}
+          if-no-files-found: error
+          retention-days: 14

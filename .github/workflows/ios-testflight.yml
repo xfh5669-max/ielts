@@ -1,0 +1,87 @@
+name: My IELTS - iOS TestFlight build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-testflight:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+          run_install: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+      - name: Check signing secrets
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+          APPLE_DEVELOPMENT_TEAM: ${{ secrets.APPLE_DEVELOPMENT_TEAM }}
+        run: |
+          test -n "$APPLE_API_ISSUER"
+          test -n "$APPLE_API_KEY"
+          test -n "$APPLE_API_KEY_P8_BASE64"
+          test -n "$APPLE_DEVELOPMENT_TEAM"
+      - name: Prepare App Store Connect API key
+        env:
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+        run: |
+          python3 - <<'PY'
+          import base64, os
+          path = os.path.join(os.environ["RUNNER_TEMP"], "AuthKey_" + os.environ["APPLE_API_KEY"] + ".p8")
+          with open(path, "wb") as f:
+              f.write(base64.b64decode(os.environ["APPLE_API_KEY_P8_BASE64"]))
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write("APPLE_API_KEY_PATH=" + path + "\\n")
+          PY
+      - name: Generate iOS project and icons
+        run: |
+          pnpm tauri ios init
+          pnpm tauri icon src-tauri/icons/app-icon.svg --ios-color '#ffffff'
+      - name: Set unique build number
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = "src-tauri/tauri.conf.json"
+          with open(p, encoding="utf-8") as f:
+              c = json.load(f)
+          c.setdefault("bundle", {}).setdefault("iOS", {})["bundleVersion"] = os.environ["GITHUB_RUN_NUMBER"]
+          with open(p, "w", encoding="utf-8") as f:
+              json.dump(c, f, ensure_ascii=False, indent=2)
+              f.write("\\n")
+          PY
+      - name: Build signed IPA
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_PATH: ${{ env.APPLE_API_KEY_PATH }}
+          APPLE_DEVELOPMENT_TEAM: ${{ secrets.APPLE_DEVELOPMENT_TEAM }}
+        run: pnpm tauri ios build --export-method app-store-connect
+      - name: Upload to TestFlight
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          IPA="$(find src-tauri/gen/apple/build -type f -name '*.ipa' -print -quit)"
+          test -n "$IPA"
+          xcrun altool --upload-app --type ios --file "$IPA" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MyIELTS-iOS-TestFlight-IPA
+          path: src-tauri/gen/apple/build/**/*.ipa
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" rx="210" fill="#b42332"/>
+<path d="M176 260c126-64 247-48 336 28v468c-93-74-210-87-336-28V260Z" fill="#fff"/>
+<path d="M848 260c-126-64-247-48-336 28v468c93-74 210-87 336-28V260Z" fill="#fff" opacity=".82"/>
+<path d="M512 288v468" stroke="#b42332" stroke-width="20" stroke-linecap="round"/>
+<path d="M256 370c72-26 143-22 208 12M256 448c72-26 143-22 208 12M560 382c65-34 136-38 208-12M560 460c65-34 136-38 208-12" fill="none" stroke="#b42332" stroke-width="17" stroke-linecap="round"/>
+<text x="512" y="875" text-anchor="middle" font-family="Arial,sans-serif" font-size="86" font-weight="700" fill="#fff">IELTS</text>
+</svg>
