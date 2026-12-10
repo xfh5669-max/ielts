@@ -9,90 +9,38 @@ import VueMacros from 'unplugin-vue-macros/vite'
 import { defineConfig } from 'vite'
 import Pages from 'vite-plugin-pages'
 
+const tauriDevHost = process.env.TAURI_DEV_HOST
+
 export default defineConfig({
-  base: '/ielts/',
+  // Keep the GitHub Pages base for web, but use relative assets in Tauri.
+  base: process.env.TAURI_ENV_PLATFORM ? './' : '/ielts/',
+  clearScreen: false,
   server: {
-    host: '0.0.0.0',
+    host: tauriDevHost || '0.0.0.0',
     port: 3333,
+    strictPort: true,
+    hmr: tauriDevHost ? { protocol: 'ws', host: tauriDevHost, port: 3334 } : undefined,
   },
-  resolve: {
-    alias: {
-      '~/': `${path.resolve(__dirname, 'src')}/`,
-    },
-  },
+  resolve: { alias: { '~/': `${path.resolve(__dirname, 'src')}/` } },
   plugins: [
     VueMacros({
       defineOptions: false,
       defineModels: false,
-      plugins: {
-        vue: Vue({
-          script: {
-            propsDestructure: true,
-            defineModel: true,
-          },
-        }),
-      },
+      plugins: { vue: Vue({ script: { propsDestructure: true, defineModel: true } }) },
     }),
-
-    // https://github.com/hannoeru/vite-plugin-pages
-    Pages({
-      // Enable page caching for better performance
-      syncIndex: true,
-    }),
-
-    // https://github.com/antfu/unplugin-auto-import
-    AutoImport({
-      imports: [
-        'vue',
-        'vue-router',
-        '@vueuse/core',
-      ],
-      dts: true,
-      dirs: [
-        './src/composables',
-      ],
-      vueTemplate: true,
-      // Add caching for better performance
-      cache: true,
-    }),
-
-    // https://github.com/antfu/vite-plugin-components
-    Components({
-      dts: true,
-      // Add caching for better performance
-      cache: true,
-    }),
-
-    // https://github.com/antfu/unocss
-    // see uno.config.ts for config
+    Pages({ syncIndex: true }),
+    AutoImport({ imports: ['vue', 'vue-router', '@vueuse/core'], dts: true, dirs: ['./src/composables'], vueTemplate: true, cache: true }),
+    Components({ dts: true, cache: true }),
     UnoCSS(),
   ],
   build: {
-    // Improve build performance
     rollupOptions: {
-      // Externalize large dependencies if needed
       external: [],
-      output: {
-        // Split vendor and app code
-        manualChunks: {
-          // Split large libraries into separate chunks
-          vendor: ['vue', 'vue-router'],
-          utils: ['@vueuse/core'],
-        },
-      },
+      output: { manualChunks: { vendor: ['vue', 'vue-router'], utils: ['@vueuse/core'] } },
     },
-    // Enable CSS code splitting
     cssCodeSplit: true,
-    // Use default minifier
     minify: 'esbuild',
-    // Enable esbuild minification options
-    esbuildOptions: {
-      drop: ['console', 'debugger'],
-    },
+    esbuildOptions: { drop: ['console', 'debugger'] },
   },
-
-  // https://github.com/vitest-dev/vitest
-  test: {
-    environment: 'jsdom',
-  },
+  test: { environment: 'jsdom' },
 })
