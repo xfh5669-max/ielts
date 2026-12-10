@@ -70,17 +70,24 @@ jobs:
         run: pnpm tauri ios init
       - name: Generate iOS icons
         run: pnpm tauri icon src-tauri/icons/app-icon.svg --ios-color '#ffffff'
-      - name: Build iOS simulator app
+      - name: Install CocoaPods
+        run: |
+          if ! command -v pod >/dev/null 2>&1; then
+            brew install cocoapods
+          fi
+          pod --version
+      - name: Build iOS Simulator app through Tauri CLI
+        run: pnpm tauri ios build --target aarch64-sim --debug --no-sign
+      - name: Locate simulator app
         shell: bash
         run: |
           set -euo pipefail
-          PROJECT="$(find src-tauri/gen/apple -maxdepth 3 -name '*.xcodeproj' -print -quit)"
-          test -n "$PROJECT"
-          SCHEME="$(xcodebuild -list -json -project "$PROJECT" | python3 -c 'import json,sys; p=json.load(sys.stdin)["project"]; s=[x for x in p["schemes"] if not x.endswith("Tests")]; print(s[0] if s else p["schemes"][0])')"
-          DERIVED="$RUNNER_TEMP/MyIELTS-iOS-Simulator"
-          xcodebuild -project "$PROJECT" -scheme "$SCHEME" -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$DERIVED" CODE_SIGNING_ALLOWED=NO build
-          APP="$(find "$DERIVED/Build/Products/Debug-iphonesimulator" -maxdepth 1 -type d -name '*.app' -print -quit)"
-          test -n "$APP"
+          APP="$(find src-tauri/gen/apple/build -type d -name '*.app' -print -quit)"
+          if [[ -z "$APP" ]]; then
+            echo "No simulator .app found in Tauri build output" >&2
+            find src-tauri/gen/apple/build -maxdepth 6 -print || true
+            exit 1
+          fi
           echo "IOS_SIM_APP_PATH=$APP" >> "$GITHUB_ENV"
       - name: Install and launch on iPhone simulator
         shell: bash
