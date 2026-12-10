@@ -1,0 +1,123 @@
+name: My IELTS - iOS TestFlight build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ios-testflight:
+    name: Build signed IPA and upload to TestFlight
+    runs-on: macos-15
+    steps:
+      - name: Checkout selected branch
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+          run_install: false
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install Rust iOS target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - name: Install frontend dependencies
+        run: pnpm install --no-frozen-lockfile
+
+      - name: Validate Apple signing secrets
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+          APPLE_DEVELOPMENT_TEAM: ${{ secrets.APPLE_DEVELOPMENT_TEAM }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$APPLE_API_ISSUER" || { echo "Missing APPLE_API_ISSUER"; exit 1; }
+          test -n "$APPLE_API_KEY" || { echo "Missing APPLE_API_KEY"; exit 1; }
+          test -n "$APPLE_API_KEY_P8_BASE64" || { echo "Missing APPLE_API_KEY_P8_BASE64"; exit 1; }
+          test -n "$APPLE_DEVELOPMENT_TEAM" || { echo "Missing APPLE_DEVELOPMENT_TEAM"; exit 1; }
+
+      - name: Prepare App Store Connect API key
+        env:
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, os
+          key_id = os.environ["APPLE_API_KEY"]
+          encoded = "".join(os.environ["APPLE_API_KEY_P8_BASE64"].split())
+          key_bytes = base64.b64decode(encoded, validate=True)
+          path = os.path.join(os.environ["RUNNER_TEMP"], f"AuthKey_{key_id}.p8")
+          with open(path, "wb") as f:
+              f.write(key_bytes)
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as f:
+              f.write(f"APPLE_API_KEY_PATH={path}\n")
+          PY
+
+      - name: Generate iOS Xcode project and icons
+        run: |
+          pnpm tauri ios init
+          pnpm tauri icon src-tauri/icons/app-icon.svg --ios-color '#ffffff'
+
+      - name: Set unique iOS build number
+        run: |
+          python3 - <<'PY'
+          import json, os
+          config_path = "src-tauri/tauri.conf.json"
+          with open(config_path, encoding="utf-8") as f:
+              config = json.load(f)
+          config.setdefault("bundle", {}).setdefault("iOS", {})["bundleVersion"] = os.environ["GITHUB_RUN_NUMBER"]
+          with open(config_path, "w", encoding="utf-8") as f:
+              json.dump(config, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          PY
+
+      - name: Build signed iPhone IPA
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_KEY_PATH: ${{ env.APPLE_API_KEY_PATH }}
+          APPLE_DEVELOPMENT_TEAM: ${{ secrets.APPLE_DEVELOPMENT_TEAM }}
+        run: pnpm tauri ios build --export-method app-store-connect
+
+      - name: Locate and validate IPA
+        id: ipa
+        shell: bash
+        run: |
+          set -euo pipefail
+          IPA_PATH="$(find src-tauri/gen/apple/build -type f -name '*.ipa' -print -quit)"
+          if [[ -z "$IPA_PATH" ]]; then
+            echo "No signed IPA was generated" >&2
+            find src-tauri/gen/apple/build -maxdepth 6 -print || true
+            exit 1
+          fi
+          echo "path=$IPA_PATH" >> "$GITHUB_OUTPUT"
+          echo "Generated IPA: $IPA_PATH"
+
+      - name: Upload IPA to App Store Connect
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          xcrun altool --upload-app --type ios --file "${{ steps.ipa.outputs.path }}" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
+
+      - name: Archive signed IPA as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyIELTS-iOS-TestFlight-IPA
+          path: ${{ steps.ipa.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
