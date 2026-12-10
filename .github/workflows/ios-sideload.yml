@@ -1,0 +1,110 @@
+name: My IELTS - unsigned iPhone IPA for free sideloading
+
+on:
+  push:
+    branches: [app-port]
+    paths:
+      - ".github/workflows/ios-sideload.yml"
+      - "src/**"
+      - "src-tauri/**"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "vite.config.ts"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-unsigned-ipa:
+    name: Build unsigned iPhone IPA
+    runs-on: macos-15
+    steps:
+      - name: Checkout app-port
+        uses: actions/checkout@v4
+        with:
+          ref: app-port
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.13.1
+          run_install: false
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install Rust iOS target
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+
+      - name: Install CocoaPods
+        run: |
+          if ! command -v pod >/dev/null 2>&1; then
+            brew install cocoapods
+          fi
+          pod --version
+
+      - name: Install frontend dependencies
+        run: pnpm install --no-frozen-lockfile
+
+      - name: Check frontend
+        run: |
+          pnpm typecheck
+          pnpm exec vitest run
+
+      - name: Verify Tauri CLI supports unsigned iOS builds
+        shell: bash
+        run: |
+          set -euo pipefail
+          pnpm tauri --version
+          pnpm tauri ios build --help | grep -q -- '--no-sign'
+
+      - name: Generate iOS project and icons
+        run: |
+          pnpm tauri ios init
+          pnpm tauri icon src-tauri/icons/app-icon.svg --ios-color '#ffffff'
+
+      - name: Set unique iOS build number
+        run: |
+          python3 - <<'PY'
+          import json, os
+          path = "src-tauri/tauri.conf.json"
+          with open(path, encoding="utf-8") as f:
+              config = json.load(f)
+          config.setdefault("bundle", {}).setdefault("iOS", {})["bundleVersion"] = os.environ["GITHUB_RUN_NUMBER"]
+          with open(path, "w", encoding="utf-8") as f:
+              json.dump(config, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          PY
+
+      - name: Build unsigned iPhone IPA
+        run: pnpm tauri ios build --no-sign --ci
+
+      - name: Locate and inspect IPA
+        id: ipa
+        shell: bash
+        run: |
+          set -euo pipefail
+          IPA="$(find src-tauri/gen/apple/build -type f -name '*.ipa' -print -quit)"
+          if [[ -z "$IPA" ]]; then
+            echo "No IPA was generated" >&2
+            find src-tauri/gen/apple/build -maxdepth 6 -print || true
+            exit 1
+          fi
+          unzip -l "$IPA" | grep -q 'Payload/.*\.app/'
+          echo "path=$IPA" >> "$GITHUB_OUTPUT"
+          echo "IPA_PATH=$IPA"
+          ls -lh "$IPA"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyIELTS-iPhone-unsigned-IPA
+          path: ${{ steps.ipa.outputs.path }}
+          if-no-files-found: error
+          retention-days: 14
