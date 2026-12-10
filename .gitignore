@@ -16,3 +16,12 @@ CLAUDE.md
 src/pages/vocabulary/vocabulary.ts
 src/pages/reading/reading538words.js
 src/pages/listening/listening_words.js
+
+# Tauri generated output
+src-tauri/target/
+src-tauri/gen/
+
+# Local environment files
+.env
+.env.*
+!.env.example
